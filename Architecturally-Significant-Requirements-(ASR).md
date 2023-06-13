@@ -1,6 +1,7 @@
-- reference :
-  - 
-  - 
+- Reference :
+  - LG Arch 2023 Project Description.pdf
+  - LG May 2023 Lecture Architecture Project Intro V1.0.pdf
+  - LG Architecture Project Introduction.mp4
 
 ## Function Requirements
 |No|Function Requirement|Descriptions|Link|
