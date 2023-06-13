@@ -4,28 +4,39 @@
   - LG Architecture Project Introduction.mp4
 
 ## Function Requirements
-|No|Function Requirement|Descriptions|Link|
-|--|--|--|--|
-|1|User registration and contact identifier assignment. | Register each user’s e-mail address and password. The system shall ensure that the user’s password is secure.||
-|2|Change user information|The ability for the user to update their e-mail address and password. ||
-|3|Recover password|The ability for the user to change their password or reset it in the event it is lost. ||
-|4|After successful registration the system shall assign the user a unique contact identification name (contact identifier) this can be the users e-mail address or some other name chosen by the user if it does not conflict with other user’s contact identifiers already in the system. |||
-|5|The ability to request a conference call identifier (like a contact identifier) for a particular date, time and duration from the server that is then distributed to participants via user application in an upcoming conference meeting list or via e-mail. |||
-|6|The ability to create a contacts list. |To add a contact to the list the user can search users by last name, first name, address, e-mail, or contact identifier. When a contact is associated with a contact identifier the VoIP application shall display the contact’s name instead of the contact identifier.||
-|7|Receive call with application minimized|||
-|8|The ability to initiate a call using a contact identifier or the contacts list.  |During the call initiation, the user shall be presented with call status and outcome (answered, busy or rejected). During call initiation the user shall have the ability to end the call at any time.||
-|9|Provide the ability to accept or reject calls while not in a call. | Application shall show the caller’s contact identifier or contact name during an incoming call.|| 
-|10|Adding and modifying user contacts|||
-|11|Initiate call using contact identifier and contacts list|||
-|12|The server shall provide a directory services capability that maps a device’s contact identifier to its current IP address.|Server||
-|13|Ability to schedule and support video conference calls. Conference calls shall be scheduled with participants via a conference identifier. |Server||
-|14|The ability for the administrator to view user accounts and disable, enable, and delete user accounts. |Server||
-|15|Application shall be brought to the foreground during an incoming call. |||
-|16|Notify the directory services component of the backend server of IP changes. |||
-|17|Provide the ability to terminate a call at any time while in a call. If a call is terminated by one user, the other caller shall be notified.|||
-|18|Provide acoustic echo cancellation (AEC). |||
-|19|Provide voice activation detection (VAD). |The user application shall not send voice data during periods of silence when the user is not speaking. ||
-|20|Notify users of lost connections.|||
+
+Type | Category | Description
+-- | -- | --
+FR | User account / Register, update, change | System shall provide to register/ store user account with Email and password
+FR | User account / Register, update, change | System shall provide to update / change user account for Email and password
+FR | User account / Register, update, change | System shall provide to add / update user information such as Name, First Name, Address
+FR | User account / Register, update, change | System shall provide the ability for the administrator to view user accounts and disable, enable, and delete user accounts.
+FR | User account / Contact identification | System shall assign the user a unique contact identification name (contact identifier) for each user account using e-mail address or some other name chosen by the user if it does not conflict with other user’s contact identifiers already in the system.
+FR | User account / IP Directory service | System shall provide a directory services capability that maps a device’s contact identifier to its current IP address.
+FR | User account / IP Directory service | System shall notify the directory services component of the backend server of IP changes.
+FR | User account / Contact lists | System shall provide to create contact list by searching users by name, first name, address, email or contact identifier
+FR | User account / Contact lists | System shall provide to show contact list that user created
+FR | General application | Application shall be brought to the foreground during an incoming call.
+FR | Connections | System shall allow user to input server IP address for interactions.
+FR | Video | System shall capture video from Laptop's camera for direct call & video conference
+FR | Video | System shall show direct call / video conference participants streaming video clip transferred via WiFi Network
+FR | Audio | System shall capture audio from Laptop's microphone for direct call & video conference
+FR | Audio | System shall play direct call / video conference audio transferred via WiFi Network
+FR | Audio | System shall provide acoustic echo cancellation (AEC) while captureing audio
+FR | Audio | System shall provide voice activation detection (VAD) while capturing audio and the user application shall not send voice data during periods of silence when the user is not speaking.
+FR | Direct call | System shall provide user to request Direct call with one participant contact identifier
+FR | Direct call | System shall provide user to request Direct call using using contacts list
+FR | Direct call | System shall show user of Direct call status and outcome (answered, busy or rejected) during the call initiation
+FR | Direct call | System shall notify user of Direct call status (Termination, Lost connection, conference status) during the active call status
+FR | Direct call | System shall show Direct call participant with their contact data with Name instead of contact identifier
+FR | Direct call | System shall notify users of lost Direct call connection
+FR | Direct call | System shall provide user to end the Direct call at any time.
+FR | Conference call | System shall provide to request/schedule Conference call with participant contact identifiers for particular date, time, and duration.
+FR | Conference call | System shall manage conference call IDs and distribute to participant via user application in an upcoming conference meeting list or via email
+FR | Conference call | System shall show Conference call participants info with their contact data with Name instead of contact identifier
+FR | Conference call | System shall notify user of Conference call status (Connection, Termination, Lost connection, conference status) with UX (Graphic / Text Notification) to user
+FR | Conference call | System shall provide user to end the Conference call at any time.
+FR | Conference call | System shall provides a graphical highlight to identify which participant is currently speaking.
 
 ## Quality Attributes
 |No|Function Requirement|Descriptions|Link|
