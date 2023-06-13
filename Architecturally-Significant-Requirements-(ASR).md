@@ -52,12 +52,19 @@ QA | Modifiability | Provide the ability for the developer/maintainer to easily 
 QA | Modifiability | Provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | It should be possible within 5 hours for the system developer to change the encription algorithm for video transmission after the initial development.
 
 ## Design Constraint
-|No|Function Requirement|Descriptions|Link|
-|--|--|--|--|
-|1|The system shall run on Microsoft Windows 10 or 11 platforms.|||
-|2|The system shall be implemented using Visual C++.|||
+
+Type | Description
+-- | --
+Constraint | NOT allowed to use any Session Initiation Protocols (SIP) or any VoIP libraries in source code or library form
+Constraint | Operating system should be Microsoft Windows 10 or 11.
+Constraint | Developer tool should be Microsoft Visual Studio Community 2022 (64-bit) Version 17.5.5 or later
+Constraint | Utilize LG’s Wi-Fi network for normal application development, testing and demonstrations.  If desired, LG may provide teams with individual Wi-Fi routers.
+Constraint | Use their own laptops for software development and to execute the user application and server software.
+Constraint | Video is captured using Laptop's camera
+Constraint | Audio is captured using Laptop's microphone
+Constraint | The system must be completed and verified before the end of the training course.
 
 ## Design Decision
 |Priority|Quality Attributes|Design Decision|Link|
 |--|--|--|--|
-||||https://github.com/changjurhee/AONE/discussions/2#discussion-5289330|
+|||||
