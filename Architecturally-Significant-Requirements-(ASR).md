@@ -39,16 +39,17 @@ FR | Conference call | System shall provide user to end the Conference call at a
 FR | Conference call | System shall provides a graphical highlight to identify which participant is currently speaking.
 
 ## Quality Attributes
-|No|Function Requirement|Descriptions|Link|
-|--|--|--|--|
-|1|performance|Provide high quality low latency with strategies for dealing with packet or data loss and jitter.||
-|2|performance|Adjust bandwidth use as necessary to maintain communication quality. |||
-|3|performance|Provide reliable signaling for both inbound and outbound calls including dropped call detection. ||
-|4|security|Provide secure communication. ||
-|5|security|The system shall ensure that the user’s password is secure.||
-|6|capacity|Support a video call if there is enough available bandwidth.||
-|7|Modifiability|[Server Application] Provide the ability for the developer/maintainer to easily add or replace codecs and/or encryption algorithms.||
-|8|Modifiability|[Window Application] Provide the ability for the developer/maintainer to easily add or replace codecs and/or encryption algorithms.||
+
+Type | Type | Description | QA Scenario
+-- | -- | -- | --
+QA | Security | System shall handle the user’s password in secure way | When the server's user contact list is leaked through an invalid path from outside the system, the origin of the user's password must not be deduced.
+QA | Security | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | When video and audio data between clients or session data between server and client are leaked through an invalid path from outside the system, the original contents must not be estimated.
+QA | Performance | Provide reliable signaling for both inbound and outbound calls including dropped call detection. | When a user makes or terminates a direct call using the system in the runtime environment, the frequency of accurately responding to the call / end call attempt must be 99.9% or higher.
+QA | Performance | Provide high quality low latency with strategies for dealing with packet or data loss and jitter. | When a user makes a video call using the system in a runtime environment, real-time video latency should be less than 1 second.
+QA | Availability | Support a video call if there is enough available bandwidth. | When a user makes a direct call or conference call using the system in a runtime environment, an error must be notified to the user within 500 ms in a state where not enough bandwidth.
+QA | Performance | Adjust bandwidth use as necessary to maintain communication quality. | When a user makes a direct call or conference call using the system in a network transmission speed environment of 100 kbps or less, real-time video latency of less than 1 second must be guaranteed even when sufficient bandwidth is not secured.
+QA | Modifiability | Provide the ability for the developer/maintainer to easily add or replace codecs | It should be possible within 5 hours for the system developer to change the codec for video transmission after the initial development.
+QA | Modifiability | Provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | It should be possible within 5 hours for the system developer to change the encription algorithm for video transmission after the initial development.
 
 ## Design Constraint
 |No|Function Requirement|Descriptions|Link|
