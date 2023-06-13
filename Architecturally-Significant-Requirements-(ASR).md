@@ -5,7 +5,8 @@
 
 ## Use Case Diagram
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/95064e22-8794-455a-81f4-09491ee247f8)
+![image](https://github.com/changjurhee/AONE/assets/101427090/6cd2b985-68e3-439c-9c76-f64c6a90599e)
+
 
 ## Function Requirements
 
