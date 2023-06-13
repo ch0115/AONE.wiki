@@ -18,8 +18,6 @@
 |--|--|--|--|
 ||||https://github.com/changjurhee/AONE/discussions/2#discussion-5289330|
 
-## Context Diagram 
-
 ## Design Decision
 |Priority|Quality Attributes|Design Decision|Link|
 |--|--|--|--|
