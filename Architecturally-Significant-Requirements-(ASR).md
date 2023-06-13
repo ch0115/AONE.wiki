@@ -6,8 +6,7 @@
 ## Function Requirements
 |No|Function Requirement|Descriptions|Link|
 |--|--|--|--|
-|1|User registration and contact identifier assignment. | Register each user’s e-mail address and password. The system shall ensure that the user’s
-password is secure.||
+|1|User registration and contact identifier assignment. | Register each user’s e-mail address and password. The system shall ensure that the user’s password is secure.||
 |2|Change user information|||
 |3|Recover password|||
 |4|The ability to request a conference call identifier (like a contact identifier) for a particular date, time and duration from the server that is then distributed to participants via user application in an upcoming conference meeting list or via e-mail. |||
