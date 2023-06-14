@@ -5,30 +5,29 @@
 
 ## Use Case Diagram
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/6cd2b985-68e3-439c-9c76-f64c6a90599e)
-
+![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
 
 ## Function Requirements
 
 Type | Category | Description
 -- | -- | --
-FR | User account / Register, update, change | System shall provide to register/ store user account with Email and password
-FR | User account / Register, update, change | System shall provide to update / change user account for Email and password
-FR | User account / Register, update, change | System shall provide to add / update user information such as Name, First Name, Address
-FR | User account / Register, update, change | System shall provide the ability for the administrator to view user accounts and disable, enable, and delete user accounts.
-FR | User account / Contact identification | System shall assign the user a unique contact identification name (contact identifier) for each user account using e-mail address or some other name chosen by the user if it does not conflict with other user’s contact identifiers already in the system.
-FR | User account / IP Directory service | System shall provide a directory services capability that maps a device’s contact identifier to its current IP address.
-FR | User account / IP Directory service | System shall notify the directory services component of the backend server of IP changes.
-FR | User account / Contact lists | System shall provide to create contact list by searching users by name, first name, address, email or contact identifier
-FR | User account / Contact lists | System shall provide to show contact list that user created
-FR | General application | Application shall be brought to the foreground during an incoming call.
-FR | Connections | System shall allow user to input server IP address for interactions.
-FR | Video | System shall capture video from Laptop's camera for direct call & video conference
-FR | Video | System shall show direct call / video conference participants streaming video clip transferred via WiFi Network
-FR | Audio | System shall capture audio from Laptop's microphone for direct call & video conference
-FR | Audio | System shall play direct call / video conference audio transferred via WiFi Network
-FR | Audio | System shall provide acoustic echo cancellation (AEC) while captureing audio
-FR | Audio | System shall provide voice activation detection (VAD) while capturing audio and the user application shall not send voice data during periods of silence when the user is not speaking.
+FR | User management | System shall provide to register/ store user account with Email and password
+FR | User management | System shall provide to update / change user account for Email and password
+FR | User management | System shall provide to add / update user information such as Name, First Name, Address
+FR | User management | System shall provide the ability for the administrator to view user accounts and disable, enable, and delete user accounts.
+FR | User management | System shall assign the user a unique contact identification name (contact identifier) for each user account using e-mail address or some other name chosen by the user if it does not conflict with other user’s contact identifiers already in the system.
+FR | User management | System shall provide a directory services capability that maps a device’s contact identifier to its current IP address.
+FR | User management | System shall notify the directory services component of the backend server of IP changes.
+FR | User management | System shall provide to create contact list by searching users by name, first name, address, email or contact identifier
+FR | User management | System shall provide to show contact list that user created
+FR | User Interface | Application shall be brought to the foreground during an incoming call.
+FR | User Interface | System shall allow user to input server IP address for interactions.
+FR | Device driver (Video) | System shall capture video from Laptop's camera for direct call & video conference
+FR | Device driver (Video) | System shall show direct call / video conference participants streaming video clip transferred via WiFi Network
+FR | Device driver (Audio) | System shall capture audio from Laptop's microphone for direct call & video conference
+FR | Device driver (Audio) | System shall play direct call / video conference audio transferred via WiFi Network
+FR | Device driver (Audio) | System shall provide acoustic echo cancellation (AEC) while captureing audio
+FR | Device driver (Audio) | System shall provide voice activation detection (VAD) while capturing audio and the user application shall not send voice data during periods of silence when the user is not speaking.
 FR | Direct call | System shall provide user to request Direct call with one participant contact identifier
 FR | Direct call | System shall provide user to request Direct call using using contacts list
 FR | Direct call | System shall show user of Direct call status and outcome (answered, busy or rejected) during the call initiation
@@ -42,6 +41,7 @@ FR | Conference call | System shall show Conference call participants info with 
 FR | Conference call | System shall notify user of Conference call status (Connection, Termination, Lost connection, conference status) with UX (Graphic / Text Notification) to user
 FR | Conference call | System shall provide user to end the Conference call at any time.
 FR | Conference call | System shall provides a graphical highlight to identify which participant is currently speaking.
+
 
 ## Quality Attributes
 
