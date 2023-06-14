@@ -66,6 +66,6 @@ Constraint | The system must be completed and verified before the end of the tra
 ## Design Decision
 | Quality Requirements | Design Decision | Impact | Priority|
 |--|--|--|--|
-| Performance | employ MESH architecture | | |
+| Performance | Use a MESH architecture for conference calls | | |
 | Modifiability  | employ Plug-in (Microkernel) Pattern |||
 | Security | Require a GStreamer framework for Secure Real-time Transport Protocol (SRTP, RTCP) || |
