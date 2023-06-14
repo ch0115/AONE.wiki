@@ -12,6 +12,7 @@ Welcome to the AONE wiki!
 
 - Risk Assessment/Planned Experiments : the specific tasks planned 
   - [Technical Experiments 1](Technical-Experiment-1)
+  - [Design decision](https://github.com/changjurhee/AONE/wiki/Architecturally-Significant-Requirements-(ASR)#design-decision)
   - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
 
 - Architectural Approaches
