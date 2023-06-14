@@ -36,6 +36,7 @@ Activities may include, for example:
  - writing script code for testing
  - running tests/benchmarks
 
+<Example>
   | Sender | Environemnt | Environemnt | Receiver | Result | Result
 -- | -- | -- | -- | -- | -- | --
 No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
