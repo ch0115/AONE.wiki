@@ -17,4 +17,6 @@ Welcome to the AONE wiki!
   - Backend Server Application
   - Evaluation Test
   - Documentation 
+- Schedule
+  - ![image](https://github.com/changjurhee/AONE/assets/3052540/49388970-e33a-4c77-b6e2-755c02676699)
 - [Terminology](Terminology)
