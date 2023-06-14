@@ -69,3 +69,4 @@ Constraint | The system must be completed and verified before the end of the tra
 |--|--|--|--|
 | Performance | employ MESH architecture | | |
 | Modifiability  | employ Plug-in (Microkernel) Pattern |||
+| Security | Require a GStreamer framework for Secure Real-time Transport Protocol (SRTP, RTCP) || |
