@@ -3,7 +3,7 @@ Welcome to the AONE wiki!
 ## Milestone-1
 - **Project Plan**
   - Overall architecture
-    ![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
+    ![image](https://github.com/changjurhee/AONE/assets/101427090/6860746c-4aad-42ef-aaba-f853cbe845d9)
   - Division of roles
     - Architecture Documentation 
     - System development
