@@ -1,12 +1,19 @@
 Welcome to the AONE wiki!
 
 ## Milestone-1
-- Use Case
-  - ![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
+- Project Plan
+  - Overall architecture & Division of Role 
+    ![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
+  - _Q: We used use-case diagram. What is the best way to describe overall architecture and division or role in Miletone#1_
+
 - Architectural Drivers
   - [ASRs](Architecturally-Significant-Requirements-(ASR))
-- Risk Assessment/Planned Experiments : the specific tasks planned
+  - _Q: Can you please review our Architectural drivers are good enough for Miletone#1_
+
+- Risk Assessment/Planned Experiments : the specific tasks planned 
   - [Technical Experiments 1](Technical-Experiment-1)
+  - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
+
 - Architectural Approaches
   - Context Diagram
   - Module View
