@@ -77,4 +77,4 @@ indicate intermediary milestones.
 
 ## Links and references
 TO-DO: list here publications, web pages, etc. that contain information relevant to the experiment. 
-- https://webnautes.tistory.com/1624
+- https://gstreamer.freedesktop.org/download/
