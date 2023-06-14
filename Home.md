@@ -51,7 +51,7 @@ Welcome to the AONE wiki!
 
 - [Terminology](Terminology)
 
-- **Questions** 
-  - _Q: We used use-case diagram. What is the best way to describe overall architecture and division or role in Miletone#1_
-  - _Q: Can you please review our Architectural drivers are good enough for Miletone#1_
-  - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
+## Questions (Milestone - 1)
+- Q: We used use-case diagram. What is the best way to describe overall architecture and division of roles in Miletone#1
+- Q: Can you please review our Architectural drivers are good enough for Miletone#1
+- Q: Can you please review our Planned experiments are reasonable for Miletone#1
