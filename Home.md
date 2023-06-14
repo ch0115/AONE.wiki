@@ -11,29 +11,29 @@ Welcome to the AONE wiki!
       - Server (Backend Application)
     - Experiments & Evaluation Test
   - Scheudle
-    - W1 : 
+    - W1 : Analysis & Design
       - Analysis requirement and define architecture drivers. 
       - Define overall architecture and roles
       - Understand system's technical aspect w/ Sample code
-    - W2
+    - W2 : Design & Implementation
       - Design more detailed architecture
       - Exeriment to determine video quality in current environement. 
       - Implement basic Client application. (eg. Log console and several buttons for test)
       - Impelment basic Server applications. (eg. Log console and several buttons for test) 
       - Implement Client's P2P transaction module for video / audio including device driver interface
-    - W3
+    - W3 : Implementation 
       - Refine architecture.      
       - Implement Client's Multi-point P2P transaction module for video / audio including device driver interface
       - Implement Client's Session manager. 
       - Implement Server's Session manager. 
       - Implement Server's database scheme & directory service. 
-    - W4
+    - W4 : Implementation & Integration
       - Implement Client's User/Contact manager
       - Implement Server's User/Contact manager
       - Refine Client's UX for final evaluation
       - Refine Server's UX for final evaluation
-    - W5
-      - Validate overall features. 
+    - W5 : System / Integration test
+      - Test & Validate overall features. 
       - Debug & improve system quality
       - Prepare presentation. 
 
