@@ -20,6 +20,7 @@ FR | User management | System shall provide a directory services capability that
 FR | User management | System shall notify the directory services component of the backend server of IP changes.
 FR | User management | System shall provide to create contact list by searching users by name, first name, address, email or contact identifier
 FR | User management | System shall provide to show contact list that user created
+FR | User management | System shall provide to reset user password in the event it is lost.
 FR | User Interface | Application shall be brought to the foreground during an incoming call.
 FR | User Interface | System shall allow user to input server IP address for interactions.
 FR | Device driver (Video) | System shall capture video from Laptop's camera for direct call & video conference
