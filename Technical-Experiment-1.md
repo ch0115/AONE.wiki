@@ -36,6 +36,35 @@ Activities may include, for example:
  - writing script code for testing
  - running tests/benchmarks
 
+  | Sender | Environemnt | Environemnt | Receiver | Result | Result
+-- | -- | -- | -- | -- | -- | --
+No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
+1 | 64kpbs | 100mpbs | 30 | 100 | - | -
+2 | 64kpbs | 200mpbs | 30 | 100 | - | -
+3 | 64kpbs | 100mpbs | 50 | 100 | - | -
+4 | 64kpbs | 200mpbs | 50 | 100 | - | -
+5 | 64kpbs | 100mpbs | 30 | 200 | - | -
+6 | 64kpbs | 200mpbs | 30 | 200 | - | -
+7 | 64kpbs | 100mpbs | 50 | 200 | - | -
+8 | 64kpbs | 200mpbs | 50 | 200 | - | -
+9 | 128kbps | 100mpbs | 30 | 100 | - | -
+10 | 128kbps | 200mpbs | 30 | 100 | - | -
+11 | 128kbps | 100mpbs | 50 | 100 | - | -
+12 | 128kbps | 200mpbs | 50 | 100 | - | -
+13 | 128kbps | 100mpbs | 30 | 200 | - | -
+14 | 128kbps | 200mpbs | 30 | 200 | - | -
+15 | 128kbps | 100mpbs | 50 | 200 | - | -
+16 | 128kbps | 200mpbs | 50 | 200 | - | -
+17 | 256kbps | 100mpbs | 30 | 100 | - | -
+18 | 256kbps | 200mpbs | 30 | 100 | - | -
+19 | 256kbps | 100mpbs | 50 | 100 | - | -
+20 | 256kbps | 200mpbs | 50 | 100 | - | -
+21 | 256kbps | 100mpbs | 30 | 200 | - | -
+22 | 256kbps | 200mpbs | 30 | 200 | - | -
+23 | 256kbps | 100mpbs | 50 | 200 | - | -
+24 | 256kbps | 200mpbs | 50 | 200 | - | -
+
+
 ## Duration
 TO-DO: indicate the deadline for concluding the experiment. Be realistic and make meeting the deadline a goal. If appropriate, 
 indicate intermediary milestones. 
