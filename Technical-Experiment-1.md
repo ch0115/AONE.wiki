@@ -1,4 +1,4 @@
-# Experiment 1: 데모 환경에서 비디오 전송 품질을 확인하기 위한 평가 
+# Experiment 1: Evaluation to check video transmission quality in a demo environment 
  
 ## Results and recommendations 
 TO-DO: record here the partial or final conclusions and results of the technical experiment. 
@@ -7,13 +7,12 @@ TO-DO: record here the partial or final conclusions and results of the technical
 (QA-P2) Provide high quality low latency with strategies for dealing with packet or data loss and jitter.
 
 ## Status
-[**Planned** | In progress | Suspended | Canceled | Concluded]
+[ **Planned** | In progress | Suspended | Canceled | Concluded]
 
 *Add different statuses as you see fit.* 
 
 ## Expected outcomes
 TO-DO: list the deliverables that the experiment is expected to produce. Examples: 
- - executable, functional prototype
  - presentation to the team
  - report/table comparing 2+ technologies/products/design alternatives
 
