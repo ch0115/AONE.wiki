@@ -38,20 +38,20 @@ Welcome to the AONE wiki!
       - Prepare presentation. 
 
     ![image](https://github.com/changjurhee/AONE/assets/3052540/49388970-e33a-4c77-b6e2-755c02676699)
-  - _Q: We used use-case diagram. What is the best way to describe overall architecture and division or role in Miletone#1_
 
 - **Architectural Drivers**
   - [ASRs](Architecturally-Significant-Requirements-(ASR))
-  - _Q: Can you please review our Architectural drivers are good enough for Miletone#1_
 
 - **Risk Assessment/Planned Experiments** : the specific tasks planned 
   - [Technical Experiments 1](Technical-Experiment-1)
-  - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
 
 - **Architectural Approaches**
   - We described tatics for each QA items and defined some of design decisions from Architectural drivers
    (https://github.com/changjurhee/AONE/wiki/Architecturally-Significant-Requirements-(ASR)#design-decision)
 
-
-
 - [Terminology](Terminology)
+
+- **Questions** 
+  - _Q: We used use-case diagram. What is the best way to describe overall architecture and division or role in Miletone#1_
+  - _Q: Can you please review our Architectural drivers are good enough for Miletone#1_
+  - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
