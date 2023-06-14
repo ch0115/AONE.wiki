@@ -6,7 +6,7 @@ Welcome to the AONE wiki!
 - Architectural Drivers
   - [ASRs](Architecturally-Significant-Requirements-(ASR))
 - Risk Assessment/Planned Experiments : the specific tasks planned
-  - [Technical Experiments](Technical-Experiment)
+  - [Technical Experiments 1](Technical-Experiment-1)
 - Architectural Approaches
   - Context Diagram
   - Module View
