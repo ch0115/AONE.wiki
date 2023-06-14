@@ -65,14 +65,7 @@ Constraint | Audio is captured using Laptop's microphone
 Constraint | The system must be completed and verified before the end of the training course.
 
 ## Design Decision
-|Priority|Quality Attributes|Design Decision|Link|
+| Quality Requirements | Design Decision | Impact | Priority|
 |--|--|--|--|
-| 1 |  performance | apply MESH architecture | |
-
-|Priority| Functional Requirement |Design Decision|Link|
-|--|--|--|--|
-| 1 |  TBD | TBD | |
-
-|Priority| Constraints |Design Decision|Link|
-|--|--|--|--|
-| 1 |  TBD | TBD | |
+| Performance | employ MESH architecture | | |
+| Modifiability  | employ Plug-in (Microkernel) Pattern |||
