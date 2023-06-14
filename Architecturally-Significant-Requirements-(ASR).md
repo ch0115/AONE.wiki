@@ -3,10 +3,6 @@
   - LG May 2023 Lecture Architecture Project Intro V1.0.pdf
   - LG Architecture Project Introduction.mp4
 
-## Use Case Diagram
-
-![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
-
 ## Function Requirements
 
 Type | Category | Description
