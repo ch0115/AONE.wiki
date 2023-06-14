@@ -1,30 +1,57 @@
 Welcome to the AONE wiki!
 
 ## Milestone-1
-- Project Plan
-  - Overall architecture & Division of Role 
+- **Project Plan**
+  - Overall architecture
     ![image](https://github.com/changjurhee/AONE/assets/101427090/81e22419-4b01-4fbf-b431-5ffbf1cd28c5)
+  - Division of roles
+    - Architecture Documentation 
+    - System development
+      - Client (Window Application)
+      - Server (Backend Application)
+    - Experiments & Evaluation Test
+  - Scheudle
+    - W1 : 
+      - Analysis requirement and define architecture drivers. 
+      - Define overall architecture and roles
+      - Understand system's technical aspect w/ Sample code
+    - W2
+      - Design more detailed architecture
+      - Exeriment to determine video quality in current environement. 
+      - Implement basic Client application. (eg. Log console and several buttons for test)
+      - Impelment basic Server applications. (eg. Log console and several buttons for test) 
+      - Implement Client's P2P transaction module for video / audio including device driver interface
+    - W3
+      - Refine architecture.      
+      - Implement Client's Multi-point P2P transaction module for video / audio including device driver interface
+      - Implement Client's Session manager. 
+      - Implement Server's Session manager. 
+      - Implement Server's database scheme & directory service. 
+    - W4
+      - Implement Client's User/Contact manager
+      - Implement Server's User/Contact manager
+      - Refine Client's UX for final evaluation
+      - Refine Server's UX for final evaluation
+    - W5
+      - Validate overall features. 
+      - Debug & improve system quality
+      - Prepare presentation. 
+
+    ![image](https://github.com/changjurhee/AONE/assets/3052540/49388970-e33a-4c77-b6e2-755c02676699)
   - _Q: We used use-case diagram. What is the best way to describe overall architecture and division or role in Miletone#1_
 
-- Architectural Drivers
+- **Architectural Drivers**
   - [ASRs](Architecturally-Significant-Requirements-(ASR))
   - _Q: Can you please review our Architectural drivers are good enough for Miletone#1_
 
-- Risk Assessment/Planned Experiments : the specific tasks planned 
+- **Risk Assessment/Planned Experiments** : the specific tasks planned 
   - [Technical Experiments 1](Technical-Experiment-1)
-  - [Design decision](https://github.com/changjurhee/AONE/wiki/Architecturally-Significant-Requirements-(ASR)#design-decision)
   - _Q: Can you please review our Planned experiments are reasonable for Miletone#1_
 
-- Architectural Approaches
-  - Context Diagram
-  - Module View
-  - C&C View
-  - Allocation View
-- Division of roles
-  - Window Application
-  - Backend Server Application
-  - Evaluation Test
-  - Documentation 
-- Schedule
-  - ![image](https://github.com/changjurhee/AONE/assets/3052540/49388970-e33a-4c77-b6e2-755c02676699)
+- **Architectural Approaches**
+  - We described tatics for each QA items and defined some of design decisions from Architectural drivers
+   (https://github.com/changjurhee/AONE/wiki/Architecturally-Significant-Requirements-(ASR)#design-decision)
+
+
+
 - [Terminology](Terminology)
