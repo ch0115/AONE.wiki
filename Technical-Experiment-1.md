@@ -5,8 +5,7 @@ TO-DO: record here the partial or final conclusions and results of the technical
 
 ## Objective 
 (QA-P2) Provide high quality low latency with strategies for dealing with packet or data loss and jitter.
-
---> To find the optimal quality of the Client's Video transmission quality by considering factors that can be set in the system and external environment w/ test PI router
+- To find the optimal quality of the Client's Video transmission quality by considering factors that can be set in the system and external environment w/ test PI router
 
 ## Status
 [ **Planned** | In progress | Suspended | Canceled | Concluded]
