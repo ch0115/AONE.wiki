@@ -1,12 +1,13 @@
-# Experiment 1: Evaluation for Packet Drop 
+# Experiment 1: Evaluation for Packet Drop 데모 환경에서 비디오 전송 품질을 확인하기 위한 평가 
  
 
 ## Results and recommendations 
 TO-DO: record here the partial or final conclusions and results of the technical experiment. 
 
 ## Objective 
-TO-DO: describe here the objectives that motivated this technical experiment. Usually, a design decision is made based on the experiment. 
+> TO-DO: describe here the objectives that motivated this technical experiment. Usually, a design decision is made based on the experiment. 
 Explain what decision that is and what system(s) will be affected. 
+(QA-P2) Provide high quality low latency with strategies for dealing with packet or data loss and jitter.
 
 ## Status
 [Planned | In progress | Suspended | Canceled | Concluded]
@@ -19,6 +20,10 @@ TO-DO: list the deliverables that the experiment is expected to produce. Example
  - presentation to the team
  - report/table comparing 2+ technologies/products/design alternatives
 
+| No. | Sender | Environment | Receiver |
+| --- | -----  | ----- | --- |
+|  1   | bit rate / fps | drop, jitter, bandwidth, users | buffersize (latency) | 
+ 
 ## Resources required
 TO-DO: list the resources that are required to execute the experiment. They may include, for example: 
  - software tools or frameworks
