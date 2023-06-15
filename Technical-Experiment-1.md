@@ -19,7 +19,7 @@ TO-DO: list the deliverables that the experiment is expected to produce. Example
 
 | No. | Sender | Environment | Receiver | Result | 
 | ---- | -----  | ----- | ---- | ---- |
-|  1   | bit rate / fps (타겟, 고객에게 문의) | drop, jitter, bandwidth, users (실험 조건 고객에게 문의 필요) | buffer size (latency, 고객에게 문의 필요) | 렌더링 jitter, drop |
+|  1   | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth, users (query for customer) | buffer size (latency, query for customer) | rendering jitter, drop |
  
 ![image](https://github.com/changjurhee/AONE/assets/3052540/725faf14-8bf4-4b92-bfeb-780ba0d6e7c7)
 
