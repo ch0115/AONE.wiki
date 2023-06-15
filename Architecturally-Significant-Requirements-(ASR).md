@@ -66,6 +66,6 @@ Constraint | The system must be completed and verified before the end of the tra
 ## Design Decision
 | Quality Requirements | Design Decision | Impact | Priority|
 |--|--|--|--|
-| Performance | Use MESH architecture to provide high quality and low latency for conference calls | | |
+| Availability | Use MESH architecture to provide high quality for Peer-to-peer calls. and We would like to use Star topology architecture for conference calls. however, To implement within the end of the training course, We may consider Mesh architecture for both case. | | |
 | Modifiability  | Employ Plug-in (Microkernel) Pattern to modify Video codec & Encryption algorithm |||
-| Security | Use GStreamer framework module (plugin) for Secure Real-time Video Transport (SRTP, RTCP) - ** If possible ** || |
+| Security | Use GStreamer framework module (plugin) for Secure Real-time Video Transport (SRTP, RTCP) - ** If possible ** | | |
