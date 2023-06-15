@@ -39,10 +39,23 @@ Welcome to the AONE wiki!
 
     ![image](https://github.com/changjurhee/AONE/assets/3052540/49388970-e33a-4c77-b6e2-755c02676699)
 
+
 - **Architectural Drivers**
   - [ASRs](Architecturally-Significant-Requirements-(ASR))
 
+- **Risks**
+  - Project Risks and plan 
+    - Technical background & experianeces of Team members. (Plan : TBD)
+    - Role assignment and schedule critical (Plan : TBD)
+  - Technical Risks and plan 
+    - Allowed software modules for video transations (Plan : TBD)
+    - Define "High quality & Low latency" Level (Plan : TBD)
+    - Find optimal possible number of conference attendence
+
+
 - **Risk Assessment/Planned Experiments** : the specific tasks planned 
+  - Risks
+
   - [Technical Experiments 1](Technical-Experiment-1)
 
 - **Architectural Approaches**
