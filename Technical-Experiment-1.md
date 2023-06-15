@@ -21,6 +21,8 @@ TO-DO: list the deliverables that the experiment is expected to produce. Example
 | ---- | -----  | ----- | ---- | ---- |
 |  1   | bit rate / fps (타겟, 고객에게 문의) | drop, jitter, bandwidth, users (실험 조건 고객에게 문의 필요) | buffer size (latency, 고객에게 문의 필요) | 렌더링 jitter, drop |
  
+![image](https://github.com/changjurhee/AONE/assets/3052540/725faf14-8bf4-4b92-bfeb-780ba0d6e7c7)
+
 ## Resources required
 TO-DO: list the resources that are required to execute the experiment. They may include, for example: 
  - gstreamer software tools
