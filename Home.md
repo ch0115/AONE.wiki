@@ -45,10 +45,10 @@ Welcome to the AONE wiki!
  
 - **Risk Assessment/Planned Experiments** : the specific tasks planned 
   - **Risks**
-    - Project Risks and plan 
+    - Non-technical risks (Plan, Effort, etc.)
       - Technical background & experianeces of Team members. (Plan : TBD)
       - Role assignment and schedule critical (Plan : TBD)
-    - Technical Risks and plan 
+    - Technical Risks (Technology availability, Performance, etc.) 
       - Allowed software modules for video transations (Plan : TBD)
       - Define "High quality & Low latency" Level (Plan : TBD)
       - Find optimal possible number of conference attendence
