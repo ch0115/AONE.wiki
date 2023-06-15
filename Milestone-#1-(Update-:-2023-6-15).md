@@ -156,7 +156,7 @@ No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 4. Describe Result in the table 
 5. Determin optimial video quality for 3 users, Audio only mode conditions
 
-## Experiment #2 : Detecting Call drop (QA : Performance)
+## Experiment #2 : Detecting Call drop (QA : Availability)
 
 ### Objective
 - To find the system can detect various kind of call drop condition and notify user of that information
