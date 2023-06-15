@@ -63,7 +63,7 @@ Constraint | The system must be completed and verified before the end of the tra
 - Technical difficulty : How difficult the QA is in technical aspect
 - Priority = Impact * 0.6 + Technical difficulty * 0.4
 
-N | Type | Description | QA Scenario | Impact(60%) | Techincal difficulty(40%) | Priority
+N | Type | Description | QA Scenario | Impact | Difficulty | Priority
 -- | -- | -- | -- | -- | -- | --
 1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | When network condition changed (Jitter / Network Bandwidth) for system operation, system will determine & change bandwidth within 1 second to keep communication quality | 6 | 6 | 6
 2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | When network condition changed (Jitter / Network Bandwidth) to the minimum threshold for the video transmission, system will detect the condition within 1 second and change to audio only mode. | 6 | 5 | 5.6
