@@ -63,6 +63,10 @@ Constraint | Video is captured using Laptop's camera
 Constraint | Audio is captured using Laptop's microphone
 Constraint | The system must be completed and verified before the end of the training course.
 
+## Architecturally Significant Requirements (ASR)
+| Requirements | Description |
+|--|--|
+
 ## Design Decision
 | Quality Requirements | Design Decision | Impact | Priority|
 |--|--|--|--|
