@@ -91,7 +91,7 @@ N | Type | Description | QA Scenario | Impact(60%) | Techincal difficulty(40%) |
 N | Type | Description | Tactics | Design Decision | Experiments
 -- | -- | -- | -- | -- | --
 1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
+2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Fault Prevention | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
 3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
 4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
 
