@@ -45,7 +45,7 @@ Welcome to the AONE wiki!
  
 - **Risk Assessment/Planned Experiments** : the specific tasks planned 
   - **Risks**
-      - Project Risks and plan 
+    - Project Risks and plan 
       - Technical background & experianeces of Team members. (Plan : TBD)
       - Role assignment and schedule critical (Plan : TBD)
     - Technical Risks and plan 
