@@ -40,6 +40,8 @@ Activities may include, for example:
 
 **Example**
 
+![image](https://github.com/changjurhee/AONE/assets/101427090/b3f152d3-6c28-4c2f-aba4-d618316cd524)
+
   | Sender | Environemnt | Environemnt | Receiver | Result | Result
 -- | -- | -- | -- | -- | -- | --
 No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
