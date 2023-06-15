@@ -1,9 +1,10 @@
 ***
-**Milestone #1 Approach**
+**Team 1 / Milestone #1 Approach**
 1. Derive **Requirements** (FR, QA, Design constraint) 
 2. Derive **Architectural drivers** (ASR) from requirements  
-3. Determine proper **Tactics & Design decision** to meet Arhitectural drivers
-4. Address **Risks** and Plan **Experiments** to confirm the design decisions 
+3. Address **Risks** from ASR to consider tactics & design decisions. 
+4. Determine proper **Tactics & Design decision** to meet Arhitectural drivers
+and Plan **Experiments** to confirm the design decisions 
 5. Make overall **Project plan** including role, task, milestone (schedule).  
 ***
 
@@ -91,7 +92,7 @@ N | Type | Description | QA Scenario | Impact | Difficulty | Priority
 N | Type | Description | Tactics | Design Decision | Experiments
 -- | -- | -- | -- | -- | --
 1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor  | Turn off video capture/transfer by detecting realtime network conditions. | #E1 Dynamic video quality changes
+2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E1 Dynamic video quality changes
 3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
 4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
 
