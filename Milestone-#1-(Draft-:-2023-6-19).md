@@ -85,6 +85,8 @@ N | Type | Description | Tactics | Design Decision | Experiments
 3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
 4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
 
+***
+
 # Risks
 
 - Non-technical risks (Plan, Effort, etc.)
@@ -97,13 +99,49 @@ N | Type | Description | Tactics | Design Decision | Experiments
   - Network bandwidth & conditions of this office. 
 
 # Experiments
-1. fds
-2. fgdsaf
-3. gfdgfds
-4. gfdgsdf
-5. gfdgfds
 
-## Experiment #1 : Dynamic video quality changes (QA : Performance)
+N | Experiments | Traceability
+-- | -- | --
+1 | Find video transmission method / software | Technical Risk
+2 | Media server architecture feasibility | Technical Risk
+3 | Measurement of receiving video quality (Rend. Jitter, Frame drop) | Technical Risk
+4 | Measurement of network quality (bandwidth) | Technical Risk
+5 | Dynamic video quality changes | Performance QA
+6 | Call drop detection method | Available QA
+
+## Experiment #1 : Find video transmission method / software
+### Objective
+### Expected outcomes
+### Resource required
+### Experiment description
+### Duration
+### Links and references
+
+## Experiment #2 : Media server architecture feasibility
+### Objective
+### Expected outcomes
+### Resource required
+### Experiment description
+### Duration
+### Links and references
+
+## Experiment #3 : Measurement of receiving video quality 
+### Objective
+### Expected outcomes
+### Resource required
+### Experiment description
+### Duration
+### Links and references
+
+## Experiment #4 : Measurement of network quality (bandwidth) 
+### Objective
+### Expected outcomes
+### Resource required
+### Experiment description
+### Duration
+### Links and references
+
+## Experiment #5 : Dynamic video quality changes 
 
 ### Objective
 - To find the optimal video quality within predefined latency threshold under different network conditions using test PI router. 
@@ -164,7 +202,7 @@ No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 4. Describe Result in the table 
 5. Determin optimial video quality for 3 users, Audio only mode conditions
 
-## Experiment #2 : Detecting Call drop (QA : Availability)
+## Experiment #6 : Call drop detection method (QA : Availability)
 
 ### Objective
 - To find the system can detect various kind of call drop condition and notify user of that information
