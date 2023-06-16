@@ -80,10 +80,10 @@ N | Type | Description | QA Scenario | Impact | Difficulty | Priority
 
 N | Type | Description | Tactics | Design Decision | Experiments
 -- | -- | -- | -- | -- | --
-1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E1 Dynamic video quality changes
+1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E5 Dynamic video quality changes
+2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E5 Dynamic video quality changes
 3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
+4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E6 Call drop experiments
 
 ***
 
@@ -93,10 +93,11 @@ N | Type | Description | Tactics | Design Decision | Experiments
   - Technical background & experianeces of Team members. 
   - Role assignment and schedule critical
 - Technical Risks (Technology availability, etc.)
-  - Find proper open source software modules and enough time to reference codes / documents for video transations 
-  - Find optimal video quality to gurantee communiation availability. 
-  - Find way for client to check current network conditions
-  - Network bandwidth & conditions of this office. 
+  - Find proper open source software modules and enough time to reference codes / documents for video transations (#E1)
+  - Client to send video data Peer to Peer or to Server.
+  - How to judge optimal video quality to gurantee communiation availability. (#E3)
+  - How to judge current network quality (Network bandwidth, conditions) (#E4)
+
 
 # Experiments
 
