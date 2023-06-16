@@ -111,31 +111,51 @@ N | Experiments | Traceability
 
 ## Experiment #1 : Find video transmission method / software
 ### Objective
+- To find an appropriate technical method to implement the video transmission function from the implementation point of view.
 ### Expected outcomes
+ - Technical implementation method for video transmission
 ### Resource required
+ - TBD
 ### Experiment description
+ - TBD
 ### Duration
+ - TBD
 ### Links and references
+ - TBD
 
 ## Experiment #2 : Media server architecture feasibility
 ### Objective
+- When the server and several clients make a conference call by video transmission, find out how to transfer the video data of the client to the other party. (EG. HESH network, STAR network)
 ### Expected outcomes
+- Multiple video transmission network scheme to be applied to our system
 ### Resource required
+- TBD
 ### Experiment description
+- TBD
 ### Duration
+- TBD
 ### Links and references
 
 ## Experiment #3 : Measurement of receiving video quality 
 ### Objective
+- Technical review to see if there is a way for the client to check the quality of the video received from the server/or the other party
+- Software module to quantify the receiving video quality. 
 ### Expected outcomes
+- TBD
 ### Resource required
+- TBD
 ### Experiment description
+- TBD
 ### Duration
+- TBD
 ### Links and references
+- TBD
 
 ## Experiment #4 : Measurement of network quality (bandwidth) 
 ### Objective
+- Technical review to see if the client can measure/determine the network bandwidth currently configured
 ### Expected outcomes
+- Software module to quantify the network bandwidth(quality) 
 ### Resource required
 ### Experiment description
 ### Duration
@@ -144,13 +164,13 @@ N | Experiments | Traceability
 ## Experiment #5 : Dynamic video quality changes 
 
 ### Objective
-- To find the optimal video quality within predefined latency threshold under different network conditions using test PI router. 
-- Team will find best video quality to meet low latency in fixed buffer size.
-- Team will define lowest possible video quality for audio only mode.
-- Team will design software to change video quality dynamically using rendering jitter & frame drop. 
+- To find the optimal transmission video quality depends on current network and receiving video status 
+- Find best video quality to meet low latency in fixed buffer size.
+- Define lowest possible video quality for audio only mode.
+- Design software to change video quality dynamically using rendering jitter & frame drop. 
 
 ### Expected outcome
-- Video quality and error esult to find optimal video quality variables in 3 users conference call condition
+- Video quality and error esult to find optimal video quality variables in 4 users conference call condition
 - Client module for dynamic video quality changes 
 
 No. | Sender | Environment | Receiver | Result
