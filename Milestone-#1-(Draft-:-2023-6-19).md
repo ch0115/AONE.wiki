@@ -75,6 +75,16 @@ N | Type | Description | QA Scenario | Impact | Difficulty | Priority
 7 | Modifiability | Provide the ability for the developer/maintainer to easily add or replace codecs | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
 8 | Modifiability | Provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
 
+# ASR & Design decisions 
+- Key QA requirement, Tactics, Design decision, Experiments plan, Risk assessment
+
+N | Type | Description | Tactics | Design Decision | Experiments
+-- | -- | -- | -- | -- | --
+1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
+2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E1 Dynamic video quality changes
+3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
+4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
+
 # Risks
 
 - Non-technical risks (Plan, Effort, etc.)
@@ -86,15 +96,12 @@ N | Type | Description | QA Scenario | Impact | Difficulty | Priority
   - Find way for client to check current network conditions
   - Network bandwidth & conditions of this office. 
 
-# ASR & Design decisions 
-- Key QA requirement, Tactics, Design decision, Experiments plan, Risk assessment
-
-N | Type | Description | Tactics | Design Decision | Experiments
--- | -- | -- | -- | -- | --
-1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E1 Dynamic video quality changes
-3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
+# Experiments
+1. fds
+2. fgdsaf
+3. gfdgfds
+4. gfdgsdf
+5. gfdgfds
 
 ## Experiment #1 : Dynamic video quality changes (QA : Performance)
 
