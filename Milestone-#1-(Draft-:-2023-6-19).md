@@ -186,83 +186,33 @@ N | Experiments |   | Traceability
 - Video quality & Network status tables
 - Prototype code for dynamic video quality changes
 
-<Example>
+<Example #1>
 No. | Sender | Environment | Receiver | Result
 -- | -- | -- | -- | --
 1 | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth | buffer size (latency, query for customer) | rendering jitter, drop
 
-  | Sender | Environemnt | Environemnt | Receiver | Result | Result
+<Example #2>
+Case | Jitter | Bandwidth | Video quality level | Video resolution | Video BitRate | Video FPS
 -- | -- | -- | -- | -- | -- | --
-No. | BitRate  | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
-1 | 64kpbs | 100mpbs | 30 | 100 | - | -
-2 | 64kpbs | 200mpbs | 30 | 100 | - | -
-3 | 64kpbs | 100mpbs | 50 | 100 | - | -
-4 | 64kpbs | 200mpbs | 50 | 100 | - | -
-5 | 64kpbs | 100mpbs | 30 | 200 | - | -
-6 | 64kpbs | 200mpbs | 30 | 200 | - | -
-7 | 64kpbs | 100mpbs | 50 | 200 | - | -
-8 | 64kpbs | 200mpbs | 50 | 200 | - | -
-9 | 128kbps | 100mpbs | 30 | 100 | - | -
-10 | 128kbps | 200mpbs | 30 | 100 | - | -
-11 | 128kbps | 100mpbs | 50 | 100 | - | -
-12 | 128kbps | 200mpbs | 50 | 100 | - | -
-13 | 128kbps | 100mpbs | 30 | 200 | - | -
-14 | 128kbps | 200mpbs | 30 | 200 | - | -
-15 | 128kbps | 100mpbs | 50 | 200 | - | -
-16 | 128kbps | 200mpbs | 50 | 200 | - | -
-17 | 256kbps | 100mpbs | 30 | 100 | - | -
-18 | 256kbps | 200mpbs | 30 | 100 | - | -
-19 | 256kbps | 100mpbs | 50 | 100 | - | -
-20 | 256kbps | 200mpbs | 50 | 100 | - | -
-21 | 256kbps | 100mpbs | 30 | 200 | - | -
-22 | 256kbps | 200mpbs | 30 | 200 | - | -
-23 | 256kbps | 100mpbs | 50 | 200 | - | -
-24 | 256kbps | 200mpbs | 50 | 200 | - | -
-
-
-![image](https://github.com/BrunoYoo/SAT/assets/101427090/b8ad8ef4-0a5c-46eb-9c83-997a00a99695)
+1 | 0 | 500mbps | High | 1080p | 256kbps | 30fps
+2 | 50 | 300mbps | Mid | 720p | 128kbps | 30fps
+3 | 100 | 200mps | Low | 480p | 64kpbs | 15fps
+4 | 150 | 100mbps | Audio Only | NA | NA | NA
 
 ### Resource required
 - GSteamer CLI tool
 - 5 laptops yo tun GStreamer CLI tool
-- Rasbery PI Test router to change network condition (Drop, Jitter, Bandwidth)
+- PI Test router to change network condition 
 
 ### Experiment description
 ![image](https://github.com/BrunoYoo/SAT/assets/101427090/c8e96709-f64f-40f8-beec-9d2ffb9fc71b)
 
-1. Setup 3 laptops in PI network environment 
-2. Change each of 3 laptops variable (Video quality, Buffer size)
-3. Change PI router's variable (drop, jitter, bandwidth)
-4. Describe Result in the table 
-5. Determin optimial video quality for 3 users, Audio only mode conditions
+- Setup 3 laptops in PI network environment
+- Change each of 5 laptops variable (Video quality)
+- Change PI router's variable (drop, jitter, bandwidth)
+- Describe Result in the table
 
-## Experiment #6 : Call drop detection method (QA : Availability)
 
-### Objective
-- To find the system can detect various kind of call drop condition and notify user of that information
-- Team will find best possible Headbeat signal information & repeat time
-
-### Expected outcome
-- Proper heart beat repeat time (TBD)
-- Client module for call drop detection
-
-### Resource required
-- 2 laptops 
-- Intermediate client software which support only 1:1 TCP connection
-- Rasbery PI Test router to make local network. 
-
-### Experiment description
-
-![image](https://github.com/BrunoYoo/SAT/assets/101427090/cad885ea-222b-412f-a20a-9e34f9a719db)
-
-1. Setup 2 laptops in PI network environment 
-2. Each client have below basic call session features. 
-  1. Request call 
-  2. Answer call 
-  3. End call
-  4. Disconnect TCP connection (for engineering purpose)
-3. Make active call session between two clients. 
-4. Disconnect TCP in one client and check the other clients detects call drop and notify user of that information
 
 # Project Plan (Roadmap)
 
@@ -280,8 +230,8 @@ No. | BitRate  | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitte
       - Sumission Milestone #1
     - **W2 : Design & Implementation**
       - Design more detailed architecture
-      - Experiment #1 : Dynamic video quality changes
-      - Experiment #2 : Detecting call drop
+      - Experiment #1 
+      - Experiment #2 
       - Implement basic Client application. (eg. Log console and several buttons for test)
       - Impelment basic Server applications. (eg. Log console and several buttons for test) 
       - Implement Client's P2P transaction module for video / audio including device driver interface
@@ -291,12 +241,15 @@ No. | BitRate  | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitte
       - Implement Client's Session manager. 
       - Implement Server's Session manager. 
       - Implement Server's database scheme & directory service. 
+      - Experiment #3
+      - Experiment #4 
       - Sumission Milestone #2
     - **W4 : Implementation & Integration**
       - Implement Client's User/Contact manager
       - Implement Server's User/Contact manager
       - Refine Client's UX for final evaluation
       - Refine Server's UX for final evaluation
+      - Experiment #5
     - **W5 : System / Integration test**
       - Test & Validate overall features. 
       - Debug & improve system quality
