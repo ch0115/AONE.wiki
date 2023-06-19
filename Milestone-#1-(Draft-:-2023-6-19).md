@@ -41,52 +41,50 @@
 24 | Call session | System shall provide user voice activation detection (VAD) during active call / conference status
 25 | Call session | System shall provides a graphical highlight to identify which participant is currently speaking during active call / conference status
 
-<!--EndFragment-->
-</body>
-</html>
-
-<!--EndFragment-->
-</body>
-</html>
 
 ## Design Constraint
 
-Type | Description
+-- | Description
 -- | --
-Constraint | NOT allowed to use any Session Initiation Protocols (SIP) or any VoIP libraries in source code or library form
-Constraint | Operating system should be Microsoft Windows 10 or 11.
-Constraint | Developer tool should be Microsoft Visual Studio Community 2022 (64-bit) Version 17.5.5 or later
-Constraint | Utilize LG’s Wi-Fi network for normal application development, testing and demonstrations.  If desired, LG may provide teams with individual Wi-Fi routers.
-Constraint | Use their own laptops for software development and to execute the user application and server software.
-Constraint | Video is captured using Laptop's camera
-Constraint | Audio is captured using Laptop's microphone
-Constraint | The system must be completed and verified before the end of the training course.
+1 | System cannot be implemented using source code or libraries of other Session Initiation Protocol (SIP) or other VOIP solutions.
+2 | System must operate on Microsoft Windows 10 or 11.
+3 | System must be implemented using Microsoft Visual Studio Community 2022 (64-bit) Version 17.5.5 or later.
+4 | System must utilize LG’s Wi-Fi network and PI4 test routers for application development, testing and demonstrations.
+5 | System must be developed/demonstrated using the personal laptops of the training participants.
+6 | System must use the video camera built into the laptop for video transmission of direct call / conference call.
+7 | System must use the microphone built into the laptop for audio transmission of direct call / conference call.
+8 | System shall support conference calling with maximum 10 participants
+
 
 ## Quality Attribute 
 - Impact : How much QA affet architectual decision. 
 - Technical difficulty : How difficult the QA is in technical aspect
 - Priority = Impact * 0.6 + Technical difficulty * 0.4
 
-N | Type | Description | QA Scenario | Impact | Difficulty | Priority
+N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 -- | -- | -- | -- | -- | -- | --
-1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | When network condition changed (Jitter / Network Bandwidth) for system operation, system will determine & change bandwidth within 1 second to keep communication quality | 6 | 6 | 6
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | When network condition changed (Jitter / Network Bandwidth) to the minimum threshold for the video transmission, system will detect the condition within 1 second and change to audio only mode. | 6 | 5 | 5.6
-3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | When at least 4 participants joined to conference call session in system under normal network condition, the call (Setup, conferene, echo canel, clear voice, video) should work under 20% of video frame drop rate. | 7 | 5 | 6.2
-4 | Availability | System shall check unexpected call drop and notify user of proper information | When active call dropped by unexpected conditions, System will detect this condition and notify user proper message within 3 seconds | 5 | 4 | 4.6
-5 | Security | System shall save user password in secure way not to expored by attackers who extract user data from server | When attackers extract user data from server in any cases, user password data should not be identified. | 3 | 3 | 3
-6 | Security | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | Even if communication data between server and client is leaked by an outsider, communication must be encrypted so that original raw data should not be exposed. | 3 | 3 | 3
-7 | Modifiability | Provide the ability for the developer/maintainer to easily add or replace codecs | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
-8 | Modifiability | Provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+1 | If the capacity of the network reduces, the system will maintain the call connection and there will be no noticeable delay or degradation in the quality of the audio and video connection and no noticeable lag will be introduced. | Performance | When network capability changed for system operation, system will keep call quality as MOS level 3 grade (Fair) | 8 | 8 | 8
+2 | System shall support audio only call mode to maintain call session in poor network condition | Availability | When network quality reduced, system will detect the condition and change to audio only mode to maintain call connection. | 7 | 7 | 7
+3 | System shall check unexpected call drop and notify user of proper information | Availability | When active call dropped by unexpected conditions, System will detect this condition and notify user proper message within 3 seconds | 5 | 4 | 4.6
+4 | System shall save user password in secure way not to expored by attackers who extract user data from server | Security | When attackers extract user data from server in any cases, user password data should not be identified. | 3 | 3 | 3
+5 | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | Security | Even if communication data between server and client is leaked by an outsider, communication must be encrypted so that original raw data should not be exposed. | 3 | 3 | 3
+6 | System shall provide the ability for the developer/maintainer to easily add or replace codecs | Modifiability | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+7 | System shall provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | Modifiability | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+8 | System shall respond user and notify quickly as possible to user for every user requests. | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every user's feature request. (Login, Request/End/Reject call, Search contact, Reserve/Join conference...) | 3 | 3 | 3
+9 | System shall respond and notify quickly as possible to user for every external events | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every external events. (Incoming/Remote reject/Drop call, conference notification) | 2 | 3 | 2.4
+10 | The system must be able to store a sufficient number of contacts. | Performance | When a user requests contact registration, the system must be able to register up to 100 contacts. | 2 | 2 | 2
+11 | The system must be able to store a sufficient number of conference call reservations. | Performance | When a user requests conference call reservation, the system must be able to register up to 30. | 2 | 2 | 2
+
 
 # ASR & Design decisions 
 - Key QA requirement, Tactics, Design decision, Experiments plan, Risk assessment
 
-N | Type | Description | Tactics | Design Decision | Experiments
+N | Type | Description | Tactics | Design Decision | Related Experiments
 -- | -- | -- | -- | -- | --
-1 | Performance | System shall adjust bandwidth as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E5 Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service  | Turn off video capture/transfer by detecting realtime network conditions. | #E5 Dynamic video quality changes
-3 | Performance | System shall support Conference calling setup & conference calling with at least 4 participants (echo cancel, clear voice, video) | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
-4 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E6 Call drop experiments
+1 | Performance | If the capacity of the network reduces, the system will maintain the call connection and there will be no noticeable delay or degradation in the quality of the audio and video connection and no noticeable lag will be introduced. | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | 1. Find video transmission method / software<br>2. Check MESH/STAR topology architecture feasibility <br>3. Measurement of network quality <br>4. Measurement of receiving video quality
+2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service | Turn off video capture/transfer by detecting realtime network conditions. | 1. Find video transmission method / software<br>2. Check MESH/STAR topology architecture feasibility <br>3. Measurement of network quality <br>4. Measurement of receiving video quality
+3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | NA
+
 
 ***
 
