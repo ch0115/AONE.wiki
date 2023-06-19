@@ -205,13 +205,12 @@ Case | Jitter | Bandwidth | Video quality level | Video resolution | Video BitRa
 - PI Test router to change network condition 
 
 ### Experiment description
-![image](https://github.com/BrunoYoo/SAT/assets/101427090/c8e96709-f64f-40f8-beec-9d2ffb9fc71b)
+![image](https://github.com/changjurhee/AONE/assets/101427090/8539f114-b624-4e5e-8128-a46ee110d584)
 
 - Setup 3 laptops in PI network environment
 - Change each of 5 laptops variable (Video quality)
 - Change PI router's variable (drop, jitter, bandwidth)
 - Describe Result in the table
-
 
 
 # Project Plan (Roadmap)
