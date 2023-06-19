@@ -90,98 +90,110 @@ N | Type | Description | Tactics | Design Decision | Related Experiments
 
 # Risks
 
-- Non-technical risks (Plan, Effort, etc.)
-  - Technical background & experianeces of Team members. 
-  - Role assignment and schedule critical
-- Technical Risks (Technology availability, etc.)
-  - Find proper open source software modules and enough time to reference codes / documents for video transations (#E1)
-  - Client to send video data Peer to Peer or to Server.
-  - How to judge optimal video quality to gurantee communiation availability. (#E3)
-  - How to judge current network quality (Network bandwidth, conditions) (#E4)
-
+N | Type | Risk | Related Experiments
+-- | -- | -- | --
+1 | Non-technical risks | Technical background & experianeces of Team members to meet project schedule | -
+2 | Technical Risks | Need reference / open source module for video transmission & quality configurations (Configuable codec, bitrate, etc) | 1. Find video transmission method / software
+3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | 2. Check MESH/STAR topology architecture feasibility
+4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | 3. Measurement of network quality
+5 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | 4. Measurement of receiving video quality (Rend. Jitter, Frame drop)
+6 | Technical Risks | Find optimal video quality to gurantee communiation availability. | 5. Dynamic video quality changes
 
 # Experiments
 
-N | Experiments | Traceability
--- | -- | --
-1 | Find video transmission method / software | Technical Risk
-2 | Media server architecture feasibility | Technical Risk
-3 | Measurement of receiving video quality (Rend. Jitter, Frame drop) | Technical Risk
-4 | Measurement of network quality (bandwidth) | Technical Risk
-5 | Dynamic video quality changes | Performance QA
-6 | Call drop detection method | Available QA
+N | Experiments |   | Traceability
+-- | -- | -- | --
+1 | Find video transmission method / software |   | Technical Risk, ASR
+2 | Check MESH/STAR topology architecture feasibility |   | Technical Risk, ASR
+3 | Measurement of network quality (eg bandwidth) |   | Technical Risk, ASR
+4 | Measurement of receiving video quality (eg. Rendering Jitter, Frame drop, Frame rate) |   | Technical Risk, ASR
+5 | Dynamic video quality changes |   | Technical Risk, ASR
 
 ## Experiment #1 : Find video transmission method / software
 ### Objective
-- To find an appropriate technical method to implement the video transmission function from the implementation point of view.
+ - Find an appropriate technical method to transmit video.
 ### Expected outcomes
- - Technical implementation method for video transmission
+ - List of video transmission method / software (e.g. Re-use project sample, integrate GStreamer library)
 ### Resource required
- - TBD
+ - Reference documentation or other reading materials
 ### Experiment description
- - TBD
+ - Research technical information of VOIP, Open Source, ETC
+ - (TBD) Check if operation can be verified by CLI or Code Integration of GStreamer library. 
 ### Duration
- - TBD
+ - 1W
 ### Links and references
- - TBD
+ - http://gstreamer.freedesktop.org
 
-## Experiment #2 : Media server architecture feasibility
+## Experiment #2 : Check MESH/STAR topology architecture feasibility 
 ### Objective
-- When the server and several clients make a conference call by video transmission, find out how to transfer the video data of the client to the other party. (EG. HESH network, STAR network)
+- To verify the feasibility of real-time video transmission between multiple users, receiving the streams, combining them through a media server, and retransmitting them.
 ### Expected outcomes
-- Multiple video transmission network scheme to be applied to our system
+- Report/table comparing 2+ technologies/products/design alternatives (MESH and STAR network)
 ### Resource required
-- TBD
+- Reference documentation or other reading materials
 ### Experiment description
-- TBD
+- Research on the Internet for alternatives
+- Study the documentation of a tool/framework
+- (TBD) If possible, conduct testing through demo SW
 ### Duration
-- TBD
+- 1W
 ### Links and references
+- https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
+- https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
 
-## Experiment #3 : Measurement of receiving video quality 
+## Experiment #3 : Measurement of network quality (eg bandwidth) 
 ### Objective
-- Technical review to see if there is a way for the client to check the quality of the video received from the server/or the other party
-- Software module to quantify the receiving video quality. 
+- Find feasibility of getting real-time network status
 ### Expected outcomes
-- TBD
+- Techical feasibility (Method or reference code) of network quality measurement
 ### Resource required
-- TBD
+- Reading materials (eg. iPerf)
 ### Experiment description
-- TBD
+- Research on the Internet for technical approach
+- Study the documentation of a tool/framework
+- (TBD) Run tests/benchmarks with reference/sample code
 ### Duration
-- TBD
+- 1W
 ### Links and references
-- TBD
+- https://appia.tistory.com/606
 
-## Experiment #4 : Measurement of network quality (bandwidth) 
+## Experiment #4 : Measurement of receiving video quality (eg. Rendering Jitter, Frame drop, Frame rate)
 ### Objective
-- Technical review to see if the client can measure/determine the network bandwidth currently configured
+- Find a way for the client to check the quality of the video received from the server/or the other party
 ### Expected outcomes
-- Software module to quantify the network bandwidth(quality) 
+- Feasibility (Method or reference code) of receiving video quality measurement 
 ### Resource required
+- Reading materials
+- Project Sample code
+- GStreamer open source library 
+- PI Test router to change network condition
 ### Experiment description
+- Study the documentation of tool/framework
+- Transfer video data under poor network condition (using PI4)
+- Validate any reference / candidate technology to check incoming video data
 ### Duration
+- 1W
 ### Links and references
 
 ## Experiment #5 : Dynamic video quality changes 
 
 ### Objective
-- To find the optimal transmission video quality depends on current network and receiving video status 
-- Find best video quality to meet low latency in fixed buffer size.
+- Find the optimal video quality based on network conditions to maintain call quality
 - Define lowest possible video quality for audio only mode.
-- Design software to change video quality dynamically using rendering jitter & frame drop. 
+- Implement software to change video quality dynamically depends on network condition. 
 
 ### Expected outcome
-- Video quality and error esult to find optimal video quality variables in 4 users conference call condition
-- Client module for dynamic video quality changes 
+- Video quality & Network status tables
+- Prototype code for dynamic video quality changes
 
+<Example>
 No. | Sender | Environment | Receiver | Result
 -- | -- | -- | -- | --
 1 | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth | buffer size (latency, query for customer) | rendering jitter, drop
 
   | Sender | Environemnt | Environemnt | Receiver | Result | Result
 -- | -- | -- | -- | -- | -- | --
-No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
+No. | BitRate  | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 1 | 64kpbs | 100mpbs | 30 | 100 | - | -
 2 | 64kpbs | 200mpbs | 30 | 100 | - | -
 3 | 64kpbs | 100mpbs | 50 | 100 | - | -
