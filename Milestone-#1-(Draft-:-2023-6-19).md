@@ -13,38 +13,41 @@
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/94ac9e19-b2d8-457d-bd3a-ecef44f92df3)
 
-Category | Description
--- | --
-User management | System shall provide to register/ store user account with Email and password
-User management | System shall provide to update / change user account for Email and password
-User management | System shall provide to add / update user information such as Name, First Name, Address
-User management | System shall provide the ability for the administrator to view user accounts and disable, enable, and delete user accounts.
-User management | System shall assign the user a unique contact identification name (contact identifier) for each user account using e-mail address or some other name chosen by the user if it does not conflict with other user’s contact identifiers already in the system.
-User management | System shall provide a directory services capability that maps a device’s contact identifier to its current IP address.
-User management | System shall notify the directory services component of the backend server of IP changes.
-User management | System shall provide to create contact list by searching users by name, first name, address, email or contact identifier
-User management | System shall provide to show contact list that user created
-User Interface | Application shall be brought to the foreground during an incoming call.
-User Interface | System shall allow user to input server IP address for interactions.
-Device driver (Video) | System shall capture video from Laptop's camera for direct call & video conference
-Device driver (Video) | System shall show direct call / video conference participants streaming video clip transferred via WiFi Network
-Device driver (Audio) | System shall capture audio from Laptop's microphone for direct call & video conference
-Device driver (Audio) | System shall play direct call / video conference audio transferred via WiFi Network
-Device driver (Audio) | System shall provide acoustic echo cancellation (AEC) while captureing audio
-Device driver (Audio) | System shall provide voice activation detection (VAD) while capturing audio and the user application shall not send voice data during periods of silence when the user is not speaking.
-Direct call | System shall provide user to request Direct call with one participant contact identifier
-Direct call | System shall provide user to request Direct call using using contacts list
-Direct call | System shall show user of Direct call status and outcome (answered, busy or rejected) during the call initiation
-Direct call | System shall notify user of Direct call status (Termination, Lost connection, conference status) during the active call status
-Direct call | System shall show Direct call participant with their contact data with Name instead of contact identifier
-Direct call | System shall notify users of lost Direct call connection
-Direct call | System shall provide user to end the Direct call at any time.
-Conference call | System shall provide to request/schedule Conference call with participant contact identifiers for particular date, time, and duration.
-Conference call | System shall manage conference call IDs and distribute to participant via user application in an upcoming conference meeting list or via email
-Conference call | System shall show Conference call participants info with their contact data with Name instead of contact identifier
-Conference call | System shall notify user of Conference call status (Connection, Termination, Lost connection, conference status) with UX (Graphic / Text Notification) to user
-Conference call | System shall provide user to end the Conference call at any time.
-Conference call | System shall provides a graphical highlight to identify which participant is currently speaking.
+-- | Category | Description
+--| -- | --
+1 | User account | System shall allow user to register account with email and password If there is no user who has already registered with the same email
+2 | User account | System shall allow user to change user information.
+3 | User account | System shall provide user to log in using the previously registered email and password and server ID address in order to acquire the permission to use the system
+4 | User account | System shall allow administrator to view / enable / disable / delete user accounts
+5 | User account | System shall allow user to create own contact list by searching other registered user accounts using Email or Name
+6 | User account | System shall allow user to add / remove contact item from own contact list.
+7 | User Interface | System shall brought application to the foreground when incoming call alerts while application is minimized or another app is in foreground
+8 | Direct call | System shall allow user to initiate direct call using previously created contacts list
+9 | Direct call | System shall allow user to cancel direct call during call initiation
+10 | Direct call | System shall allow user to end direct call while direct call is in active state
+11 | Direct call | System shall show user outgoing status after call initiation until receiving user takes an action
+12 | Direct call | System shall show user rejected information from remote user during direct call initiation
+13 | Direct call | System shall show user state informations (User Busy, Dropped, Network error) during direct call initiation.
+14 | Direct call | System shall show user incoming direct call notification during idle status.
+15 | Direct call | System shall allow user to answer or reject incoming call via incoming direct call notification
+16 | Conference call | System shall allow user to register(schedule) Conference call with participant's information and date, time, and duration.
+17 | Conference call | System shall notify all participants of the conference call about the conference started when the registered conference start time of conference arrived
+18 | Conference call | System shall allow user to join conference sessions that include users when the current time is the same as the Conference's time
+19 | Conference call | System shall allow user to quit conference session during active conference call status
+20 | Call session | System shall show video of every participants during active call / conference status
+21 | Call session | System shall show contact information of every participants during active call / conference status
+22 | Call session | System shall play audio of every participaints during active call / conference status
+23 | Call session | System shall provide user acoustic echo cancellation (AEC) during active call / conference status
+24 | Call session | System shall provide user voice activation detection (VAD) during active call / conference status
+25 | Call session | System shall provides a graphical highlight to identify which participant is currently speaking during active call / conference status
+
+<!--EndFragment-->
+</body>
+</html>
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## Design Constraint
 
