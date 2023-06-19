@@ -11,7 +11,9 @@
 # Requirements
 ## Functional Requirements
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/94ac9e19-b2d8-457d-bd3a-ecef44f92df3)
+![image](https://github.com/changjurhee/AONE/assets/101427090/21b8ecb7-c413-4ca0-92e0-06da920203a7)
+![image](https://github.com/changjurhee/AONE/assets/101427090/5260b87a-e91c-406a-8066-8e7c42cb012b)
+
 
 -- | Category | Description
 --| -- | --
