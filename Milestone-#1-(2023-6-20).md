@@ -65,28 +65,30 @@
 
 N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 -- | -- | -- | -- | -- | -- | --
-1 | If the capacity of the network reduces, the system will maintain the call connection and there will be no noticeable delay or degradation in the quality of the audio and video connection and no noticeable lag will be introduced. | Performance | When network capability changed for system operation, system will keep call quality as MOS level 3 grade (Fair) | 8 | 8 | 8
-2 | System shall support audio only call mode to maintain call session in poor network condition | Availability | When network quality reduced, system will detect the condition and change to audio only mode to maintain call connection. | 7 | 7 | 7
-3 | System shall check unexpected call drop and notify user of proper information | Availability | When active call dropped by unexpected conditions, System will detect this condition and notify user proper message within 3 seconds | 5 | 4 | 4.6
-4 | System shall save user password in secure way not to expored by attackers who extract user data from server | Security | When attackers extract user data from server in any cases, user password data should not be identified. | 3 | 3 | 3
-5 | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | Security | Even if communication data between server and client is leaked by an outsider, communication must be encrypted so that original raw data should not be exposed. | 3 | 3 | 3
-6 | System shall provide the ability for the developer/maintainer to easily add or replace codecs | Modifiability | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
-7 | System shall provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | Modifiability | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
-8 | System shall respond user and notify quickly as possible to user for every user requests. | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every user's feature request. (Login, Request/End/Reject call, Search contact, Reserve/Join conference...) | 3 | 3 | 3
-9 | System shall respond and notify quickly as possible to user for every external events | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every external events. (Incoming/Remote reject/Drop call, conference notification) | 2 | 3 | 2.4
-10 | The system must be able to store a sufficient number of contacts. | Performance | When a user requests contact registration, the system must be able to register up to 100 contacts. | 2 | 2 | 2
-11 | The system must be able to store a sufficient number of conference call reservations. | Performance | When a user requests conference call reservation, the system must be able to register up to 30. | 2 | 2 | 2
+1 | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Performance | When network capacity changed for system in normal operation condition, system will maintain call quality without user noticeable lag or delay | 9 | 8 | 8.6
+2 | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Performance | When amount of network jitter increased for system in normal operation condition, system will maintain call quality without user noticeable lag or delay | 8 | 8 | 8
+3 | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Availability | When amount of packet/data loss increased for system in normal operation condition, system will detect this abnormal condition and recover to maintain call quality | 8 | 8 | 8
+4 | System shall support audio only call mode to maintain call session in poor network condition | Availability | When network capacity reduced not to send video data for every participants, system will detect the condition and change to audio only mode to maintain call connection. | 7 | 7 | 7
+5 | System shall check unexpected call drop and notify user of proper information | Availability | When active call dropped by unexpected conditions, System will detect this condition and notify user proper message within 3 seconds | 5 | 4 | 4.6
+6 | System shall save user password in secure way not to expored by attackers who extract user data from server | Security | When attackers extract user data from server in any cases, user password data should not be identified. | 3 | 3 | 3
+7 | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | Security | Even if communication data between server and client is leaked by an outsider, communication must be encrypted so that original raw data should not be exposed. | 3 | 3 | 3
+8 | System shall provide the ability for the developer/maintainer to easily add or replace codecs | Modifiability | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+9 | System shall provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | Modifiability | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+10 | System shall respond user and notify quickly as possible to user for every user requests. | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every user's feature request. (Login, Request/End/Reject call, Search contact, Reserve/Join conference...) | 3 | 3 | 3
+11 | System shall respond and notify quickly as possible to user for every external events | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every external events. (Incoming/Remote reject/Drop call, conference notification) | 2 | 3 | 2.4
+12 | The system must be able to store a sufficient number of contacts. | Performance | When a user requests contact registration, the system must be able to register up to 100 contacts. | 2 | 2 | 2
+13 | The system must be able to store a sufficient number of conference call reservations. | Performance | When a user requests conference call reservation, the system must be able to register up to 30. | 2 | 2 | 2
 
 
 # ASR & Design decisions 
 - Key QA requirement, Tactics, Design decision, Experiments plan, Risk assessment
 
-N | Type | Description | Tactics | Design Decision | Related Experiments
+N | Type | Description | Tactics | Design Decision | Experiments to verify design decisions.
 -- | -- | -- | -- | -- | --
-1 | Performance | If the capacity of the network reduces, the system will maintain the call connection and there will be no noticeable delay or degradation in the quality of the audio and video connection and no noticeable lag will be introduced. | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | 1. Find video transmission method / software<br>2. Check MESH/STAR topology architecture feasibility <br>3. Measurement of network quality <br>4. Measurement of receiving video quality <br>5. Dynamic video quality changes
-2 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service | Turn off video capture/transfer by detecting realtime network conditions. | 1. Find video transmission method / software<br>2. Check MESH/STAR topology architecture feasibility <br>3. Measurement of network quality <br>4. Measurement of receiving video quality <br>5. Dynamic video quality changes
-3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | NA
-
+1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | Change video quality dynamically by calculating network bandwidth and number of participants. | Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants,
+2 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Manage work requests | Detect network jitter and change receiving buffer in UDP receiver module | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+4 | Availability | System shall support audio only call mode to maintain call session in poor network condition | Monitor, Removal from service | Turn off video transmission and change to audio only mode based on network bandwidth and number of participants | Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants,
 
 ***
 
@@ -166,17 +168,29 @@ N | Experiments | Traceability
 ### Experiment description
  - TBD
 ### Duration
-- 1W
+ - 1W
 ### Links and references
+ - TBD
 
 # Project Plan (Roadmap)
 
-  - Division of roles
-    - Architecture Documentation 
-    - System development
-      - Client (Window Application)
-      - Server (Backend Application)
-    - Experiments & Evaluation Test
+  - Roles
+
+  ![image](https://github.com/changjurhee/AONE/assets/101427090/8766bb96-1222-4c5e-bdb2-77dc0e94ae74)
+
+Category | Jobs | Technical approach | Feature to implement | LEAD | Support
+-- | -- | -- | -- | -- | --
+Client | UX / Main | Windows App / MFC / ETC | UX, Workflow | Changju.Rhee | Byungwook.Yoo
+Client | Video Client | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive, EndDetection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
+Client | Audio Client | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive, EndFeatures : VAD AECDetection : Jitter, Packet Drop | Junsoo.Park | Doosan.Baek
+Client | Session Client | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
+Server | UX / Main | Windows App / MFC / ETC | UX | Changju.Rhee | Byungwook.Yoo
+Server | Video Server | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive, EndDetection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
+Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive, EndDetection : Jitter, Packet Drop | Doosan.Baek | Doosan.Baek
+Server | Session Server | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
+
+![image](https://github.com/changjurhee/AONE/assets/101427090/6586499a-7aff-49db-a68c-1add9bffc6bc)
+
   - Scheudle
     - **W1 : Analysis & Design**
       - Analysis requirement and define architecture drivers. 
