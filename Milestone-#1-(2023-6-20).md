@@ -2,9 +2,9 @@
 **Team 1 / Milestone #1 Approach**
 1. Derive **Requirements** (FR, QA, Design constraint) 
 2. Derive **Architectural drivers** (ASR) from requirements  
-3. Determine proper **Tactics & Design decision** to meet Arhitectural drivers
+3. Determine proper **Tactics & Design decision** to satisfy Arhitectural drivers
 4. Derive **Risks** in technical / non-technical aspect. 
-5. Plan **Experiments** to confirm our design decisions and to address risks. 
+5. Plan **Experiments** to confirm our design decisions from ASR and to address risks. 
 6. Make overall **Project plan** including role, task, milestone (schedule).  
 ***
 
