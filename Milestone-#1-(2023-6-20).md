@@ -174,9 +174,9 @@ N | Experiments | Traceability
 
 # Project Plan (Roadmap)
 
-  - Roles
+## Roles
 
-  ![image](https://github.com/changjurhee/AONE/assets/101427090/8766bb96-1222-4c5e-bdb2-77dc0e94ae74)
+![image](https://github.com/changjurhee/AONE/assets/101427090/bd32e55a-e3d3-44ab-abe6-45cd3d40f5fe)
 
 Category | Jobs | Technical approach | Feature to implement | LEAD | Support
 -- | -- | -- | -- | -- | --
@@ -189,36 +189,35 @@ Server | Video Server | Understanding TCP sample  Integrating GStreamer or other
 Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive, EndDetection : Jitter, Packet Drop | Doosan.Baek | Doosan.Baek
 Server | Session Server | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
 
+## Roadmap
 ![image](https://github.com/changjurhee/AONE/assets/101427090/6586499a-7aff-49db-a68c-1add9bffc6bc)
 
-  - Scheudle
-    - **W1 : Analysis & Design**
-      - Analysis requirement and define architecture drivers. 
-      - Define overall architecture and roles
-      - Understand system's technical aspect w/ Sample code
-    - **W2 : Design & Implementation**
-      - Design more detailed architecture
-      - Experiment #1 
-      - Experiment #2 
-      - Implement basic Client application. (eg. Log console and several buttons for test)
-      - Impelment basic Server applications. (eg. Log console and several buttons for test) 
-      - Implement Session module (Check feasibility)
-      - Sumission Milestone #1
-    - **W3 : Implementation** 
-      - Refine architecture.      
-      - Experiment #3
-      - Experiment #4 
-      - Implement UX workflows for client and server
-      - Implement Database for session management
-      - Implement video server / client
-      - Implement audio server / client
-    - **W4 : Implementation & Integration**
-      - Implement video server / client (cont).
-      - Implement audio server / client (cont.)
-      - Impelment server session logics
-      - Integrate session interactions between server and clients. 
-      - Integrate video / audio / session management logics
-    - **W5 : System / Integration test**
-      - Debug & improve system quality
-      - Prepare presentation. 
-
+  - **W1 : Analysis & Design**
+    - Analysis requirement and define architecture drivers. 
+    - Define overall architecture and roles
+    - Understand system's technical aspect w/ Sample code
+  - **W2 : Design & Implementation**
+    - Design more detailed architecture
+    - Experiment #1 
+    - Experiment #2 
+    - Implement basic Client application. (eg. Log console and several buttons for test)
+    - Impelment basic Server applications. (eg. Log console and several buttons for test) 
+    - Implement Session module (Check feasibility)
+    - Sumission Milestone #1
+  - **W3 : Implementation** 
+    - Refine architecture.      
+    - Experiment #3
+    - Experiment #4 
+    - Implement UX workflows for client and server
+    - Implement Database for session management
+    - Implement video server / client
+    - Implement audio server / client
+  - **W4 : Implementation & Integration**
+    - Implement video server / client (cont).
+    - Implement audio server / client (cont.)
+    - Impelment server session logics
+    - Integrate session interactions between server and clients. 
+    - Integrate video / audio / session management logics
+  - **W5 : System / Integration test**
+    - Debug & improve system quality
+    - Prepare presentation. 
