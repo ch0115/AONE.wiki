@@ -144,33 +144,37 @@ N | Experiments | Traceability
 ### Links and references
  -  gstreamer.freedesktop.org
 
-## Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP 
+## Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving audio through UDP 
 ### Objective
  - Using the jitter detection method, the system dynamically adjusts the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
 ### Expected outcomes
- - Method to detect network jitter from the data receiving module's point of view
+ - Appropriate jitter buffer size of the receiver to resist network jitter
 ### Resource required
- - TBD
+ - Make some changes for creating jitter buffer and test it.
 ### Experiment description
- - TBD
+ 1. Make some jitter on network.
+ 2. Check if the receiver can detect the jitter.
+ 3. Observe receiver’s behavior for one minute as the buffer size changes.
 ### Duration
  - 1W
 ### Links and references
- - TBD
+ - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
-## Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+## Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving audio through UDP
 ### Objective
- - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets) according to the degree of packet loss to maintain call quality.
+ - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets, reordering) according to the degree of packet loss to maintain call quality.
 ### Expected outcomes
- - Method to detect network packet loss from the data receiving module's point of view 
+ - Method to detect network packet loss from the data receiving module's point of view.
+ - Voice quality when applying compensating mechanism.
 ### Resource required
- - TBD
+ - Make some changes for numbering packets and recovery mechanism to handle packet loss.
 ### Experiment description
- - TBD
+ 1. Make some loss on network.
+ 2. Check if the receiver can detect and recovery(duplicate packets and reordering) packet loss.
 ### Duration
  - 1W
 ### Links and references
- - TBD
+ - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
 # Project Plan (Roadmap)
 
