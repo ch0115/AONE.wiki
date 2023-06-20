@@ -196,31 +196,29 @@ Server | Session Server | Implement new session TCP connection. Define & impleme
       - Analysis requirement and define architecture drivers. 
       - Define overall architecture and roles
       - Understand system's technical aspect w/ Sample code
-      - Sumission Milestone #1
     - **W2 : Design & Implementation**
       - Design more detailed architecture
       - Experiment #1 
       - Experiment #2 
       - Implement basic Client application. (eg. Log console and several buttons for test)
       - Impelment basic Server applications. (eg. Log console and several buttons for test) 
-      - Implement Client's P2P transaction module for video / audio including device driver interface
+      - Implement Session module (Check feasibility)
+      - Sumission Milestone #1
     - **W3 : Implementation** 
       - Refine architecture.      
-      - Implement Client's Multi-point P2P transaction module for video / audio including device driver interface
-      - Implement Client's Session manager. 
-      - Implement Server's Session manager. 
-      - Implement Server's database scheme & directory service. 
       - Experiment #3
       - Experiment #4 
-      - Sumission Milestone #2
+      - Implement UX workflows for client and server
+      - Implement Database for session management
+      - Implement video server / client
+      - Implement audio server / client
     - **W4 : Implementation & Integration**
-      - Implement Client's User/Contact manager
-      - Implement Server's User/Contact manager
-      - Refine Client's UX for final evaluation
-      - Refine Server's UX for final evaluation
-      - Experiment #5
+      - Implement video server / client (cont).
+      - Implement audio server / client (cont.)
+      - Impelment server session logics
+      - Integrate session interactions between server and clients. 
+      - Integrate video / audio / session management logics
     - **W5 : System / Integration test**
-      - Test & Validate overall features. 
       - Debug & improve system quality
       - Prepare presentation. 
 
