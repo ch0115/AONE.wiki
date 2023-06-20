@@ -92,128 +92,82 @@ N | Type | Description | Tactics | Design Decision | Related Experiments
 
 # Risks
 
-N | Type | Risk | Related Experiments
+N | Type | Risk | Risck control action.
 -- | -- | -- | --
-1 | Non-technical risks | Technical background & experianeces of Team members to meet project schedule | -
-2 | Technical Risks | Need reference / open source module for video transmission & quality configurations (Configuable codec, bitrate, etc) | 1. Find video transmission method / software
-3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | 2. Check MESH/STAR topology architecture feasibility
-4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | 3. Measurement of network quality
-5 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | 4. Measurement of receiving video quality (Rend. Jitter, Frame drop)
-6 | Technical Risks | Find optimal video quality to gurantee communiation availability. | 5. Dynamic video quality changes
+1 | Non-technical risks | Technical background & experianeces of Team members to meet project schedule | Study Windows / C++ implementation and background domains.
+2 | Technical Risks | Need reference / open source module for video transmission & quality configurations (Configuable codec, bitrate, etc) | Check reference and study materials to choose proper video transmission method to meet our QA requirements
+3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | Experiment #1 : Network bandwidth measurement in operating environment
+4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | Experiment #1 : Network bandwidth measurement in operating environment
+5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants,
+6 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDPExperiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+
 
 # Experiments
 
-N | Experiments |   | Traceability
--- | -- | -- | --
-1 | Find video transmission method / software |   | Technical Risk, ASR
-2 | Check MESH/STAR topology architecture feasibility |   | Technical Risk, ASR
-3 | Measurement of network quality (eg bandwidth) |   | Technical Risk, ASR
-4 | Measurement of receiving video quality (eg. Rendering Jitter, Frame drop, Frame rate) |   | Technical Risk, ASR
-5 | Dynamic video quality changes |   | Technical Risk, ASR
+N | Experiments | Traceability
+-- | -- | --
+1 | Network bandwidth measurement in operating environment | Technical Risk, ASR
+2 | Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants, | Technical Risk, ASR
+3 | Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
+4 | Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
 
-## Experiment #1 : Find video transmission method / software
+
+## Experiment #1 : Network bandwidth measurement in operating environment
 ### Objective
- - Find an appropriate technical method to transmit video.
+ - Find an appropriate client-server topology based on measurement.
 ### Expected outcomes
  - List of video transmission method / software (e.g. Re-use project sample, integrate GStreamer library)
 ### Resource required
- - Reference documentation or other reading materials
+ - TBD
 ### Experiment description
- - Research technical information of VOIP, Open Source, ETC
- - (TBD) Check if operation can be verified by CLI or Code Integration of GStreamer library. 
+ - TBD
 ### Duration
  - 1W
 ### Links and references
- - http://gstreamer.freedesktop.org
+ - https://appia.tistory.com/606
+ - https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
+ - https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
 
-## Experiment #2 : Check MESH/STAR topology architecture feasibility 
+## Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants.
 ### Objective
-- To verify the feasibility of real-time video transmission between multiple users, receiving the streams, combining them through a media server, and retransmitting them.
+ - To maintain the optimal transmission and reception bandwidth by finding the optimal video quality variable based on the network capacity and number of participants.
 ### Expected outcomes
-- Report/table comparing 2+ technologies/products/design alternatives (MESH and STAR network)
+ - List of optimal video quality configurations based on network conditions and number of participants
 ### Resource required
-- Reference documentation or other reading materials
+ - TBD
 ### Experiment description
-- Research on the Internet for alternatives
-- Study the documentation of a tool/framework
-- (TBD) If possible, conduct testing through demo SW
+ - TBD
+### Duration
+ - 1W
+### Links and references
+ -  gstreamer.freedesktop.org
+
+## Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP 
+### Objective
+ - Using the jitter detection method, the system dynamically adjusts the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
+### Expected outcomes
+ - Method to detect network jitter from the data receiving module's point of view
+### Resource required
+ - TBD
+### Experiment description
+ - TBD
+### Duration
+ - 1W
+### Links and references
+ - TBD
+
+## Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+### Objective
+ - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets) according to the degree of packet loss to maintain call quality.
+### Expected outcomes
+ - Method to detect network packet loss from the data receiving module's point of view 
+### Resource required
+ - TBD
+### Experiment description
+ - TBD
 ### Duration
 - 1W
 ### Links and references
-- https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
-- https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
-
-## Experiment #3 : Measurement of network quality (eg bandwidth) 
-### Objective
-- Find feasibility of getting real-time network status
-### Expected outcomes
-- Techical feasibility (Method or reference code) of network quality measurement
-### Resource required
-- Reading materials (eg. iPerf)
-### Experiment description
-- Research on the Internet for technical approach
-- Study the documentation of a tool/framework
-- (TBD) Run tests/benchmarks with reference/sample code
-### Duration
-- 1W
-### Links and references
-- https://appia.tistory.com/606
-
-## Experiment #4 : Measurement of receiving video quality (eg. Rendering Jitter, Frame drop, Frame rate)
-### Objective
-- Find a way for the client to check the quality of the video received from the server/or the other party
-### Expected outcomes
-- Feasibility (Method or reference code) of receiving video quality measurement 
-### Resource required
-- Reading materials
-- Project Sample code
-- GStreamer open source library 
-- PI Test router to change network condition
-### Experiment description
-- Study the documentation of tool/framework
-- Transfer video data under poor network condition (using PI4)
-- Validate any reference / candidate technology to check incoming video data
-### Duration
-- 1W
-### Links and references
-
-## Experiment #5 : Dynamic video quality changes 
-
-### Objective
-- Find the optimal video quality based on network conditions to maintain call quality
-- Define lowest possible video quality for audio only mode.
-- Implement software to change video quality dynamically depends on network condition. 
-
-### Expected outcome
-- Video quality & Network status tables
-- Prototype code for dynamic video quality changes
-
-<Example #1>
-No. | Sender | Environment | Receiver | Result
--- | -- | -- | -- | --
-1 | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth | buffer size (latency, query for customer) | rendering jitter, drop
-
-<Example #2>
-Case | Jitter | Bandwidth | Video quality level | Video resolution | Video BitRate | Video FPS
--- | -- | -- | -- | -- | -- | --
-1 | 0 | 500mbps | High | 1080p | 256kbps | 30fps
-2 | 50 | 300mbps | Mid | 720p | 128kbps | 30fps
-3 | 100 | 200mps | Low | 480p | 64kpbs | 15fps
-4 | 150 | 100mbps | Audio Only | NA | NA | NA
-
-### Resource required
-- GSteamer CLI tool
-- 5 laptops yo tun GStreamer CLI tool
-- PI Test router to change network condition 
-
-### Experiment description
-![image](https://github.com/changjurhee/AONE/assets/101427090/8539f114-b624-4e5e-8128-a46ee110d584)
-
-- Setup 3 laptops in PI network environment
-- Change each of 5 laptops variable (Video quality)
-- Change PI router's variable (drop, jitter, bandwidth)
-- Describe Result in the table
-
 
 # Project Plan (Roadmap)
 
