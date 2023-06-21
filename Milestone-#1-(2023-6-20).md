@@ -119,19 +119,21 @@ N | Experiments | Traceability
 ### Expected outcomes
  - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
 
-Precondition : 1Mbps for Video transfer (x2 for inbound + outbound) |   |   |   |  
+Precondition : 1Mbps for Video transfer (x2 for inbound + outbound)
+Total Bandwidth : Participation * connection per person
+
+|| Mesh || MCU ||
 -- | -- | -- | -- | --
-Participation | Mesh | MCU
-connection per person | Required total bandwidth | connection per person | Required total bandwidth
-2 | 1 | 2Mbps | 1 | 2Mbps
-3 | 2 | 6Mbps | 1 | 3Mbps
-4 | 3 | 12Mbps | 1 | 4Mbps
-5 | 4 | 20Mbps | 1 | 5Mbps
-6 | 5 | 30Mbps | 1 | 6Mbps
-7 | 6 | 42Mbps | 1 | 7Mbps
-8 | 7 | 56Mbps | 1 | 8Mbps
-9 | 8 | 72Mbps | 1 | 9Mbps
-10 | 9 | 90Mbps | 1 | 10Mbps
+Participation | connection per person | Total bandwidth | connection per person | Total bandwidth
+2 | 1 | 2Mbps | 2 | 4Mbps
+3 | 2 | 6Mbps | 2 | 6Mbps
+4 | 3 | 12Mbps | 2 | 8Mbps
+5 | 4 | 20Mbps | 2 | 10Mbps
+6 | 5 | 30Mbps | 2 | 12Mbps
+7 | 6 | 42Mbps | 2 | 14Mbps
+8 | 7 | 56Mbps | 2 | 16Mbps
+9 | 8 | 72Mbps | 2 | 18Mbps
+10 | 9 | 90Mbps | 2 | 20Mbps
 
 ### Resource required
  - 2 laptops installed iPerf software
