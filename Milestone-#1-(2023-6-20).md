@@ -153,6 +153,14 @@ connection per person | Required total bandwidth | connection per person | Requi
  - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 ### Expected outcomes
  - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
+
+image resolution/ bps | 5 | 10 | 15
+-- | -- | -- | --
+640x480 | G | G  | G 
+800x600 | B  | G  |  G
+1024x576 | B  |  B |  G
+
+
 ### Resource required
  - 2 laptops installed GStreamer CLI tool
  - Raspberry Pi 4
