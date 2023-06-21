@@ -86,10 +86,9 @@ N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 N | Type | Description | Tactics | Design Decision | Experiments to verify design decisions.
 -- | -- | -- | -- | -- | --
 1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use STAR topology for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically by calculating network bandwidth and number of participants. | Experiment #2 : Find the correlation between network bandwidth and video quality.
-2 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Manage work requests | Detect network jitter and change receiving buffer in UDP receiver module | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP
-3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+2 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Manage work requests | Detect network jitter and change receiving buffer in UDP receiver module | Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer.
+3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering.
 
-***
 
 # Risks
 
@@ -100,7 +99,7 @@ N | Type | Risk | Risck control action.
 3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | Experiment #1 : Network bandwidth measurement in operating environment
 4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | Experiment #1 : Network bandwidth measurement in operating environment
 5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | Experiment #2 : Find the correlation between network bandwidth and video quality.
-6 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDPExperiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
+6 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer.<br>Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering
 
 
 # Experiments
@@ -109,8 +108,8 @@ N | Experiments | Traceability
 -- | -- | --
 1 | Network bandwidth measurement in operating environment | Technical Risk, ASR
 2 | Find the correlation between network bandwidth and video quality. | Technical Risk, ASR
-3 | Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
-4 | Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
+3 | Verify that receiver can improve network jitter problems using the jitter buffer.| Technical Risk, ASR
+4 | Verify that receiver can improve paket loss problems using duplication / reordering. | Technical Risk, ASR
 
 
 ## Experiment #1 : Network bandwidth measurement in operating environment
@@ -143,7 +142,7 @@ N | Experiments | Traceability
 ### Links and references
  -  gstreamer.freedesktop.org
 
-## Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving audio through UDP 
+## Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer. 
 ### Objective
  - Using the jitter detection method, the system dynamically adjusts the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
 ### Expected outcomes
@@ -159,17 +158,18 @@ N | Experiments | Traceability
 ### Links and references
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
-## Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving audio through UDP
+## Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering. 
 ### Objective
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets, reordering) according to the degree of packet loss to maintain call quality.
 ### Expected outcomes
  - Method to detect network packet loss from the data receiving module's point of view.
  - Voice quality when applying compensating mechanism.
 ### Resource required
- - Make some changes for numbering packets and recovery mechanism to handle packet loss.
+ - GStreamer sample code & CLI tool.  
 ### Experiment description
  1. Make some loss on network.
- 2. Check if the receiver can detect and recovery(duplicate packets and reordering) packet loss.
+ 2. Make some changes for numbering packets and recovery mechanism to handle packet loss.
+ 3. Check if the receiver can detect and recovery(duplicate packets and reordering) packet loss.
 ### Duration
  - 1W
 ### Links and references
