@@ -11,7 +11,10 @@
 # Requirements
 ## Functional Requirements
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/21b8ecb7-c413-4ca0-92e0-06da920203a7)
+**Use-case analyze**
+![image](https://github.com/changjurhee/AONE/assets/101427090/8a1d0f77-070f-43c9-8624-853ad2d21cd4)
+
+**UI worflow analysis** 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/5260b87a-e91c-406a-8066-8e7c42cb012b)
 
 
