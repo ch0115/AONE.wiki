@@ -85,7 +85,7 @@ N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 
 N | Type | Description | Tactics | Design Decision | Experiments to verify design decisions.
 -- | -- | -- | -- | -- | --
-1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use STAR topology for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically by calculating network bandwidth and number of participants. | Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants,
+1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use STAR topology for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically by calculating network bandwidth and number of participants. | Experiment #2 : Find the correlation between network bandwidth and video quality.
 2 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Manage work requests | Detect network jitter and change receiving buffer in UDP receiver module | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP
 3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | Experiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
 
@@ -99,7 +99,7 @@ N | Type | Risk | Risck control action.
 2 | Technical Risks | Need reference / open source module for video transmission & quality configurations (Configuable codec, bitrate, etc) | Check reference and study materials to choose proper video transmission method to meet our QA requirements
 3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | Experiment #1 : Network bandwidth measurement in operating environment
 4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | Experiment #1 : Network bandwidth measurement in operating environment
-5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants,
+5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | Experiment #2 : Find the correlation between network bandwidth and video quality.
 6 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDPExperiment #4 : Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP
 
 
@@ -108,7 +108,7 @@ N | Type | Risk | Risck control action.
 N | Experiments | Traceability
 -- | -- | --
 1 | Network bandwidth measurement in operating environment | Technical Risk, ASR
-2 | Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants, | Technical Risk, ASR
+2 | Find the correlation between network bandwidth and video quality. | Technical Risk, ASR
 3 | Find an appropriate method to detect network jitter from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
 4 | Find an appropriate method to detect packet loss from the data receiving module's point of view when transmitting and receiving video or audio through UDP | Technical Risk, ASR
 
@@ -129,7 +129,7 @@ N | Experiments | Traceability
  - https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
  - https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
 
-## Experiment #2 : Finding the appropriate uplink / downlink video quality variables based on the operating network capacity and different number of participants.
+## Experiment #2 : Find the correlation between network bandwidth and video quality.
 ### Objective
  - To maintain the optimal transmission and reception bandwidth by finding the optimal video quality variable based on the network capacity and number of participants.
 ### Expected outcomes
