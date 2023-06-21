@@ -114,13 +114,18 @@ N | Experiments | Traceability
 
 ## Experiment #1 : Network bandwidth measurement in operating environment
 ### Objective
- - Find an appropriate client-server topology based on measurement.
+ - To measure the network environment in which the service will be launched.
+ - To determine which topology strategy to adopt based on the measured network environment.
 ### Expected outcomes
- - Method to measure the network bandwidth of the operating environment.
+ - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
 ### Resource required
- - TBD
+ - 2 laptops installed iPerf software
+ - Raspberry Pi 4 using AP
 ### Experiment description
- - TBD
+ 1. Prepare two laptops with iPerf installed.
+ 2. set up the raspberry pi as an AP environment.
+ 3. Connect the wireless of the two laptops to the raspberry pi.
+ 4. Measure the bandwidth using iPerf.
 ### Duration
  - 1W
 ### Links and references
@@ -130,13 +135,19 @@ N | Experiments | Traceability
 
 ## Experiment #2 : Find the correlation between network bandwidth and video quality.
 ### Objective
- - To maintain the optimal transmission and reception bandwidth by changing video quality variable based on the network capacity and number of participants.
+ - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 ### Expected outcomes
- - List of optimal video quality configurations based on network conditions and number of participants
+ - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
 ### Resource required
- - TBD
+ - 2 laptops installed GStreamer CLI tool
+ - Raspberry Pi 4
+ - Scripts that can change Pi's the max bandwidth
 ### Experiment description
- - TBD
+ 1. Transmit high quality video data using GStreamer CLI tool
+ 2. Reduce the available bandwidth on raspberry pi.
+ 3. Check video quality(choppy, distortion).
+ 4. Transmit video data with reduced quality using GStreamer.
+ 5. Check video quality(choppy, distortion).
 ### Duration
  - 1W
 ### Links and references
