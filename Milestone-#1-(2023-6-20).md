@@ -116,7 +116,7 @@ N | Experiments | Traceability
 ### Objective
  - Find an appropriate client-server topology based on measurement.
 ### Expected outcomes
- - List of video transmission method / software (e.g. Re-use project sample, integrate GStreamer library)
+ - Method to measure the network bandwidth of the operating environment.
 ### Resource required
  - TBD
 ### Experiment description
