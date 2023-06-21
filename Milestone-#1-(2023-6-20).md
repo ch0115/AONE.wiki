@@ -17,39 +17,39 @@
 **UI worflow analysis** 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/5260b87a-e91c-406a-8066-8e7c42cb012b)
 
-
--- | Category | Description
---| -- | --
+N | Category | Description
+-- | -- | --
 1 | User account | System shall allow user to register account with email and password If there is no user who has already registered with the same email
 2 | User account | System shall allow user to change user information.
 3 | User account | System shall provide user to log in using the previously registered email and password and server ID address in order to acquire the permission to use the system
 4 | User account | System shall allow administrator to view / enable / disable / delete user accounts
 5 | User account | System shall allow user to create own contact list by searching other registered user accounts using Email or Name
 6 | User account | System shall allow user to add / remove contact item from own contact list.
-7 | User Interface | System shall brought application to the foreground when incoming call alerts while application is minimized or another app is in foreground
-8 | Direct call | System shall allow user to initiate direct call using previously created contacts list
-9 | Direct call | System shall allow user to cancel direct call during call initiation
-10 | Direct call | System shall allow user to end direct call while direct call is in active state
-11 | Direct call | System shall show user outgoing status after call initiation until receiving user takes an action
-12 | Direct call | System shall show user rejected information from remote user during direct call initiation
-13 | Direct call | System shall show user state informations (User Busy, Dropped, Network error) during direct call initiation.
-14 | Direct call | System shall show user incoming direct call notification during idle status.
-15 | Direct call | System shall allow user to answer or reject incoming call via incoming direct call notification
-16 | Conference call | System shall allow user to register(schedule) Conference call with participant's information and date, time, and duration.
-17 | Conference call | System shall notify all participants of the conference call about the conference started when the registered conference start time of conference arrived
-18 | Conference call | System shall allow user to join conference sessions that include users when the current time is the same as the Conference's time
-19 | Conference call | System shall allow user to quit conference session during active conference call status
-20 | Call session | System shall show video of every participants during active call / conference status
-21 | Call session | System shall show contact information of every participants during active call / conference status
-22 | Call session | System shall play audio of every participaints during active call / conference status
-23 | Call session | System shall provide user acoustic echo cancellation (AEC) during active call / conference status
-24 | Call session | System shall provide user voice activation detection (VAD) during active call / conference status
-25 | Call session | System shall provides a graphical highlight to identify which participant is currently speaking during active call / conference status
-
+7 | User account | System shall save user password in secure way not to expored by attackers who extract user data from server
+8 | User Interface | System shall brought application to the foreground when incoming call alerts while application is minimized or another app is in foreground
+9 | Direct call | System shall allow user to initiate direct call using previously created contacts list
+10 | Direct call | System shall allow user to cancel direct call during call initiation
+11 | Direct call | System shall allow user to end direct call while direct call is in active state
+12 | Direct call | System shall show user outgoing status after call initiation until receiving user takes an action
+13 | Direct call | System shall show user rejected information from remote user during direct call initiation
+14 | Direct call | System shall show user state informations (User Busy, Dropped, Network error) during direct call initiation.
+15 | Direct call | System shall show user incoming direct call notification during idle status.
+16 | Direct call | System shall allow user to answer or reject incoming call via incoming direct call notification
+17 | Conference call | System shall allow user to register(schedule) Conference call with participant's information and date, time, and duration.
+18 | Conference call | System shall notify all participants of the conference call about the conference started when the registered conference start time of conference arrived
+19 | Conference call | System shall allow user to join conference sessions that include users when the current time is the same as the Conference's time
+20 | Conference call | System shall allow user to quit conference session during active conference call status
+21 | Call session | System shall show video of every participants during active call / conference status
+22 | Call session | System shall show contact information of every participants during active call / conference status
+23 | Call session | System shall play audio of every participaints during active call / conference status
+24 | Call session | System shall provide user acoustic echo cancellation (AEC) during active call / conference status
+25 | Call session | System shall provide user voice activation detection (VAD) during active call / conference status
+26 | Call session | System shall provides a graphical highlight to identify which participant is currently speaking during active call / conference status
+27 | Call session | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way.
 
 ## Design Constraint
 
--- | Description
+N | Description
 -- | --
 1 | System cannot be implemented using source code or libraries of other Session Initiation Protocol (SIP) or other VOIP solutions.
 2 | System must operate on Microsoft Windows 10 or 11.
@@ -72,14 +72,12 @@ N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 2 | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Performance | When amount of network jitter increased for system in normal operation condition, system will maintain call quality without user noticeable lag or delay | 8 | 8 | 8
 3 | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Availability | When amount of packet/data loss increased for system in normal operation condition, system will detect this abnormal condition and recover to maintain call quality | 8 | 8 | 8
 4 | System shall check unexpected call drop and notify user of proper information | Availability | When active call dropped by unexpected conditions, System will detect this condition and notify user proper message within 3 seconds | 5 | 4 | 4.6
-5 | System shall save user password in secure way not to expored by attackers who extract user data from server | Security | When attackers extract user data from server in any cases, user password data should not be identified. | 3 | 3 | 3
-6 | System shall transfer data for sessions, video data, audio streaming data between server & client in secure way. | Security | Even if communication data between server and client is leaked by an outsider, communication must be encrypted so that original raw data should not be exposed. | 3 | 3 | 3
-7 | System shall provide the ability for the developer/maintainer to easily add or replace codecs | Modifiability | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
-8 | System shall provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | Modifiability | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
-9 | System shall respond user and notify quickly as possible to user for every user requests. | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every user's feature request. (Login, Request/End/Reject call, Search contact, Reserve/Join conference...) | 3 | 3 | 3
-10 | System shall respond and notify quickly as possible to user for every external events | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every external events. (Incoming/Remote reject/Drop call, conference notification) | 2 | 3 | 2.4
-11 | The system must be able to store a sufficient number of contacts. | Performance | When a user requests contact registration, the system must be able to register up to 100 contacts. | 2 | 2 | 2
-12 | The system must be able to store a sufficient number of conference call reservations. | Performance | When a user requests conference call reservation, the system must be able to register up to 30. | 2 | 2 | 2
+5 | System shall provide the ability for the developer/maintainer to easily add or replace codecs | Modifiability | When customer requested to change video transmission codec in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+6 | System shall provide the ability for the developer/maintainer to easily add or replace encryption algorithms. | Modifiability | When customer requested to change encryption algorithm in design/implementation phase, developer should change / validate software within 5 hours. | 2 | 4 | 2.8
+7 | System shall respond user and notify quickly as possible to user for every user requests. | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every user's feature request. (Login, Request/End/Reject call, Search contact, Reserve/Join conference...) | 3 | 3 | 3
+8 | System shall respond and notify quickly as possible to user for every external events | Performance | The status (Pass / Fail / InProgress, etc.) should be displayed within 1 seconds for every external events. (Incoming/Remote reject/Drop call, conference notification) | 2 | 3 | 2.4
+9 | The system must be able to store a sufficient number of contacts. | Performance | When a user requests contact registration, the system must be able to register up to 100 contacts. | 2 | 2 | 2
+10 | The system must be able to store a sufficient number of conference call reservations. | Performance | When a user requests conference call reservation, the system must be able to register up to 30. | 2 | 2 | 2
 
 
 # ASR & Design decisions 
