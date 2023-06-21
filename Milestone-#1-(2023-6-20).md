@@ -131,7 +131,7 @@ N | Experiments | Traceability
 
 ## Experiment #2 : Find the correlation between network bandwidth and video quality.
 ### Objective
- - To maintain the optimal transmission and reception bandwidth by finding the optimal video quality variable based on the network capacity and number of participants.
+ - To maintain the optimal transmission and reception bandwidth by changing video quality variable based on the network capacity and number of participants.
 ### Expected outcomes
  - List of optimal video quality configurations based on network conditions and number of participants
 ### Resource required
