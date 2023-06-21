@@ -118,6 +118,21 @@ N | Experiments | Traceability
  - To determine which topology strategy to adopt based on the measured network environment.
 ### Expected outcomes
  - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
+
+Precondition : 1Mbps for Video transfer (x2 for inbound + outbound) |   |   |   |  
+-- | -- | -- | -- | --
+Participation | Mesh | MCU
+connection per person | Required total bandwidth | connection per person | Required total bandwidth
+2 | 1 | 2Mbps | 1 | 2Mbps
+3 | 2 | 6Mbps | 1 | 3Mbps
+4 | 3 | 12Mbps | 1 | 4Mbps
+5 | 4 | 20Mbps | 1 | 5Mbps
+6 | 5 | 30Mbps | 1 | 6Mbps
+7 | 6 | 42Mbps | 1 | 7Mbps
+8 | 7 | 56Mbps | 1 | 8Mbps
+9 | 8 | 72Mbps | 1 | 9Mbps
+10 | 9 | 90Mbps | 1 | 10Mbps
+
 ### Resource required
  - 2 laptops installed iPerf software
  - Raspberry Pi 4 using AP
@@ -235,3 +250,4 @@ Server | Session Server | Implement new session TCP connection. Define & impleme
   - **W5 : System / Integration test**
     - Debug & improve system quality
     - Prepare presentation. 
+
