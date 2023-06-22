@@ -1,8 +1,9 @@
-안녕하세요, 1팀, Milestone 1 발표를 시작하겠습니다.
+
 
 **Introduce**
 
-고객이 기대하는 것은  Network 상에서 구동하는  Video call / Conference call 기능을 가진 Windows application 이며 특히 제한된 대역폭과 불안정인 Network 환경에서도 안정적이고 고품질의 영상 및 음성 통신을 보장하는 것을 가장중요하게 생각한다는 것을 알게 되었습니다. 
+안녕하세요, 1팀, Milestone 1 발표를 시작하겠습니다.
+저희는 Project description을 통해서 고객이 기대하는 것은  Network 상에서 구동하는  Video call / Conference call 기능을 가진 Windows application 이며 특히 제한된 대역폭과 불안정인 Network 환경에서도 안정적이고 고품질의 영상 및 음성 통신을 보장하는 것을 가장중요하게 생각한다는 것을 알게 되었습니다. 이를 바탕으로 저희는 Requirement / QA / ASR 을 도출하고 Design decsion 과 Risk 를 해결하기 위한 실험 설계, 그리고 전체적인 계획을 수립했습니다.
 
 **Requirements**
 
@@ -25,7 +26,7 @@ System을 구성하는 Media server와 Client 간 Video/Audio 전송 STAR TOPOLO
 
 **Summay & Project Plan**
 
-이렇게 여러가지 Risk 를 해결하기 위한 선택과 실험, 공부를 근거로 
+여러가지 Risk 를 해결하기 위한 선택과 실험, 공부를 근거로 
 
 - Windows Application 이고, 
 - 사용자 계정기반으로 Direct call 와 Video conference기능을 제공하며, 
