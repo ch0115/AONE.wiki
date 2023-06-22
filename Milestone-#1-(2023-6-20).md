@@ -211,7 +211,7 @@ image resolution/ bps | 5 | 10 | 15
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
 # Project Plan 
-![image](https://github.com/changjurhee/AONE/assets/101427090/c8efa971-c54d-4745-aafb-9bac55cc256d)
+![image](https://github.com/changjurhee/AONE/assets/101427090/997f44b6-6f67-4ae7-8b86-a07eeb64198e)
 
 ## Roles
 Category | Jobs | Technical approach | Feature to implement | LEAD | Support
