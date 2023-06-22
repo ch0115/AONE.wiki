@@ -214,6 +214,7 @@ image resolution/ bps | 5 | 10 | 15
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
 # Project Plan 
+## Module View
 ![image](https://github.com/changjurhee/AONE/assets/101427090/997f44b6-6f67-4ae7-8b86-a07eeb64198e)
 
 ## Roles
@@ -229,6 +230,7 @@ Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or o
 Server | Session Server | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
 
 ## Roadmap
+
 ![image](https://github.com/changjurhee/AONE/assets/101427090/c815512d-44b2-4d04-a800-1c5e48de0ec8)
 
   - **W1 : Analysis & Design**
