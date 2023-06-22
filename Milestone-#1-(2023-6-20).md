@@ -12,9 +12,9 @@
 ## Functional Requirements
 
 **Use-case analyze**
-![image](https://github.com/changjurhee/AONE/assets/101427090/5ca3768c-622a-4705-aff9-4715fcf1fd92)
+![image](https://github.com/changjurhee/AONE/assets/101427090/63075722-ebf6-4612-8e94-82d13d3307ad)
 **UI worflow analysis** 
-![image](https://github.com/changjurhee/AONE/assets/101427090/5260b87a-e91c-406a-8066-8e7c42cb012b)
+![image](https://github.com/changjurhee/AONE/assets/101427090/c0cfeb74-08c8-4fae-9912-7a00bc0149ce)
 
 N | Category | Description
 -- | -- | --
@@ -210,12 +210,10 @@ image resolution/ bps | 5 | 10 | 15
 ### Links and references
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
-# Project Plan (Roadmap)
+# Project Plan 
+![image](https://github.com/changjurhee/AONE/assets/101427090/c8efa971-c54d-4745-aafb-9bac55cc256d)
 
 ## Roles
-
-![image](https://github.com/changjurhee/AONE/assets/101427090/bd32e55a-e3d3-44ab-abe6-45cd3d40f5fe)
-
 Category | Jobs | Technical approach | Feature to implement | LEAD | Support
 -- | -- | -- | -- | -- | --
 Client | UX / Main | Windows App / MFC / ETC | UX, Workflow | Changju.Rhee | Byungwook.Yoo
@@ -228,7 +226,7 @@ Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or o
 Server | Session Server | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
 
 ## Roadmap
-![image](https://github.com/changjurhee/AONE/assets/101427090/6586499a-7aff-49db-a68c-1add9bffc6bc)
+![image](https://github.com/changjurhee/AONE/assets/101427090/c815512d-44b2-4d04-a800-1c5e48de0ec8)
 
   - **W1 : Analysis & Design**
     - Analysis requirement and define architecture drivers. 
