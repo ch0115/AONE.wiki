@@ -110,8 +110,8 @@ N | Experiments | Traceability
 3 | Verify that receiver can improve network jitter problems using the jitter buffer.| Technical Risk, ASR
 4 | Verify that receiver can improve paket loss problems using duplication / reordering. | Technical Risk, ASR
 
-
-## Experiment #1 : Network bandwidth measurement in operating environment
+## Experiment #1 
+### Network bandwidth measurement in operating environment
 ### Objective
  - To measure the network environment in which the service will be launched.
  - To determine which topology strategy to adopt based on the measured network environment.
@@ -149,7 +149,8 @@ Participation | connection per person | Total bandwidth | connection per person 
  - https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
  - https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
 
-## Experiment #2 : Find the correlation between network bandwidth and video quality.
+## Experiment #2 
+### Find the correlation between network bandwidth and video quality.
 ### Objective
  - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 ### Expected outcomes
@@ -177,7 +178,8 @@ image resolution/ bps | 5 | 10 | 15
 ### Links and references
  -  gstreamer.freedesktop.org
 
-## Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer. 
+## Experiment #3
+### Verify that receiver can improve network jitter problems using the jitter buffer. 
 ### Objective
  - Using the jitter detection method, the system dynamically adjusts the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
 ### Expected outcomes
@@ -193,7 +195,8 @@ image resolution/ bps | 5 | 10 | 15
 ### Links and references
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
 
-## Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering. 
+## Experiment #4
+### Verify that receiver can improve paket loss problems using duplication / reordering. 
 ### Objective
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets, reordering) according to the degree of packet loss to maintain call quality.
 ### Expected outcomes
