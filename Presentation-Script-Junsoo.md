@@ -56,9 +56,9 @@ The submission can be informal documents describing the team’s current underst
 * What is the overview-level description of the architecture?  
 * What are the main architectural approaches (tactics, patterns, design strategies) in your solution?  
 => 낮은 대역폭에서도 최고의 성능 및 가용성을 위해 다음의 기술 및 아키텍쳐를 시스템을 채택하고 설계하였다.  
-스타토폴로지 - overview-level architecture. 미디어 송수신을 위한 링크를 줄임으로써 네트워크 사용량 감소.  
-h.264 - mjpeg대비 압출 효율을 높임으로써 네트워크 사용량 감소.
-udp - tcp대비 실시간성 보장. 신뢰성이 떨어질 수 있지만 압축효율을 높임으로써 drop rate를 낮출거임.  
+스타토폴로지 - overview-level architecture. 미디어 송수신을 위한 링크를 줄임으로써 네트워크 사용량 감소시켜 사용성 및 성능 강화.  
+h.264 - mjpeg대비 압출 효율을 높임으로써 네트워크 사용량 감소시켜 사용성 및 성능 강화.
+udp - tcp대비 실시간성 보장. tcp대비 신뢰성이 떨어질 수 있지만 h264로 압축효율을 높임으로써 drop rate를 낮출거임.  
 rtp - h.264패킷의 udp 전송. 네트워크 오류(drop, loss) 검출 및 리커버리.  
 aes128 - 보안 강화.  
 gstreamer - 검증된 오픈소스 솔루션을 사용함으로써 개발효율 향상 및 제품 성능/안정성 향상.
