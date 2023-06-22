@@ -9,6 +9,7 @@
 전체적인 설계방향을 수립하기 위해 Project Description 의 내용을 근거로 Use-case 를 분석하고, User-interface 의 Workflow 를 가정해 보는 방법으로, 구체적인 기능 요구사항을 도출하였고, Design contraint 를 나열하고, 이를 기반으로 설계에 큰  영향을 줄 수 있는 Quality attribute들을 도출하였습니다. 저희가 도출한 Quality attribute들은 다음과 같습니다. 저희는 Material 에 언급한 데로, Architecture decision 에 줄수 있는 영향도와, 기술적인 어려움을 고려하여 가장 우선순위를 가져야 할 3가지의 Architecture drive를 도출하게 되었습니다.
 
 **Architecture Driver**
+
 하나의 Performance 항목과 두개의 Availablity 항목을 저희는 핵심적인 Driver로 판단했고, 표에서 보듯이 각각을 해결하기 위한 Design decision 과 이 Decision 을 검증하기 위한 Expriment 들을 생성하였습니다. 이 Expeirment 는 ASR 뿐만 아니라 뒤에 설명하는 Risk 에서도 도출되었습니다. 
 
 System을 구성하는 Media server와 Client 간 Video/Audio 전송 STAR TOPOLOGY 를 사용함고 동시에, 네트워크 상황에 따라서 송수신 품질을 다양화함으로서 제한된 대역폭안에서 많은 사용자들의 원활한 Video/Audio call 을 보장하는것, 그리고 Network 에서 발생할 수 있는 Packet drop 이나 Jitter 를 빠르게 판단하고, 이를 가각 대처하여 사용자로 하여금 인지 가능한 Delay 나 Lagging을 최소화하는 것입니다. 
