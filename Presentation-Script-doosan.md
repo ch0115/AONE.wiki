@@ -4,6 +4,7 @@
 
 ## Project Plan
  먼저 project plan에 대해서 설명드리겠습니다.
+
  우리는 그림과 같은 4가지 부분으로 role을 구분하였습니다.
  UX, video, audio, session
 이렇게 client담당자, server담당자와 같은 구분이 아니라 기능 위주로 role을 분리한 사유는, 이것이 project 핵심 mission을 해결하는데 도움이 된다고 판단하였기 떄문입니다. 추후에 언급드릴 requirment 분석을 진행한 결과 client/server 각각의 독립적인 기능보다는 client-server간의 network communication이 이 프로젝트에서 중요한 과제라고 확인하였습니다. 이에 client-server간의 network communication 관련 사항에 보다 집중할수 있도록 각 기능별 network communication을 전담함으로써 보다 높은 완성도를 달성할 것을 기대합니다.
