@@ -1,4 +1,4 @@
-개발팀은 스폰서인 SecureMeet Inc.에게 프로젝트의 진행 내용을 프레젠테이션 한다. SecureMeet Inc. 만들고자 하는 제품의 오버롤 요구사항은 아래와 같다.
+개발팀은 스폰서인 SecureMeet Inc.에게 프로젝트의 진행 내용을 프레젠테이션 한다. SecureMeet Inc.가 만들고자 하는 제품의 오버롤 요구사항은 아래와 같다. SecureMeet Inc.는 고객 요구사항 분석 결과, 주요 요구사항 및 설계, 기존 제품 대비 달성 가능한 품질 스펙, 시연 가능한 데모 일정 등을 확인하고 싶어한다.
 * SecureMeet Inc. will select the best architecture/solution based on the results of this competition among the teams in this course.  
 * Ensure quality voice and video communication that is also secure and reliable.
 * Ensure that the system backend server and user application minimizes network bandwidth as necessary to maintain communication between the parties. 
