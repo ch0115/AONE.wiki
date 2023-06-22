@@ -1,8 +1,8 @@
 ***
 **Team 1 / Milestone #1 Approach**
 1. Derive [**Requirements**](Milestone-%231-(2023-6-20)#requirements) (FR, QA, Design constraint) 
-2. Derive [**Architectural drivers** (ASR)](Milestone-%231-(2023-6-20)#requirements) from requirements  
-3. Determine proper **Tactics & Design decision** to satisfy Arhitectural drivers
+2. Derive [**Architectural drivers** (ASR)](Milestone-%231-(2023-6-20)#quality-attribute) from requirements  
+3. Determine proper [**Tactics & Design decision**](Milestone-%231-(2023-6-20)#quality-attribute) to satisfy Arhitectural drivers
 4. Derive [**Risks**](Milestone-%231-(2023-6-20)#risks) in technical / non-technical aspect. 
 5. Plan [**Experiments**](Milestone-%231-(2023-6-20)#experiments) to confirm our design decisions from ASR and to address risks. 
 6. Make overall [**Project plan**](Milestone-%231-(2023-6-20)#project-plan) including role, task, milestone (schedule).  
