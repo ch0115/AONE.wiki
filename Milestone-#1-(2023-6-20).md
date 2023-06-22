@@ -93,8 +93,8 @@ N | Type | Description | Tactics | Design Decision | Experiments to verify desig
 
 N | Type | Risk | Risck control action.
 -- | -- | -- | --
-1 | Non-technical risks | Technical background & experiences of Team members to meet project schedule | - Study Windows / C++ demo implementation and background domains. <br>- Consider using the GStreamer Library to implement the media transmission function.
-2 | Technical Risks | Find proper video transmission method that supports quality configurations (Configuable codec, bitrate, etc) | Check reference and study materials to choose proper video transmission method to meet our QA requirements. <br>The current plan is to use the GStreamer Library. (Easy to change compression codec and apply encryption method plugin
+1 | Non-technical risks | Technical background & experiences of Team members to meet project schedule | - Study Windows / C++ demo implementation and background domains. 
+2 | Technical Risks | Find proper video transmission method that supports quality configurations (Configuable codec, bitrate, etc) | - Check reference and study materials to choose proper video transmission method to meet our QA requirements. <br>- The current plan is to use the GStreamer Library. (Easy to change compression codec and apply encryption method plugin
 3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | [Experiment #1](Milestone-%231-(2023-6-20)#experiment-1) : Network bandwidth measurement in operating environment
 4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | [Experiment #1](Milestone-%231-(2023-6-20)#experiment-1) : Network bandwidth measurement in operating environment
 5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | [Experiment #2](Milestone-%231-(2023-6-20)#experiment-2) : Find the correlation between network bandwidth and video quality.
