@@ -98,7 +98,7 @@ N | Type | Risk | Risck control action.
 3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | Experiment #1 : Network bandwidth measurement in operating environment
 4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | Experiment #1 : Network bandwidth measurement in operating environment
 5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | Experiment #2 : Find the correlation between network bandwidth and video quality.
-6 | Technical Risks | Find way for client to check current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer.<br>Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering
+6 | Technical Risks | Find way for client to maintain current video receiving qualities (Rendering Jitter, Frame drop) | Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer.<br>Experiment #4 : Verify that receiver can improve paket loss problems using duplication / reordering
 
 
 # Experiments
@@ -157,9 +157,9 @@ Participation | connection per person | Total bandwidth | connection per person 
 
 image resolution/ bps | 5 | 10 | 15
 -- | -- | -- | --
-640x480 | G | G  | G 
-800x600 | B  | G  |  G
-1024x576 | B  |  B |  G
+640x480 | TBD | TBD| TBD
+800x600 | TBD  | TBD  |  TBD
+1024x576 |  TBD |  TBD|  TBD
 
 
 ### Resource required
