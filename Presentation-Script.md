@@ -1,90 +1,103 @@
 # Milestone - 1
-
-안녕하세요, 1팀 A-ONE팀 발표 시작하겠습니다.
-우선 이번 Milestone 1의 산출물인 Project plan, Architectural drivers, Risks assessment and planned experiments, Architectural approaches에 대해서 순서대로 설명드리겠습니다.
-
+> 안녕하십니까 ? 존경하는 강사님, 1팀 Milestone-1 발표 시작 하겠습니다.
+>
+> 발표는 Project Plan, Architectural drivers 분석 결과, Risks assessment and planned experiments 및 Architectural approaches에 대해 순서대로 설명 드리겠습니다.
 ## Project plan
- - We will see if the design is sound enough to guide construction.
-	우리는 설계가 건설을 안내하기에 충분히 건전한지 볼 것입니다.
- - We will evaluate when the team will be able to determine how well the design supports the architectural drivers (based on the planned activities).
-	계획된 활동을 기반으로 설계가 아키텍처 드라이버를 얼마나 잘 지원하는지 팀이 결정할 수 있는 시기를 평가합니다.
- - The plan should describe the overall architecture, the division of roles, the specific tasks planned, and the associated milestones.
-	계획에는 전체 아키텍처, 역할 분할, 계획된 특정 작업 및 관련 이정표가 설명되어야 합니다.
-
-우선 Project plan 입니다.
-우선 설계/구현이 필요한 영역을 이와 같이 구분하였습니다.
-이를 기반으로 아래와 같이 각 팀원에 할당하였습니다.
-롤의 할당은 프로젝트를 진행하며 유기적으로 변경될 수 있습니다.
-이번 SW Architecture 5주 과정을 위한 기본적인 스케쥴은 다음과 같습니다.
-주차별로 구현/실험 일정을 작성하였으며 이 스케쥴을 기반으로 프로젝트를 진행할 것입니다.
-
+- We will see if the design is sound enough to guide construction. 
+- We will evaluate when the team will be able to determine how well the design supports the architectural drivers (based on the planned activities).
+- The plan should describe the overall architecture, the division of roles, the specific tasks planned, and the associated milestones.
+> 저희 1팀은 지난 2주 동안 VoIP 시스템 및 이에 요구되는 기술을 이해하기 위해 팀원들과 많은 시간 토론 및 공부 하였습니다.
+>
+> 우리의 고객인 SecureMeet Inc.는 강력하고 안전한 VoIP 및 비디오 통신 시스템 개발을 원하고 있습니다.
+>
+> 특히, 안전하고 신뢰할 수 있는 고품질 음성 및 비디오 통신을 보장하고 
+> 시스템 백엔드 서버와 사용자 애플리케이션이 당사자 간의 통신을 유지하는 데 필요한 만큼 네트워크 대역폭 최소화를 요구하고 있습니다.   
+>
+> 저희 1팀은 이러한 고객의 요구를 만족하기 위해 네트워크 토폴로지 측면에서 Mesh 와 Star topology 중에서 전반적인 아키텍쳐를 검토 및 사전 검증 중에 있습니다.
+>
+> 또한, 성공적인 개발을 수행하기 위해 팀원 각자의 역할 분담에 대해 말씀 드리겠습니다.
+>
+> 아직 구체화 되진 않았지만 현재까지 검토 된 필요한 모듈 (Module-View 필요 ?)은 다음과 같습니다. 저희 팀원 각자의 역할은 도출 된 모듈을 기준으로 역할을 지정해 보았습니다. 
+>
+> Milestone 1에서 계획된 특정 작업들은 우리가 달성해야 할 가장 중요한 Architectural drivers 를 도출 하는 작업입니다. 또한, 도출 된 QA 요구 사항을 검증 할 수 있는 증거들을 검토하는 작업들이 있습니다. 이를 검증 하기 위한 실험들을 구체화 하고 현재 사전 테스트 중에 있습니다.
+>
+> 먼저, Architectural drivers 로 도출 된 결과에 대해 말씀 드리겠습니다.  
 ## Architectural drivers
- - Are the QA requirements “actionable”? In other words, are they expressed in such a way that the team will be able to determine if a given design supports these drivers or not?
-	QA 요구 사항이 "실행 가능"합니까? 즉, 주어진 설계가 이러한 드라이버를 지원하는지 여부를 팀에서 결정할 수 있는 방식으로 표현됩니까?
- - Do the drivers seem to relate to the overall objectives of the project?
-	driver이 프로젝트의 전반적인 목표와 관련이 있는 것 같습니까?
- - Are the measures clearly derived from the overall goals of the project?
-	조치가 프로젝트의 전반적인 목표에서 명확하게 도출되었습니까?
- - Are the functional requirements understood?
-	기능적 요구 사항을 이해하고 있습니까?
- - Is there a mechanism for prioritizing the requirements?
-	요구 사항의 우선 순위를 지정하는 메커니즘이 있습니까?
-
-다음은 Architecture drivers입니다.
-우선 저희는 요구사항으로부터 27개의 functional requirements, 8개의 design constraint, 10개의 quality attributes를 도출하였습니다.
-저희는 내부적으로 논의하여 QA 중 시스템의 architecture에 영향을 미치는 정도와 개발난이도를 감안하여 최종적으로 3개의 ASR을 도출하였습니다.
-ASR은 1개의 Performance 아이템과 2개의 Availability 항목이 있습니다.
-각 ASR들을 달성하기 위한 design decision을 만들었으며 이것이 유효한지 검토 중입니다.
-
+- Are the QA requirements “actionable”?  In other words, are they expressed in such a way that the team will be able to determine if a given design supports these drivers or not?
+- Do the drivers seem to relate to the overall objectives of the project?
+- Are the measures clearly derived from the overall goals of the project?
+- Are the functional requirements understood?
+- Is there a mechanism for prioritizing the requirements? 
+> 먼저, Microsoft Windows user application과 server application 에 기술 된 내용을 Use Case 및 User-Story를 통해 workflow를 분석해 보았습니다. (symbol notation 추가 필요)
+>
+> Microsoft Windows user application와 server application 각각 7개와 4개의 Use Case를 통해 Functional Requirements를 도출하였습니다.
+>
+> QA 요구사항은 Performance 5개, Availability 3개, Modifiability 2개를 도출 하였습니다.
+>
+> QA 요구사항의 우선순위는 고객의 평가와 기술 난이도로 우선순위를 선정 하였습니다.    
+>
+> 우선 순위가 가장 높은 QA 요구사항에 대해 말씀 드리겠습니다.
+>
+> 성능 1개와 가용성 2개입니다. 각 요구사항에 만족하고 필요한 전술을 적용하기 위해 검토한 Risk와 실험에 대해 설명 드리겠습니다.
 ## Risks assessment and planned experiments
- - What are the technical and non-technical risks? How do you assess each risk with respect to probability and impact in a H-M-L scale?
-	기술적 및 비기술적 위험은 무엇입니까? H-M-L 척도에서 확률 및 영향과 관련하여 각 위험을 어떻게 평가합니까?
- - Are the open questions/issues clearly related to things that will affect the outcome of the project?
-	열린 질문/문제가 프로젝트 결과에 영향을 미칠 항목과 명확하게 관련되어 있습니까?
- - Have there been any actions identified to address the open questions/issues?
-	열린 질문/문제를 해결하기 위해 확인된 조치가 있습니까?
- - Are the technical experiments concretely articulated?
-	기술 실험이 구체적으로 표현되어 있습니까?
- - Is it clear what question/issue is being addressed by the experiments?
-	실험에서 다루고 있는 질문/문제가 무엇인지 명확합니까?
- - Will it be clear when the experiments are complete?
-	실험이 완료되면 명확해질까요?
-
-다음은 Risks assessment and planned experiments 입니다.
-우선 다음과 같이 technical risk와 non-technical risk를 구분하였습니다.
-non-technical risk는 저희가 VoIP에 대한 경험이나 지식이 부족하여 문제를 유발할 수 있다고 판단하였으며, 이를 위해 각자 공부중입니다.
-technical risk는 5가지가 도출되었습니다.
-우선 비디오 송수신을 기능을 위한 open-source 또는 reference가 있으면 개발기간을 단축할 것이라고 판단하였습니다.
-다만, 이러한 것들이 존재하는지 또는 사용 가능한지를 알 수 없었기에 이를 리스크로 할당였습니다.
-다음은 어떠한 토폴로지가 VoIP에 적합한지, 가용한 네트워크 bandwidth가 얼마인지, 적합한 비디오 품질이 무엇인지를 각각 리스크로 할당하였습니다.
-이것들은 모두 설계에 영향을 줄 수 있는 사항들입니다.
-마지막 risk는 기술적인 항목입니다.
-jitter, packet loss 와 같은 네트워크 이슈에 대응하기 위한 방법이 있는지 그리고 유효한지 확인해야합니다.
-이것은 실제 구현에 영향을 미치기 때문에 이러한 내용을 리스크로 등록하였습니다.
-*  이 부분은 Risk 내용을 변경해야할 것 같습니다. risk는 "네트워크 수신 품질을 측정하는 방법을 확인한다"인데, 실험은 "이슈가 생겼을 때 대응하는 방법이 유효한지 확인"하는 내용입니다.
-이러한 리스크를 확인하기 위해 experiments를 다음과 같이 설계하였습니다.
-각각의 experiments는 주어진 템플릿을 기반으로 작성되어 있습니다.
-
+- What are the technical and non-technical risks? How do you assess each risk with respect to probability and impact in a H-M-L scale? 
+- Are the open questions/issues clearly related to things that will affect the outcome of the project?
+- Have there been any actions identified to address the open questions/issues?
+- Are the technical experiments concretely articulated? 
+- Is it clear what question/issue is being addressed by the experiments? 
+- Will it be clear when the experiments are complete?
+> 저희가 검토한 technical and non-technical risks 는 아래와 같습니다. 
+>
+> 현재 팀원 대부분 VoIP System에 대한 기술적 배경과 경험이 많이 부족한 상황입니다. 해당 기술을 이해하기 위해 멤버들 간 깊이 있는 토론과 공부를 병행 하고 있습니다.
+> 
+> 시간적인 제약을 극복하기 위해 활용 가능한 라이브러리 (GStreamer Library)를 검토 중에 있고 공부하고 있습니다.
+>
+> 또한, 화상 회의 전송을 위한 클라이언트-서버 토폴로지의 타당성을 검토 중에 있습니다. 
+> 
+> 데모 환경의 네트웍 품질을 확인 하기 위해 확인을 위한 테스트 항목으로 구체화 하여 진행 중에 있습니다.
+> 
+> 그리고, 통신 가용성을 보장하기 위한 최적의 비디오 품질을 찾기 위해 네트웍 대여폭과 비디오 품질 간의 상관성을 확인 중에 있습니다. 
+>
+> 마지막으로 비디오 수신 품질을 확인하기 위해 지터 버퍼를 활용한 지터 문제 개선 여부 및 복제와 재정렬을 사용하여 패킷 손실을 개선 할 수 있는지 확인 중에 있습니다. 
+> 
+> 도출 된 Risk를 사전 실험을 통해 검증 중에 있고, 현재 검증 된 결과 들에 대해 설명 드리겠습니다. 
+>
+> TBD
+>   
 ## Architectural approaches
- - What is the overview-level description of the architecture?
-	아키텍처의 개요 수준 설명은 무엇입니까?
- - What are the main architectural approaches (tactics, patterns, design strategies) in your solution?
-	솔루션의 주요 아키텍처 접근 방식(전술, 패턴, 설계 전략)은 무엇입니까?
- - Are the architectural approaches clearly related to the drivers (will they likely impact the properties of interest)?
-	아키텍처 접근 방식이 driver과 명확하게 관련되어 있습니까(관심 있는 속성에 영향을 미칠 가능성이 높습니까?)?
-
-마지막으로 Architectural approaches입니다.
-도출된 ASR과 마찬가지로 이번 과제의 중요 포인트는 대역폭 변화, 지터, 패킷 로스와 같은 네트워크 변화에 어떻게 대응할 것인가 라고 판단하였습니다.
-즉 네트워크 변화에 의해 품질이 쉽게 저하되거나 또는 연결이 끊기면 안된다고 판단했습니다.
-
-이를 위한 전반적인 전략은 네트워크 환경에 맞춰서 비디오 품질, 버퍼 크기를 변경하면 된다고 판단하였습니다.
-또한 애초에 이러한 변화에 덜 민감하도록 설계하는 것도 목표로 하고 있습니다. (Start topology)
-
-그리고 이러한 것들이 가능한지 또는 실제 문제가 되는지 알기 위해 risk로 도출하였습니다.
-또한 검증을 위해 experiments를 설계하여 진행 중에 있습니다.
-
-따라서 현재 architecture 설계를 위해 ASR로부터 전반적인 전략을 도출하였고,
-이러한 전략을 구현하는 것에 대한 리스크를 도출하여 experiment를 수행해 전략을 검증하고 있으며,
-검증 결과에 따라 현재 전략을 적용하거나 ASR을 만족하기 위한 다른 전략을 찾을 예정입니다.
-
-여기까지 1팀 발표 마치겠습니다.
+- What is the overview-level description of the architecture?
+- What are the main architectural approaches (tactics, patterns, design strategies) in your solution? 
+- Are the architectural approaches clearly related to the drivers (will they likely impact the properties of interest)?
+> 저희 1팀이 검토 한 솔루션의 주요 아키텍처 접근 방식(전술, 패턴, 디자인 전략)에 대해 설명 드리겠습니다. 
+> 
+> 첫 번째, 시스템이 오디오 및 비디오 지연이 눈에 띄게 지연되거나 저하되지 않고 통화 품질을 유지하기 위한 성능 요구 사항을 달성하기 위해 우리는 다음 두 가지 질문을 해보았습니다. 
+> 
+> 제한된 대여폭 내에서 여러 사용자의 효율적인 통신을 위해 star topology를 사용할 수 있는가 ? 
+>
+> 또한, 네트웍 대여폭과 참가자 수를 고려하여 비디오 품질을 동적으로 변경 가능한가 ?  
+> 
+> 두 가지 질문에 대한 답을 얻기 위해 네트워크 대역폭과 비디오 품질 간의 상관 관계를 찾는 테스트를 진행 중입니다. 
+>
+> 이 테스트의 목적은 네트워크 대역폭이 감소함에 따라 비디오 해상도를 낮출 때 비디오 품질(끊김, 왜곡)이 유지되도록 합니다.
+> 
+> 이 테스트의 결과는 성능 요구 사항을 만족하기 위해 사용할 Manage work requests 전략으로 간주 됩니다. 
+>
+> 두 번째, 시스템이 오디오 및 비디오 지연이 눈에 띄게 지연되거나 저하되지 않고 통화 품질을 유지해야 하는 가용성 요구 사항을 달성하기 위해 다음 질문을 해보았습니다.
+>
+> UDP 수신기 모듈에서 네트워크 지터 감지 및 수신 버퍼 변경이 가능한가 ? 
+>
+> 질문에 답을 얻기 위해 구체화 한 테스트는 수신기가 지터 버퍼를 사용하여 네트워크 지터 문제를 개선할 수 있는지 확인 것입니다. 
+> 
+> 테스트 결과를 통해 네트워크 지터에 저항하는 수신기의 적절한 지터 버퍼 크기를 조정 할 수 있을 것으로 기대 합니다.
+>
+> 마지막으로, 시스템이 네트워크에서 패킷/데이터 손실이 증가하는 경우 오디오 및 비디오 지연이 눈에 띄게 지연되거나 저하되지 않고 통화 품질을 유지해야 하는 가용성 요구사항을 달성 하기 위해 다음 질문을 해보았습니다.
+>
+> 패킷 손실을 감지하고 이전에 수신한 패킷을 복제하여 손실을 개선/복구 가능 한가 ? 입니다. 
+> 
+> 저희가 구체화 한 테스트는 수신기가 중복/재정렬을 사용하여 패킷 손실 문제를 개선할 수 있는지 확인 하는 것입니다. 
+> 
+> 데이터 수신 모듈의 관점에서 네트워크 패킷 손실을 감지하는 방법으로 요구 사항을 만족할 것으로 기대 합니다. 
+> 
+> 지금까지 설명 드린데로 아키텍처 접근 방식이 동인과 명확하게 관련되어 있다고 판단 합니다. 아직 좀 더 구체화 되지 않은 동인들 역시 지속적으로 토론하여 업데이트 할 예정입니다. 
+>
+> 지금까지 1팀 발표 였습니다. 질문과 피드백 부탁드리겠습니다.
