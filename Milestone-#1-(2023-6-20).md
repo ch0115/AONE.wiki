@@ -93,7 +93,7 @@ N | Type | Description | Tactics | Design Decision | Experiments to verify desig
 
 N | Type | Risk | Risck control action.
 -- | -- | -- | --
-1 | Non-technical risks | Technical background & experiences of Team members to meet project schedule | Need more days (or a week) to study Windows / C++ implementation and background domains.
+1 | Non-technical risks | Technical background & experiences of Team members to meet project schedule | - Study Windows / C++ demo implementation and background domains. <br>- Consider using the GStreamer Library to implement the media transmission function.
 2 | Technical Risks | Need reference / open source module for video transmission & quality configurations (Configuable codec, bitrate, etc) | Check reference and study materials to choose proper video transmission method to meet our QA requirements
 3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | Experiment #1 : Network bandwidth measurement in operating environment
 4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | Experiment #1 : Network bandwidth measurement in operating environment
