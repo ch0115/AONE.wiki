@@ -219,12 +219,12 @@ image resolution/ bps | 5 | 10 | 15
 Category | Jobs | Technical approach | Feature to implement | LEAD | Support
 -- | -- | -- | -- | -- | --
 Client | UX / Main | Windows App / MFC / ETC | UX, Workflow | Changju.Rhee | Byungwook.Yoo
-Client | Video Client | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive,  End Detection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
-Client | Audio Client | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive,  End Features : VAD AECDetection : Jitter, Packet Drop | Junsoo.Park | Doosan.Baek
+Client | Video Client | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive, End<br>Detection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
+Client | Audio Client | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive, End<br>Features : VAD AECDetection : Jitter, Packet Drop | Junsoo.Park | Doosan.Baek
 Client | Session Client | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
 Server | UX / Main | Windows App / MFC / ETC | UX | Changju.Rhee | Byungwook.Yoo
-Server | Video Server | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive,  End Detection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
-Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive,  End Detection : Jitter, Packet Drop | Doosan.Baek | Doosan.Baek
+Server | Video Server | Understanding TCP sample  Integrating GStreamer or other Open source | Transmission : Start, Send, Receive, End<br>Detection : Jitter, Packet Drop | Junsoo.Park | Jiung Choi
+Server | Audio Server | Understanding  UDP sample codeIntegrating GStreamer or other Open source | Transmission : Start, Send, Receive, End<br>Detection : Jitter, Packet Drop | Doosan.Baek | Doosan.Baek
 Server | Session Server | Implement new session TCP connection. Define & implement  required session and database scheme | Login, Conference session, Direct Call, Contact managements | Kiseok Kwon | Chanho. Kim
 
 ## Roadmap
