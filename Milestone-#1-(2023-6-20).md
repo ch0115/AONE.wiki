@@ -224,8 +224,8 @@ image resolution/ bps | 5 | 10 | 15
 Type | Peer-to-Peer  | STAR 
 -- | -- | --
 -- | ![image](https://github.com/changjurhee/AONE/assets/101427090/33bac97b-21c5-4735-a485-ece497804484) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
-Benifits | - Use less server resource | - More users & Higher picture quality on limited bandwidth. <br>- Less Session management cost (Server handle both session and media)- Less complexity
-Challenges | - Use more network bandwidth than STAR<br>- More session management cost (Video P2P, session Client-server) | <br>- Use more server resources (Can cause roundtrip latency)
+Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost (Server handle both session and media)- Less complexity
+Challenges | - **Use more network bandwidth than STAR**<br>- More session management cost (Video P2P, session Client-server) | <br>- Use more server resources (Can cause roundtrip latency)
 
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/74411107-7f05-4de8-96db-42715b1f3f5c)
