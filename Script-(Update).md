@@ -1,11 +1,17 @@
 > Presentation Script
 > Intro
 
-> 안녕하세요, 1팀, Milestone 1 발표를 시작하겠습니다.
+> 안녕하세요, 1팀, Milestone 1 발표를 시작하겠습니다. 
+>> Hello, We're Team 1, We're going to present for Milestone 1.
 
-> Project description을 통해서 고객이 기대하는 것은  'Network 에서 구동되는  Video call / Conference call 기능을 가진 Windows app 이며, 제한된 대역폭과 불안정한 Network 환경에서도 안정적이고 고품질의 통신을 보장하는 것을 가장 중요하게 생각한다는 것을 알게 되었습니다. 
+> Project description을 통해서 고객이 기대하는 것 아래와 같습니다.
+>> Here's what the customer expects from the project description:
+>
+> Network 에서 구동 되는 Video call / Conference call 기능을 가진 Windows app 이며, 제한된 대역폭과 불안정한 Network 환경에서도 안정적이고 고품질의 통신을 보장하는 것을 가장 중요하게 생각한다는 것을 알게 되었습니다. 
+>> It is a Windows app with video call / conference call function that runs on the network, and the most important thing is ensuring stable and high-quality communication is  even in a limited bandwidth and unstable network environment.
+>> 
 
-> 이를 바탕으로 저희는 Requirement / QA / ASR 을 도출하고 Design decision 을 내리기 위해서 Risk 를 도출하고 검증하기 위한 실험을 진행하면서 전체 Milestone및 역할분담을 진행하고 있습니다. 
+> 이를 바탕으로 저희는 Requirement / QA / ASR 을 도출하고 Design decision 을 내리기 위해서 Risk 를 도출하고 검증하기 위한 실험을 진행하면서 전체 Milestone및 역할 분담을 진행하고 있습니다. 
 
 > Architectural drivers
 
