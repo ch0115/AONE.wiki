@@ -221,14 +221,18 @@ image resolution/ bps | 5 | 10 | 15
 - By using the proven **GStreamer** open source, development efficiency, product performance and stability, and ease of change are secured. (Apply appropriate compression codec/video settings, secure transmission method)
 - Apply jitter buffer, replication, compression methods, etc. as a response strategy for jitter and drop.
 
-Type | Peer-to-Peer  | STAR 
+_MESH vs STAR for project_
+
+Type | Peer-to-Peer | STAR 
 -- | -- | --
--- | ![image](https://github.com/changjurhee/AONE/assets/101427090/33bac97b-21c5-4735-a485-ece497804484) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
-Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost (Server handle both session and media)- Less complexity
-Challenges | - **Use more network bandwidth than STAR**<br>- More session management cost (Video P2P, session Client-server) | <br>- Use more server resources (Can cause roundtrip latency)
+Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/33bac97b-21c5-4735-a485-ece497804484) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
+Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost 
+Challenges | - **Use more network bandwidth than STAR**<br>- More session management cost | - Use more server resources (Can cause roundtrip latency)
 
+_Media server behavior on STAR Topology_
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/74411107-7f05-4de8-96db-42715b1f3f5c)
+![image](https://github.com/changjurhee/AONE/assets/101427090/bfeaba8b-3f53-4f19-aff1-70ff46fd6aac)
+
 
 ### Basic structure and role distribution
 
