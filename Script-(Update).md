@@ -19,17 +19,24 @@
 >> - We are conducting experiments to derive and verify risks while proceeding with overall milestones and role division for design decisions.
 
 > Architectural drivers
+>> Let's talk a little bit about the _**architectural drivers**_.
 
-> (wiki 위치 변경 UseCase 위치로)
+> (wiki 위치 변경 Use Case 위치로)
 
 > 먼저, Microsoft Windows user application과 server application 에 기술 된 내용을 Use Case 및 User-Story를 통해 workflow를 분석해 보았습니다.  
 > Microsoft Windows user application와 server application 은 각각 7개와 4개의 Use Case를 통해 Functional Requirements를 도출하였습니다. 
+
+>> First, we analyzed the workflow through Use Case and User-Story for the contents described in Microsoft Windows user application and server application.
+>> Functional requirements were derived for Microsoft Windows user application and server application through 7 and 4 use cases, respectively.
 
 > (wiki 위치 변경 QA위치로)
 
 > QA 요구사항은 Performance 5개, Availability 3개, Modifiability 2개를 도출 하였습니다.
 > QA 요구사항의 우선순위는 고객의 평가와 기술 난이도로 우선순위를 선정 하였습니다.
 > 우선 순위가 가장 높은 QA 요구사항에 대해 말씀 드리겠습니다.
+>> As for the QA requirements, 5 Performance, 3 Availability, and 2 Modifiability were derived.
+>> The priorities of QA requirements were prioritized based on customer evaluation and technical difficulty.
+>> Let's talk about the highest priority QA requirements.
 
 > (wiki 위치 변경 ASR로)
 
