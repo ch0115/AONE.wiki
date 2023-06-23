@@ -84,7 +84,7 @@ N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 
 N | Type | Description | Tactics | Design Decision | Experiments to verify design decisions.
 -- | -- | -- | -- | -- | --
-1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use [STAR topology](999) for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically considering network bandwidth and number of participants. | [Experiment #2](Milestone-%231-(2023-6-20)#experiment-2) : Find the correlation between network bandwidth and video quality.
+1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use [STAR topology] for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically considering network bandwidth and number of participants. | [Experiment #2](Milestone-%231-(2023-6-20)#experiment-2) : Find the correlation between network bandwidth and video quality.
 2 | Availability  | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Monitor | Detect network jitter and change receiving buffer in UDP receiver module | [Experiment #3](Milestone-%231-(2023-6-20)#experiment-1) : Verify that receiver can improve network jitter problems using the jitter buffer.
 3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | [Experiment #4](Milestone-%231-(2023-6-20)#experiment-4) : Verify that receiver can improve paket loss problems using duplication / reordering.
 
@@ -223,7 +223,7 @@ image resolution/ bps | 5 | 10 | 15
 
 [999]:_MESH vs STAR for project_
 
-Type | Peer-to-Peer | STAR 
+Type | Peer-to-Peer | [STAR topology] 
 -- | -- | --
 Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/33bac97b-21c5-4735-a485-ece497804484) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
 Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost 
