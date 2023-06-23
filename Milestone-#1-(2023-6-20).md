@@ -262,32 +262,32 @@ Server | Data Manager | - Database for account and conference data- Database int
 ![image](https://github.com/changjurhee/AONE/assets/101427090/c815512d-44b2-4d04-a800-1c5e48de0ec8)
 
   - **W1 : Analysis & Design**
-    - Analysis requirement and define architecture drivers. 
-    - Define overall architecture and roles
-    - Understand system's technical aspect w/ Sample code
+    - [x] Analysis requirement and define architecture drivers. 
+    - [x] Define overall architecture and roles
+    - [x] Understand system's technical aspect w/ Sample code
   - **W2 : Design & Implementation**
-    - Design more detailed architecture
-    - Experiment #1 
-    - Experiment #2 
-    - Implement basic Client application. (eg. Log console and several buttons for test)
-    - Impelment basic Server applications. (eg. Log console and several buttons for test) 
-    - Implement Session module (Check feasibility)
-    - Sumission Milestone #1
+    - [x] Overall architecture 
+    - [x] Experiment #1 
+    - [ ] Experiment #2 
+    - [ ] Experiment #3
+    - [ ] Milestone #1 presentation
   - **W3 : Implementation** 
-    - Refine architecture.      
-    - Experiment #3
-    - Experiment #4 
-    - Implement UX workflows for client and server
-    - Implement Database for session management
-    - Implement video server / client
-    - Implement audio server / client
+    - [ ] Refine architecture.      
+    - [ ] Implement Client application. (eg. Log console and several buttons for test)
+    - [ ] Impelment Server applications. (eg. Log console and several buttons for test) 
+    - [ ] Implement Server Session module (Check feasibility)
+    - [ ] Experiment #4
+    - [ ] Implement UX workflows for client and server
+    - [ ] Implement Database for session management
+    - [ ] Implement video server / client
+    - [ ] Implement audio server / client
+    - [ ] Milestone #2 presentation
   - **W4 : Implementation & Integration**
-    - Implement video server / client (cont).
-    - Implement audio server / client (cont.)
-    - Impelment server session logics
-    - Integrate session interactions between server and clients. 
-    - Integrate video / audio / session management logics
+    - [ ] Implement video server / client (cont).
+    - [ ] Implement audio server / client (cont.)
+    - [ ] Impelment server session logics
+    - [ ] Integrate session interactions between server and clients. 
+    - [ ] Integrate video / audio / session management logics
   - **W5 : System / Integration test**
-    - Debug & improve system quality
-    - Prepare presentation. 
-
+    - [ ] Debug & improve system quality
+    - [ ] Milestone #3 Presentation
