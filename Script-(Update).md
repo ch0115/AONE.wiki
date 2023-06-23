@@ -48,7 +48,7 @@
 > ASR / Architectural Approach / Risk assessment / Experiments 
 
 > 저희 1팀이 검토 한 ASR 솔루션의 주요 아키텍처 접근 방식(전술, 패턴, 디자인 전략)에 대해 설명 드리겠습니다.
->> - We will explain What are the main architectural approaches (tactics, patterns, design strategies) in your solution. 
+>> - We will explain What are the main architectural approaches (tactics, patterns, design strategies) in our solution. 
 
 > 첫 번째, 시스템이 오디오 및 비디오 지연이 눈에 띄게 지연되거나 저하되지 않고 통화 품질을 유지하기 위한 성능 요구 사항을 달성하기 위해 우리는 다음 두 가지 질문을 해보았습니다.
 > 제한된 대여폭 내에서 여러 사용자의 효율적인 통신을 위해 star topology를 사용할 수 있는가 ?
