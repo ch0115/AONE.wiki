@@ -221,6 +221,8 @@ image resolution/ bps | 5 | 10 | 15
 - By using the proven **GStreamer** open source, development efficiency, product performance and stability, and ease of change are secured. (Apply appropriate compression codec/video settings, secure transmission method)
 - Apply jitter buffer, replication, compression methods, etc. as a response strategy for jitter and drop.
 
+![image](https://github.com/changjurhee/AONE/assets/101427090/74411107-7f05-4de8-96db-42715b1f3f5c)
+
 ### Basic structure and role distribution
 
 - **Session Manager**: A module for managing user accounts and sessions
