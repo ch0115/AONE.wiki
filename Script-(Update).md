@@ -43,7 +43,7 @@
 > 성능 1개와 가용성 2개입니다. 
 > 각 요구 사항을 만족하고 필요한 전술을 적용하기 위해 검토한 Risk와 실험에 대해 설명 드리겠습니다.
 >> - The highest priority of QA requirements are 1 performance and 2 availability.
->> - We will describe the risks and experiments we reviewed to satisfy each requirement and apply the necessary tactics.
+>> - We will describe the risks and experiments we wen through to determine what tactics are needed to satisfy each requirement.
 
 > ASR / Architectural Approach / Risk assessment / Experiments 
 
@@ -55,6 +55,18 @@
 > (테스트 페이지로 진입)
 > 이 테스트의 목적은 네트워크 대역폭이 감소함에 따라 비디오 해상도를 낮출 때 비디오 품질(끊김, 왜곡)이 유지되도록 합니다.
 > 이 테스트의 결과는 성능 요구 사항을 만족하기 위해 사용할 Manage work requests 전략으로 간주 됩니다.
+
+>> - We will explain What are the main architectural approaches (tactics, patterns, design strategies) in your solution. 
+>> - First, System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced. To achieve this requirement, we asked the following two questions.
+>>   - Can star topology be used for efficient communication of multiple users within a limited bandwidth ?
+>>   - Also, is it possible to dynamically change the video quality considering the network bandwidth and the number of participants?
+>> - We are conducting tests looking for a correlation between network bandwidth and video quality to answer two questions.
+>> (Move on Test Experiments 1)
+>> - The objective is to ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
+>> - The results of our tests are what we expect: 
+>>   - video quality (stuttering, distortion) is maintained when video resolution is reduced as network bandwidth decreases.
+>> (back to ASR)
+>> - Therefore, The results of this test consider the _**Manage work requests tactics **_to be used to meet performance requirements. 
 
 > 두 번째, 시스템이 오디오 및 비디오 지연이 눈에 띄게 지연되거나 저하되지 않고 통화 품질을 유지해야 하는 가용성 요구 사항을 달성하기 위해 다음 질문을 해보았습니다.
 > UDP 수신기 모듈에서 네트워크 지터 감지 및 수신 버퍼 변경이 가능한가 ?
