@@ -8,11 +8,15 @@
 >> Here's what the customer expects from the project description:
 >
 > Network 에서 구동 되는 Video call / Conference call 기능을 가진 Windows app 이며, 제한된 대역폭과 불안정한 Network 환경에서도 안정적이고 고품질의 통신을 보장하는 것을 가장 중요하게 생각한다는 것을 알게 되었습니다. 
->> Most important things we believe :
+>> Most important things we have analyzed are :
 >> - One is to Ensure quality voice and video communication that is also secure and reliable.
->> - Other is to Ensure that the system backend server and user application minimizes network bandwidth as necessary to maintain communication between the parties. 
+>> - Other is to Ensure that the system back-end server and user application minimizes network bandwidth as necessary to maintain communication between the parties. 
 
 > 이를 바탕으로 저희는 Requirement / QA / ASR 을 도출하고 Design decision 을 내리기 위해서 Risk 를 도출하고 검증하기 위한 실험을 진행하면서 전체 Milestone및 역할 분담을 진행하고 있습니다. 
+
+>> Based on this point of view, 
+>> - We have crafted the functional requirements, Quality Attributes, and Design Constraints. 
+>> - We are conducting experiments to derive and verify risks while proceeding with overall milestones and role division for design decisions.
 
 > Architectural drivers
 
