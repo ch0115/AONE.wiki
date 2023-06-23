@@ -225,14 +225,13 @@ _MESH vs STAR for project_
 
 Type | Peer-to-Peer | [STAR topology] 
 -- | -- | --
-Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/b38f9c3f-795b-4af9-bf5b-ad121941ceeb) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
+Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/5a2ae806-5f10-4103-a61b-3c50921c3f21) | ![image](https://github.com/changjurhee/AONE/assets/101427090/b80a028a-aa08-467e-9831-33f105b30261)
 Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost 
 Challenges | - **Use more network bandwidth than STAR**<br>- More session management cost | - Use more server resources (Can cause roundtrip latency)
 
 _Media server behavior on STAR Topology_
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/bfeaba8b-3f53-4f19-aff1-70ff46fd6aac)
-
+![image](https://github.com/changjurhee/AONE/assets/101427090/5a1da3c8-5f6e-4a0f-ac0f-ab4e1225fcc1)
 
 ### Basic structure and role distribution
 
