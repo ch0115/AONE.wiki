@@ -225,7 +225,7 @@ _MESH vs STAR for project_
 
 Type | Peer-to-Peer | [STAR topology] 
 -- | -- | --
-Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/33bac97b-21c5-4735-a485-ece497804484) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
+Overview | ![image](https://github.com/changjurhee/AONE/assets/101427090/b38f9c3f-795b-4af9-bf5b-ad121941ceeb) | ![image](https://github.com/changjurhee/AONE/assets/101427090/9d646c09-e6f1-4a2b-93b2-b3b96a51aed3)
 Benifits | - Use less server resource | - **More users & Higher picture quality on limited bandwidth**. <br>- Less Session management cost 
 Challenges | - **Use more network bandwidth than STAR**<br>- More session management cost | - Use more server resources (Can cause roundtrip latency)
 
