@@ -224,7 +224,7 @@ image resolution/ bps | 5 | 10 | 15
 ### Basic structure and role distribution
 
 - **Session Manager**: A module for managing user accounts and sessions
-- **Media Server** / Client: GStreamer-based STAR TOPOLOGY (server-centered) application, module with availability guarantee strategy applied
+- **Media Server / Client** : GStreamer-based STAR TOPOLOGY (server-centered) application, module with availability guarantee strategy applied
 - **Application**: A module that includes business logic that manages workflow, UX, and session 
 
 ## Module View
