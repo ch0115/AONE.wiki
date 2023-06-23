@@ -43,7 +43,7 @@
 > 성능 1개와 가용성 2개입니다. 
 > 각 요구 사항을 만족하고 필요한 전술을 적용하기 위해 검토한 Risk와 실험에 대해 설명 드리겠습니다.
 >> - The highest priority of QA requirements are 1 performance and 2 availability.
->> - We will describe the risks and experiments we wen through to determine what tactics are needed to satisfy each requirement.
+>> - We will describe the risks and experiments we went through to determine what tactics are needed to satisfy each requirement.
 
 > ASR / Architectural Approach / Risk assessment / Experiments 
 
