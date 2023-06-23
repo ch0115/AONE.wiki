@@ -217,15 +217,15 @@ image resolution/ bps | 5 | 10 | 15
 
 ### Overall Approach
 
-- Apply STAR TOPOLOGY that minimizes connection links to ensure performance and availability even in low bandwidth
-- By using the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured. (Apply appropriate compression codec/video settings, secure transmission method)
-- Apply jitter buffer, replication, compression method selection, etc. as a response strategy for jitter and drop.
+- Apply **STAR TOPOLOGY** that minimizes connection links to ensure performance and availability even in low bandwidth
+- By using the proven **GStreamer** open source, development efficiency, product performance and stability, and ease of change are secured. (Apply appropriate compression codec/video settings, secure transmission method)
+- Apply jitter buffer, replication, compression methods, etc. as a response strategy for jitter and drop.
 
 ### Basic structure and role distribution
 
-- Session Manager: A module for managing user accounts and sessions
-- Media Server / Client: GStreamer-based STAR TOPOLOGY (server-centered) application, module with availability guarantee strategy applied
-- Application: A module that includes business logic that manages workflow, UX, and session 
+- **Session Manager**: A module for managing user accounts and sessions
+- **Media Server** / Client: GStreamer-based STAR TOPOLOGY (server-centered) application, module with availability guarantee strategy applied
+- **Application**: A module that includes business logic that manages workflow, UX, and session 
 
 ## Module View
 ![image](https://github.com/changjurhee/AONE/assets/101427090/997f44b6-6f67-4ae7-8b86-a07eeb64198e)
