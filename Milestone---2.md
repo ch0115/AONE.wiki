@@ -6,10 +6,10 @@
 - Does the team have a plan for any **remaining significant issues/risks**
 - Does the team have a **reasonable construction plan**?
 ## Experiments/Results
--** What experiments** have been conducted?
+- **What experiments** have been conducted?
 - Have **the results of the experiments** addressed the open questions/issues?
 - **What experiments** remain?
-- Are the experiments focused on issues relevant to the overall goals of the system?
+- Are **the experiments focused on issues relevant** to the overall goals of the system?
 ## Architecture 
 - What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 - What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view **of the architecture.)
