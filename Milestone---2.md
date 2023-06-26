@@ -12,9 +12,9 @@
 - Are **the experiments focused on issues relevant** to the overall goals of the system?
 ## Architecture 
 - What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
-- What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view **of the architecture.)
+- What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 - What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
-- Have the experiments led to a refinement of the architecture?
+- Have **the experiments** led to **a refinement of the architecture**?
 - Does **the team understand the architectural approaches** they have/will realize?
 - Do **the architectural approaches** align with the goals of the system?
 - Are **there significant concerns** that have not been addressed?
