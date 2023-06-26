@@ -13,11 +13,12 @@ This page describes any kinds of test details for the project and the experiment
 * (sec) En/Decrypting audio and video data
 
 # (gst) Basic usage of gstreamer
-https://github.com/changjurhee/AONE/discussions/26
+- [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
 
 # Key gstreamer elements for the QA requirements
 
 ## h264enc
+- [X] 사용법 확인
 
 ### references
 * https://gstreamer.freedesktop.org/documentation/x264/index.html
