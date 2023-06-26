@@ -1,21 +1,21 @@
 This page describes any kinds of test details for the project and the experiments.
 
-1. 서버가 스타토폴로지 상능을 감당 가능한지 확인
+- 서버가 스타토폴로지 상능을 감당 가능한지 확인
   - (receiving udp + depayloading rtp + decoding h264 + scaling) ×10.
   - compositing (a.conf call에서는 어차피 작은 사이즈로 스케일링 할거면 클라이언트가 첨부터 이미지 사이즈를 줄여서 보낼까? b.클라이언트에서 비디오 출력영역 최대사이즈는 고정되어 있고, 인원수에 따른 개별 비디오 사이즈도 고정되어 있음)
   - http://trac.gateworks.com/wiki/Yocto/gstreamer/compositing
   - encoding h264 + payloading rtp + sending udp
   - 여기에 오디오도 병렬수행 해야함..
-2. runtime에 video resolution 변경/송신 및 수신/렌더링 가능한지
-3. resolution, bitrate, fps 변경해가며 h.264 video quality 확인. (mjpeg과 비교)
-4. x264enc element의 인코딩 tuning가능한 값들 확인 및 영향 파악(latency, 인/디코딩 성능에 영향) 
+- runtime에 video resolution 변경/송신 및 수신/렌더링 가능한지
+- resolution, bitrate, fps 변경해가며 h.264 video quality 확인. (mjpeg과 비교)
+- x264enc element의 인코딩 tuning가능한 값들 확인 및 영향 파악(latency, 인/디코딩 성능에 영향) 
   - https://trac.ffmpeg.org/wiki/Encode/H.264
   - https://superuser.com/questions/564402/explanation-of-x264-tune
   - https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c
-5. 지터버터가 폴트 디텍션 잘 하는지 확인. (디텍션 및 재생품질 관련 metrics 취합)
-6. 지터버퍼가 loss, drop 폴트를 잘 리커버리 하는지 확인
-7. loss, drop, bandwidth 조작시 시스템 동작성 확인
-8. 파이프라인 end to end 레이턴시 확인(gstreamer동작 분석 필요)
+- 지터버터가 폴트 디텍션 잘 하는지 확인. (디텍션 및 재생품질 관련 metrics 취합)
+- 지터버퍼가 loss, drop 폴트를 잘 리커버리 하는지 확인
+- loss, drop, bandwidth 조작시 시스템 동작성 확인
+- 파이프라인 end to end 레이턴시 확인(gstreamer동작 분석 필요)
 
 * (gst) Basic usage of gstreamer
 * (gst) Key gstreamer elements for the QA requirements
