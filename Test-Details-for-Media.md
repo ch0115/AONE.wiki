@@ -25,6 +25,7 @@ https://github.com/changjurhee/AONE/discussions/26
 * https://trac.ffmpeg.org/wiki/Encode/H.264
 * https://superuser.com/questions/564402/explanation-of-x264-tune
 * https://myserena.tistory.com/89
+* https://doc-kurento.readthedocs.io/en/latest/knowledge/h264.html
 
 
 ## RTP pay/depayloader
