@@ -2,7 +2,7 @@ This page describes any kinds of test details for the project and the experiment
 
 * (gst) Basic usage of gstreamer
 * (gst) Key gstreamer elements for the QA requirements
-* (gst) Demo for M2 with all key elements(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
+* (gst) Demo for M2 with all key features(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
 * (env) Test environment
 * (env) Test data
 * (env) Scripting of IP Router for controlling bandwidth, jitter and loss.
