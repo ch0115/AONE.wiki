@@ -6,13 +6,12 @@ This page describes any kinds of test details for the project and the experiment
 http://trac.gateworks.com/wiki/Yocto/gstreamer/compositing
 - encoding h264 + payloading rtp + sending udp
 - 여기에 오디오도 병렬수행 해야함..
-
 2. runtime에 video resolution 변경/송신 및 수신/렌더링 가능한지
 3. resolution, bitrate, fps 변경해가며 h.264 video quality 확인. (mjpeg과 비교)
-4. x264enc element의 인코딩 tuning가능한 값들 확인 및 영향 파악(latency, 인/디코딩 성능에 영향) https://trac.ffmpeg.org/wiki/Encode/H.264
-https://superuser.com/questions/564402/explanation-of-x264-tune
-
-https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c
+4. x264enc element의 인코딩 tuning가능한 값들 확인 및 영향 파악(latency, 인/디코딩 성능에 영향) 
+- https://trac.ffmpeg.org/wiki/Encode/H.264
+- https://superuser.com/questions/564402/explanation-of-x264-tune
+- https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c
 5. 지터버터가 폴트 디텍션 잘 하는지 확인. (디텍션 및 재생품질 관련 metrics 취합)
 6. 지터버퍼가 loss, drop 폴트를 잘 리커버리 하는지 확인
 
