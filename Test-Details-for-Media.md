@@ -1,5 +1,5 @@
 This page describes any kinds of test details for the project and the experiments.
-- #25 Update environment for GStreamer and OpenCV
+- [#25](https://github.com/changjurhee/AONE/issues/25#issue-1766960248) Update environment for GStreamer and OpenCV
 - Implementatin GStreamer CLI Experiment Tool 
   - ![image](https://github.com/changjurhee/AONE/assets/3052540/7fbc1a5c-b601-4669-96ab-eaf7a2340fb6)
   - Server Script : 
