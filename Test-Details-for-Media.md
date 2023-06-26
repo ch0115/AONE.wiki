@@ -12,6 +12,8 @@ This page describes any kinds of test details for the project and the experiment
 * (lat) Optimizing and measuring latency
 * (sec) En/Decrypting audio and video data
 
+# (gst) Basic usage of gstreamer
+https://github.com/changjurhee/AONE/discussions/26
 
 # Key gstreamer elements for the QA requirements
 
