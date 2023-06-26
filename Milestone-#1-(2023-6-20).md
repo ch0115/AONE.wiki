@@ -6,6 +6,7 @@
 4. Derive [**Risks**](Milestone-%231-(2023-6-20)#risks) in technical / non-technical aspect. 
 5. Plan [**Experiments**](Milestone-%231-(2023-6-20)#experiments) to confirm our design decisions from ASR and to address risks. 
 6. Make overall [**Project plan**](Milestone-%231-(2023-6-20)#project-plan) including role, task, milestone (schedule).  
+7. QnA
 ***
 
 # Requirements
@@ -290,3 +291,8 @@ Server | Data Manager | - Database for account and conference data- Database int
   - **W5 : System / Integration test**
     - [ ] Debug & improve system quality
     - [ ] Milestone #3 Presentation
+## QnA
+- 전송량을 실제 측정한 결과 (우리가 E1에서 도출하려는거) 빨리 내보아라.
+- Session 을 위한 TCP 연결시 Security 보장방안은 마련했는가?
+- Video 전송 대역폭이 나오지 않을때 Audio 만 전송되는것 고려해보았는가?
+- Jitter나 Packet drop 을 복구할수 있는 방법은 "정확히" 어떤것인가? (하겠다는 말만 있음)
