@@ -296,3 +296,4 @@ Server | Data Manager | - Database for account and conference data- Database int
 - Session 을 위한 TCP 연결시 Security 보장방안은 마련했는가?
 - Video 전송 대역폭이 나오지 않을때 Audio 만 전송되는것 고려해보았는가?
 - Jitter나 Packet drop 을 복구할수 있는 방법은 "정확히" 어떤것인가? (하겠다는 말만 있음)
+- Expeirment 에 현재 진행 상황이 없다.
