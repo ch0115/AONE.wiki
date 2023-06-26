@@ -16,3 +16,8 @@ This page describes any kinds of test details for the project and the experiment
 
 ## h264enc
 
+### references
+* 
+* https://trac.ffmpeg.org/wiki/Encode/H.264
+* https://superuser.com/questions/564402/explanation-of-x264-tune
+* https://myserena.tistory.com/89
