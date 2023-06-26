@@ -1,6 +1,9 @@
 This page describes any kinds of test details for the project and the experiments.
 - Implementatin GStreamer CLI Experiment Tool 
+  - ![image](https://github.com/changjurhee/AONE/assets/3052540/7fbc1a5c-b601-4669-96ab-eaf7a2340fb6)
   - ![image](https://github.com/changjurhee/AONE/assets/3052540/60cfbd69-aad6-4aa3-84ee-b79664a93c97)
+  - Server Script : `gst-launch-1.0 compositor name=mix sink_0::xpos=0 sink_0::ypos=0 sink_0::width=640 sink_1::xpos=0 sink_1::ypos=480 sink_1::width=640 sink_2::xpos=640 sink_2::ypos=0 sink_2::width=640 sink_3::xpos=640 sink_3::ypos=480 sink_3::width=640 ! videoconvert!x264enc tune=zerolatency ! rtph264pay !  tee name=t udpsrc port=5323 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5321 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5320 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. t. ! queue !   udpsink host=192.168.2.1 port=5291 t. ! queue !   udpsink host=192.168.2.2 port=5292 t. ! queue !   udpsink host=192.168.2.3 port=5293 t. ! queue !   udpsink host=192.168.2.4 port=5294 `
+  - Client Script : `gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"! videoconvert!x264enc tune=zerolatency ! rtph264pay !  queue ! udpsink host=192.168.2.2 port=5292 udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! fpsdisplaysink` 
 - 서버가 스타토폴로지 상능을 감당 가능한지 확인
   - (receiving udp + depayloading rtp + decoding h264 + scaling) ×10.
   - compositing (a.conf call에서는 어차피 작은 사이즈로 스케일링 할거면 클라이언트가 첨부터 이미지 사이즈를 줄여서 보낼까? b.클라이언트에서 비디오 출력영역 최대사이즈는 고정되어 있고, 인원수에 따른 개별 비디오 사이즈도 고정되어 있음)
