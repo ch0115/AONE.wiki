@@ -2,8 +2,9 @@ This page describes any kinds of test details for the project and the experiment
 
 * (gst) Basic usage of gstreamer
 * (gst) Key gstreamer elements for the QA requirements
+* (gst) Demo for M2 with all key elements(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
 * (env) Test environment
-* (end) Test data
+* (env) Test data
 * (env) Scripting of IP Router for controlling bandwidth, jitter and loss.
 * (net) Detecting and compensating decreased network bandwidth
 * (net) Detecting and compensating network jitter
@@ -21,3 +22,10 @@ This page describes any kinds of test details for the project and the experiment
 * https://trac.ffmpeg.org/wiki/Encode/H.264
 * https://superuser.com/questions/564402/explanation-of-x264-tune
 * https://myserena.tistory.com/89
+
+
+## RTP pay/depayloader
+
+## compositor
+
+## gstrtpjitterbuffer
