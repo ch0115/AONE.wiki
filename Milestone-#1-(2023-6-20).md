@@ -85,7 +85,7 @@ N | QA requirement | Type | QA Scenario | Impact | Difficulty | Priority
 N | Type | Description | Tactics | Design Decision | Experiments to verify design decisions.
 -- | -- | -- | -- | -- | --
 1 | Performance | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the capacity of network reduced, | Manage work requests | 1. Use STAR topology for efficient communication in multiple users within a limited bandwidth.<br>2. Change video quality dynamically considering network bandwidth and number of participants. | [Experiment #2](Milestone-%231-(2023-6-20)#experiment-2) : Find the correlation between network bandwidth and video quality.
-2 | Availability  | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Monitor | Detect network jitter and change receiving buffer in UDP receiver module | [Experiment #3](Milestone-%231-(2023-6-20)#experiment-1) : Verify that receiver can improve network jitter problems using the jitter buffer.
+2 | Availability  | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video, If the amount of network jitter increases, | Monitor | Detect network jitter and change receiving buffer in UDP receiver module | [Experiment #3](Milestone-%231-(2023-6-20)#experiment-3) : Verify that receiver can improve network jitter problems using the jitter buffer.
 3 | Availability | System shall maintains call quality without causing noticeable delay or degradation of audio and lag of video If the amount of packet/data loss increases in network | Monitor | Detect packet loss and improve/recover that loss by duplicating previously received packet. | [Experiment #4](Milestone-%231-(2023-6-20)#experiment-4) : Verify that receiver can improve paket loss problems using duplication / reordering.
 
 
@@ -181,7 +181,7 @@ image resolution/ bps | 5 | 10 | 15
 ## Experiment #3
 ### Verify that receiver can improve network jitter problems using the jitter buffer. 
 ### Objective
- - Using the jitter detection method, the system dynamically adjusts the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
+ - Using the jitter detection method, the system dynamically adjusts or reorder the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
 ### Expected outcomes
  - Appropriate jitter buffer size of the receiver to resist network jitter
 ### Resource required
