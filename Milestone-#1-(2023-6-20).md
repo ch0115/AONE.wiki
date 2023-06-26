@@ -116,6 +116,9 @@ N | Experiments | Traceability
 ### Objective
  - To measure the network environment in which the service will be launched.
  - To determine which topology strategy to adopt based on the measured network environment.
+## Status
+[ **Planned** | In progress | Suspended | Canceled | Concluded]
+
 ### Expected outcomes
  - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
 
@@ -154,6 +157,9 @@ Participation | connection per person | Total bandwidth | connection per person 
 ### Find the correlation between network bandwidth and video quality.
 ### Objective
  - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
+## Status
+[ **Planned** | In progress | Suspended | Canceled | Concluded]
+
 ### Expected outcomes
  - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
 
@@ -183,6 +189,9 @@ image resolution/ bps | 5 | 10 | 15
 ### Verify that receiver can improve network jitter problems using the jitter buffer. 
 ### Objective
  - Using the jitter detection method, the system dynamically adjusts or reorder the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
+## Status
+[ **Planned** | In progress | Suspended | Canceled | Concluded]
+
 ### Expected outcomes
  - Appropriate jitter buffer size of the receiver to resist network jitter
 ### Resource required
@@ -200,6 +209,10 @@ image resolution/ bps | 5 | 10 | 15
 ### Verify that receiver can improve paket loss problems using duplication / reordering. 
 ### Objective
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets, reordering) according to the degree of packet loss to maintain call quality.
+
+## Status
+[ **Planned** | In progress | Suspended | Canceled | Concluded]
+
 ### Expected outcomes
  - Method to detect network packet loss from the data receiving module's point of view.
  - Voice quality when applying compensating mechanism.
