@@ -1,12 +1,12 @@
 ***
 **Team 1 / Milestone #1 Approach**
-1. Derive [**Requirements**](Milestone-%231-(2023-6-20)#requirements) (FR, QA, Design constraint) 
-2. Derive [**Architectural drivers** (ASR)](Milestone-%231-(2023-6-20)#quality-attribute) from requirements  
-3. Determine proper [**Tactics & Design decision**](Milestone-%231-(2023-6-20)#asr--design-decisions) to satisfy Arhitectural drivers
-4. Derive [**Risks**](Milestone-%231-(2023-6-20)#risks) in technical / non-technical aspect. 
-5. Plan [**Experiments**](Milestone-%231-(2023-6-20)#experiments) to confirm our design decisions from ASR and to address risks. 
-6. Make overall [**Project plan**](Milestone-%231-(2023-6-20)#project-plan) including role, task, milestone (schedule).  
-7. [QnA](Milestone-%231-(2023-6-20)#qna)
+1. Derive [**Requirements**](Milestone-%231#requirements) (FR, QA, Design constraint) 
+2. Derive [**Architectural drivers** (ASR)](Milestone-%231#quality-attribute) from requirements  
+3. Determine proper [**Tactics & Design decision**](Milestone-%231#asr--design-decisions) to satisfy Arhitectural drivers
+4. Derive [**Risks**](Milestone-%231#risks) in technical / non-technical aspect. 
+5. Plan [**Experiments**](Milestone-%231#experiments) to confirm our design decisions from ASR and to address risks. 
+6. Make overall [**Project plan**](Milestone-%231#project-plan) including role, task, milestone (schedule).  
+7. [QnA](Milestone-%231#qna)
 ***
 
 # Requirements
@@ -96,20 +96,20 @@ N | Type | Risk | Risck control action.
 -- | -- | -- | --
 1 | Non-technical risks | Technical background & experiences of Team members to meet project schedule | - Study Windows / C++ demo implementation and background domains. 
 2 | Technical Risks | Find proper video transmission method that supports quality configurations (Configuable codec, bitrate, etc) | - Check reference and study materials to choose proper video transmission method to meet our QA requirements. <br>- The current plan is to use the GStreamer Library. (Easy to change compression codec and apply encryption method plugin
-3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | [Experiment #1](Milestone-%231-(2023-6-20)#experiment-1) : Network bandwidth measurement in operating environment
-4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | [Experiment #1](Milestone-%231-(2023-6-20)#experiment-1) : Network bandwidth measurement in operating environment
-5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | [Experiment #2](Milestone-%231-(2023-6-20)#experiment-2) : Find the correlation between network bandwidth and video quality.
-6 | Technical Risks | Find way for client to maintain current video receiving qualities (Rendering Jitter, Frame drop) | [Experiment #3](Milestone-%231-(2023-6-20)#experiment-3) : Verify that receiver can improve network jitter problems using the jitter buffer.<br>[Experiment #4](Milestone-%231-(2023-6-20)#experiment-4) : Verify that receiver can improve paket loss problems using duplication / reordering
+3 | Technical Risks | Find feasibility for client-server topology for overall video conference transmission | [Experiment #1](Milestone-%231#experiment-1) : Network bandwidth measurement in operating environment
+4 | Technical Risks | Find way for client to check current network qualities (Bandwidth) | [Experiment #1](Milestone-%231#experiment-1) : Network bandwidth measurement in operating environment
+5 | Technical Risks | Find optimal video quality to gurantee communiation availability. | [Experiment #2](Milestone-%231#experiment-2) : Find the correlation between network bandwidth and video quality.
+6 | Technical Risks | Find way for client to maintain current video receiving qualities (Rendering Jitter, Frame drop) | [Experiment #3](Milestone-%231#experiment-3) : Verify that receiver can improve network jitter problems using the jitter buffer.<br>[Experiment #4](Milestone-%231#experiment-4) : Verify that receiver can improve paket loss problems using duplication / reordering
 
 
 # Experiments
 
 N | Experiments | Traceability
 -- | -- | --
-[1](Milestone-%231-(2023-6-20)#experiment-1) | Network bandwidth measurement in operating environment | Technical Risk, ASR
-[2](Milestone-%231-(2023-6-20)#experiment-2) | Find the correlation between network bandwidth and video quality. | Technical Risk, ASR
-[3](Milestone-%231-(2023-6-20)#experiment-3) | Verify that receiver can improve network jitter problems using the jitter buffer.| Technical Risk, ASR
-[4](Milestone-%231-(2023-6-20)#experiment-4) | Verify that receiver can improve paket loss problems using duplication / reordering. | Technical Risk, ASR
+[1](Milestone-%231#experiment-1) | Network bandwidth measurement in operating environment | Technical Risk, ASR
+[2](Milestone-%231#experiment-2) | Find the correlation between network bandwidth and video quality. | Technical Risk, ASR
+[3](Milestone-%231#experiment-3) | Verify that receiver can improve network jitter problems using the jitter buffer.| Technical Risk, ASR
+[4](Milestone-%231#experiment-4) | Verify that receiver can improve paket loss problems using duplication / reordering. | Technical Risk, ASR
 
 ## Experiment #1 
 ### Network bandwidth measurement in operating environment
