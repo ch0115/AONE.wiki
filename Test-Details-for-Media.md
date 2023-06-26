@@ -1,8 +1,6 @@
 This page describes any kinds of test details for the project and the experiments.
 - Implementatin GStreamer CLI Experiment Tool 
-  - 
-![image](https://github.com/changjurhee/AONE/assets/3052540/60cfbd69-aad6-4aa3-84ee-b79664a93c97)
-
+  - ![image](https://github.com/changjurhee/AONE/assets/3052540/60cfbd69-aad6-4aa3-84ee-b79664a93c97)
 - 서버가 스타토폴로지 상능을 감당 가능한지 확인
   - (receiving udp + depayloading rtp + decoding h264 + scaling) ×10.
   - compositing (a.conf call에서는 어차피 작은 사이즈로 스케일링 할거면 클라이언트가 첨부터 이미지 사이즈를 줄여서 보낼까? b.클라이언트에서 비디오 출력영역 최대사이즈는 고정되어 있고, 인원수에 따른 개별 비디오 사이즈도 고정되어 있음)
