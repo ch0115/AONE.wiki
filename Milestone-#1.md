@@ -113,6 +113,10 @@ N | Experiments | Traceability
 
 ## Experiment #1 
 ### Network bandwidth measurement in operating environment
+## Results and recommendations 
+- Max Bandwidth measured at **30Mbps** in Idle state. 
+- We determine **star topology** for efficient communication in multiple users within a limited bandwidth. 
+
 ### Objective
  - To measure the network environment in which the service will be launched.
  - To determine which topology strategy to adopt based on the measured network environment.
