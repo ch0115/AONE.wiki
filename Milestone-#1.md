@@ -182,7 +182,7 @@ level 5 (ultra high) |  TBD |  TBD|  TBD
 
 - 상기 테이블의 결과를 가지고 개별 해상도의 bit rate로 설정해서 대여폭을 변경하여 테스트를 진행 한다. 
 
-image resolution (bit rate) \ bandwidth | 1 () | 2 () | 3 ()
+image resolution (w/ suggested bitrate above table) \ bandwidth | 1 () | 2 () | 3 ()
 -- | -- | -- | --
 320 x 240 | TBD | TBD | TBD
 480 x 360  | TBD  | TBD  | TBD
