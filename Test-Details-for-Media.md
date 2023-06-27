@@ -31,7 +31,7 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 --------------------------------------------------------  
 
 * (gst) Basic usage of gstreamer
-* (gst) Key gstreamer elements for the QA requirements
+* (gst) Key gstreamer elements
 * (gst) Demo for M2 with all key features(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
 * (env) Test environment
 * (env) Test data
@@ -47,7 +47,7 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 # (gst) Basic usage of gstreamer
 - [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
 
-# Key gstreamer elements for the QA requirements
+# Key gstreamer elements
 
 ## h264enc
 - [X] 사용법 확인
