@@ -28,6 +28,8 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 - loss, drop, bandwidth 조작시 시스템 동작성 확인
 - 파이프라인 end to end 레이턴시 확인(gstreamer동작 분석 필요)
 
+--------------------------------------------------------  
+
 * (gst) Basic usage of gstreamer
 * (gst) Key gstreamer elements for the QA requirements
 * (gst) Demo for M2 with all key features(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
@@ -58,6 +60,14 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 * https://myserena.tistory.com/89
 * https://doc-kurento.readthedocs.io/en/latest/knowledge/h264.html
 
+### parameters
+`x264enc tune=zerolatency key-int-max=30`
+* tune=zerolatency : zerolatency is good for fast encoding and low-latency streaming
+https://trac.ffmpeg.org/wiki/Encode/H.264#Tune
+* key-int-max=30 : Maximal distance between two key-frames (0 for automatic). It will depends on video fps. We'd like to insert key frames every 1 sec in case that packet drop happens.
+https://www.manpagez.com/html/gst-plugins-ugly-plugins-1.0/gst-plugins-ugly-plugins-1.0-1.14.0/gst-plugins-ugly-plugins-x264enc.php#GstX264Enc--key-int-max
+* bitrate= : under the testing. Bitrate in kbit/sec and default is 2048.
+https://www.manpagez.com/html/gst-plugins-ugly-plugins-1.0/gst-plugins-ugly-plugins-1.0-1.14.0/gst-plugins-ugly-plugins-x264enc.php#GstX264Enc--bitrate
 
 ## RTP pay/depayloader
 
