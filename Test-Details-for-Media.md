@@ -95,3 +95,6 @@ https://www.manpagez.com/html/gst-plugins-ugly-plugins-1.0/gst-plugins-ugly-plug
 ## gstrtpjitterbuffer
 
 # (lat) Optimizing and measuring latency
+
+아래의 명령어로 청각적으로 유의미한 latency 단축 확인.
+`gst-launch-1.0 wasapi2src low-latency=true ! wasapi2sink low-latency=true` 
