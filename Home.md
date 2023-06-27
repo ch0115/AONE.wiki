@@ -8,3 +8,4 @@ Welcome to the AONE wiki!
 - [**Experiments**](Milestone-%231#experiments)
 - [**Project plan**](Milestone-%231#project-plan) 
 ## [Milestone-2](Milestone-%232)
+- [Deployment-view](Milestone--%232#deployment-view)
