@@ -122,10 +122,10 @@ N | Experiments | Traceability
 ### Expected outcomes
 - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
 - Normal 조건에서 1:1 iperf 로 대여폭 측정 시 < **30 Mbps** https://github.com/changjurhee/AONE/issues/28#issuecomment-1608803131
-  - 질문 : 예상 결과보다 너무 작은 수치 ? AP가 정상(세팅 상태)인가 ? 
-
-Precondition : 1Mbps for Video transfer (x2 for inbound + outbound)
-Total Bandwidth : Participation * connection per person
+  - ![image](https://github.com/changjurhee/AONE/assets/85091738/e4ac357b-8d38-4334-a793-9445cffa7a22)
+  - 질문 : 예상 결과 보다 너무 작은 수치 ? AP가 정상(세팅 상태)인가 ? 
+- Precondition : 1Mbps for Video transfer (x2 for inbound + outbound)
+- Total Bandwidth : Participation * connection per person
 
 || Mesh || MCU ||
 -- | -- | -- | -- | --
@@ -145,10 +145,10 @@ Participation | connection per person | Total bandwidth (Mbps) | connection per 
  - Raspberry Pi 4 using AP
 
 ### Experiment description
- 1. Prepare two laptops with iPerf installed.
- 2. set up the raspberry pi as an AP environment.
- 3. Connect the wireless of the two laptops to the raspberry pi.
- 4. Measure the bandwidth using iPerf.
+- [x] Prepare two laptops with iPerf installed.
+- [x] set up the raspberry pi as an AP environment.
+- [x] Connect the wireless of the two laptops to the raspberry pi.
+- [x] Measure the bandwidth using iPerf.
 
 ### Duration
  - 1W
@@ -210,6 +210,7 @@ image resolution (bit rate) \ bandwidth | 1 () | 2 () | 3 ()
 ## Status
 [ Planned | **In progress** | Suspended | Canceled | Concluded]
 - checking jitter detection method 
+- Implemented GStreamer CLI Tool by Mr. Baek
 
 ### Expected outcomes
  - Appropriate jitter buffer size of the receiver to resist network jitter
