@@ -121,9 +121,9 @@ N | Experiments | Traceability
 
 ### Expected outcomes
 - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
-- Normal 조건에서 1:1 iperf 로 대여폭 측정 시 < **30 Mbps** https://github.com/changjurhee/AONE/issues/28#issuecomment-1608803131
+- Result of Measurement by iPerf : [**30 Mbps**](https://github.com/changjurhee/AONE/issues/28#issuecomment-1608803131)
   - ![image](https://github.com/changjurhee/AONE/assets/85091738/e4ac357b-8d38-4334-a793-9445cffa7a22)
-  - 질문 : 예상 결과 보다 너무 작은 수치 ? AP가 정상(세팅 상태)인가 ? 
+  - _**Open Question**_ : 예상 결과 보다 너무 작은 수치 ? AP가 정상(세팅 상태)인가 ? 
 - Precondition : 1Mbps for Video transfer (x2 for inbound + outbound)
 - Total Bandwidth : Participation * connection per person
 
