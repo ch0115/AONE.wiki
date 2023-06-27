@@ -47,6 +47,7 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
   * gstreamer의 rtpjitterbuffer의 사용법 스터디
 * (net) Detecting and compensating packet loss
 * (lat) Optimizing and measuring latency
+  * latency를 줄이기 위해서 마이크 read block size, 네크워크 전송 packet size, 출력 write block size 값 설정 가능한지 확인
 * (sec) En/Decrypting audio and video data
 
 ----------------------------------------------
