@@ -30,6 +30,7 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 
 --------------------------------------------------------  
 
+* Target Specification of the Voip System
 * (gst) Basic usage of gstreamer
 * (gst) Key gstreamer elements
 * (gst) Demo for M2 with all key features(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
@@ -43,6 +44,15 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 * (sec) En/Decrypting audio and video data
 
 
+# Target Specification of the Voip System
+* Audio Latency : less than 300ms
+> https://netbeez.net/blog/impact-of-packet-loss-jitter-and-latency-on-voip/
+>
+> At 100 ms of latency, the users start talking on top of each other, and at 300 ms, the conversation becomes impossible to follow..
+
+* Video Latency
+* Required minimum bandwidth table
+* Maximum drop rate and network jitter to maintain communication
 
 # (gst) Basic usage of gstreamer
 - [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
