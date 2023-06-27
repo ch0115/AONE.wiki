@@ -117,58 +117,73 @@ N | Experiments | Traceability
  - To measure the network environment in which the service will be launched.
  - To determine which topology strategy to adopt based on the measured network environment.
 ## Status
-[ **Planned** | In progress | Suspended | Canceled | Concluded]
+[ Planned | In progress | Suspended | Canceled | **Concluded** ]
 
 ### Expected outcomes
- - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
+- Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
+- Normal 조건에서 1:1 iperf 로 대여폭 측정 시 < **30 Mbps** https://github.com/changjurhee/AONE/issues/28#issuecomment-1608803131
+  - 질문 : 예상 결과보다 너무 작은 수치 ? AP가 정상(세팅 상태)인가 ? 
 
 Precondition : 1Mbps for Video transfer (x2 for inbound + outbound)
 Total Bandwidth : Participation * connection per person
 
 || Mesh || MCU ||
 -- | -- | -- | -- | --
-Participation | connection per person | Total bandwidth | connection per person | Total bandwidth
-2 | 1 | 2Mbps | 2 | 4Mbps
-3 | 2 | 6Mbps | 2 | 6Mbps
-4 | 3 | 12Mbps | 2 | 8Mbps
-5 | 4 | 20Mbps | 2 | 10Mbps
-6 | 5 | 30Mbps | 2 | 12Mbps
-7 | 6 | 42Mbps | 2 | 14Mbps
-8 | 7 | 56Mbps | 2 | 16Mbps
-9 | 8 | 72Mbps | 2 | 18Mbps
-10 | 9 | 90Mbps | 2 | 20Mbps
+Participation | connection per person | Total bandwidth (Mbps) | connection per person | Total bandwidth (Mbps)
+2 | 1 | 2 | 2 | 4
+3 | 2 | 6 | 2 | 6
+4 | 3 | 12 | 2 | 8
+5 | 4 | 20 | 2 | 10
+6 | 5 | 30 | 2 | 12
+7 | 6 | 42 | 2 | 14
+8 | 7 | 56 | 2 | 16
+9 | 8 | 72 | 2 | 18
+10 | 9 | 90 | 2 | 20
 
 ### Resource required
  - 2 laptops installed iPerf software
  - Raspberry Pi 4 using AP
+
 ### Experiment description
  1. Prepare two laptops with iPerf installed.
  2. set up the raspberry pi as an AP environment.
  3. Connect the wireless of the two laptops to the raspberry pi.
  4. Measure the bandwidth using iPerf.
+
 ### Duration
  - 1W
 ### Links and references
- - https://appia.tistory.com/606
- - https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
- - https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
+- https://appia.tistory.com/606
+- https://www.geeksforgeeks.org/difference-between-star-and-mesh-topology/
+- https://www.linkedin.com/advice/1/what-pros-cons-mesh-vs-star-topology-terms
 
 ## Experiment #2 
 ### Find the correlation between network bandwidth and video quality.
 ### Objective
- - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
+- To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
+
 ## Status
-[ **Planned** | In progress | Suspended | Canceled | Concluded]
+- [ Planned | **In progress** | Suspended | Canceled | Concluded]
 
 ### Expected outcomes
- - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
+- Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
+- default : bitrate ?, image resolution 640x480 pixel (노트북 카메라 사양), 30 fps  
 
-image resolution/ bps | 5 | 10 | 15
+Suggested bitrate settings | 320 x 240 | 480x360  | **640x480** 
 -- | -- | -- | --
-640x480 | TBD | TBD| TBD
-800x600 | TBD  | TBD  |  TBD
-1024x576 |  TBD |  TBD|  TBD
+level 1 (ultra low) | TBD | TBD | TBD
+level 2 (low) | TBD  | **TBD (OK)**  |  TBD
+level 3 (medium) |  TBD **(OK)** |  TBD|  TBD
+level 4 (high) | TBD  | TBD  |  TBD
+level 5 (ultra high) |  TBD |  TBD|  TBD
 
+- 상기 테이블의 결과를 가지고 개별 해상도의 bit rate로 설정해서 대여폭을 변경하여 테스트를 진행 한다. 
+
+image resolution (bit rate) \ bandwidth | 1 () | 2 () | 3 ()
+-- | -- | -- | --
+320 x 240 | TBD | TBD | TBD
+480 x 360  | TBD  | TBD  | TBD
+**640 x 480**  |  TBD | TBD | TBD
 
 ### Resource required
  - 2 laptops installed GStreamer CLI tool
@@ -183,14 +198,18 @@ image resolution/ bps | 5 | 10 | 15
 ### Duration
  - 1W
 ### Links and references
- -  gstreamer.freedesktop.org
+- gstreamer.freedesktop.org
+- [동영상 해상도별 적정 비트레이트 계산법](https://rasdin.tistory.com/180) 
+- [What Is the Best Bitrate Setting for H.264 Encoding](https://www.videoproc.com/media-converter/bitrate-setting-for-h264.htm)
+  - ![image](https://github.com/changjurhee/AONE/assets/3052540/4f4950ba-0197-4c5d-82c9-fa0021511d15)
 
 ## Experiment #3
 ### Verify that receiver can improve network jitter problems using the jitter buffer. 
 ### Objective
  - Using the jitter detection method, the system dynamically adjusts or reorder the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
 ## Status
-[ **Planned** | In progress | Suspended | Canceled | Concluded]
+[ Planned | **In progress** | Suspended | Canceled | Concluded]
+- checking jitter detection method 
 
 ### Expected outcomes
  - Appropriate jitter buffer size of the receiver to resist network jitter
@@ -211,7 +230,7 @@ image resolution/ bps | 5 | 10 | 15
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets, reordering) according to the degree of packet loss to maintain call quality.
 
 ## Status
-[ **Planned** | In progress | Suspended | Canceled | Concluded]
+[ Planned | **In progress** | Suspended | Canceled | Concluded]
 
 ### Expected outcomes
  - Method to detect network packet loss from the data receiving module's point of view.
