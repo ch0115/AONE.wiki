@@ -70,8 +70,8 @@ DataManager | Create and Manage database for Account and Conference
 Element | Description
 -- | -- 
 MediaManager | Create/Delete MediaPipelines (Video/Audio)
-VideoMediaPipeline | Transfer & Receive UDP Video data. 
-AudioMediaPipeline | Transfer & Receive UDP Audio data. 
+VideoMediaPipeline | Transfer & Receive UDP Video data. Using GSreamerWrapper.
+AudioMediaPipeline | Transfer & Receive UDP Audio data. Using GSreamerWrapper.
 EvenetMediaManager | Detect network status. (employ observer pattern)
 VideoQualityAdjuster | change data throughput bandwidth. 
 AudioQualityAdjuster | change data throughput bandwidth. 
