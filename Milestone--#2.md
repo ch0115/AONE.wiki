@@ -55,6 +55,9 @@ MediaServer | Same as MediaClient, Composte Audio/Video data and reply to all cl
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
+#### MediaClient / MediaServer
+![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
+
 ##### Element catalog
 Element | Description
 -- | -- | 
