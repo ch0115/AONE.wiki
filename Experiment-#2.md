@@ -54,4 +54,7 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
 ## Appendix  
 ### Current limitation of WeWork Network Environment
 - We have to use 5GHz WIFI and 2.4GHz WIFI to utilize Rasberry PI4 Router as evaluation condition. 
-But 
+<br>But the **current Wework environment is limited to a very low bandwidth due to the congestion of the 2.4GHz band WIFI network.**
+- Better to ask mentors about the evaluation environment and get their feedback.
+
+![image](https://github.com/changjurhee/AONE/assets/101427090/6599a92f-697d-4706-abff-1febb9bc65ac)
