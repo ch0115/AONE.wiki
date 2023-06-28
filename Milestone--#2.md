@@ -1,16 +1,17 @@
 # Milestone 2
 > Again, the submission can be informal documents describing the team’s current understanding of the items listed below.  The mentors will be meeting with the teams to ask follow up questions.
 ## Project Plan
-> How has the plan changed?
-> Has the team been **actively assessing risk and updating** the plan accordingly?
-> Does the team have a plan for any **remaining significant issues/risks**
-> Does the team have a **reasonable construction plan**?
+
+> How has the plan changed?<br>
+Has the team been **actively assessing risk and updating** the plan accordingly?<br>
+Does the team have a plan for any **remaining significant issues/risks**<br>
+Does the team have a **reasonable construction plan**?<br>
 
 ## Experiments/Results
-> **What experiments** have been conducted?
-> Have **the results of the experiments** addressed the open questions/issues?
-> **What experiments** remain?
-> Are **the experiments focused on issues relevant** to the overall goals of the system?
+> **What experiments** have been conducted?<br>
+Have **the results of the experiments** addressed the open questions/issues?<br>
+**What experiments** remain?<br>
+Are **the experiments focused on issues relevant** to the overall goals of the system?<br>
 
 ### Status
 N | Status | Experiments | Risks / QA tracability / Issues
@@ -66,7 +67,6 @@ Element | Description
 TBD | TBD
 
 ##### Behavior
-- Call behavior interaction between SeesionClient and SessionServer
 
 Direct Call | Direct Call #2 | Conference Call 
 -- | -- | --
@@ -86,8 +86,8 @@ Login (TBD) | Media session (TBD)
 ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
 
 ---
-> Have **the experiments** led to **a refinement of the architecture**?
-> Does **the team understand the architectural approaches** they have/will realize?
-> Do **the architectural approaches** align with the goals of the system?
-> Are **there significant concerns** that have not been addressed?
-> Has **the architecture been evaluated**?
+> Have **the experiments** led to **a refinement of the architecture**?<br>
+Does **the team understand the architectural approaches** they have/will realize? <br>
+Do **the architectural approaches** align with the goals of the system? <br>
+Are **there significant concerns** that have not been addressed? <br>
+Has **the architecture been evaluated**?
