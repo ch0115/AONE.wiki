@@ -175,10 +175,10 @@ Participation | connection per person | Total bandwidth (Mbps) | connection per 
 Suggested bitrate settings | Use  | Resolution
 -- | -- | --
 level 1 (ultra low) 50 kbps | O | 320 x 240 
-level 2 (low) 120 kbps | O  | 320 x 240 
-level 3 (medium) 250 kbps|  O |  480 x 360 
-level 4 (high) 500 kbps| O  | 640 x 480 
-level 5 (ultra high) 1 Mbps |  O | 640 x 480  
+level 2 (low) 120 kbps | O | 320 x 240 
+level 3 (medium) 250 kbps| O |  480 x 360 
+level 4 (high) 500 kbps| O | 640 x 480 
+level 5 (ultra high) 1 Mbps | O | 640 x 480  
 
 - 상기 테이블의 결과를 가지고 개별 해상도의 bit rate로 설정해서 대여폭을 변경하여 테스트를 진행 한다. 
 
