@@ -1,19 +1,18 @@
-# Milestone 2
 > Again, the submission can be informal documents describing the team’s current understanding of the items listed below.  The mentors will be meeting with the teams to ask follow up questions.
-## Project Plan
+# Project Plan
 
 > How has the plan changed?<br>
 Has the team been **actively assessing risk and updating** the plan accordingly?<br>
 Does the team have a plan for any **remaining significant issues/risks**<br>
 Does the team have a **reasonable construction plan**?<br>
 
-## Experiments/Results
+# Experiments/Results
 > **What experiments** have been conducted?<br>
 Have **the results of the experiments** addressed the open questions/issues?<br>
 **What experiments** remain?<br>
 Are **the experiments focused on issues relevant** to the overall goals of the system?<br>
 
-### Status
+## Status
 N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
 1 | **Concluded** | [**Network bandwidth measurement in operating environment**](https://github.com/changjurhee/AONE/wiki/Experiment-%231) | (Technical Risk) Find Video transfer throughput to meet Performance ASR within STAR topology. 
@@ -21,8 +20,8 @@ N | Status | Experiments | Risks / QA tracability / Issues
 3 | InProgress | [**Verify that receiver can improve network jitter problems using the jitter buffer.**](https://github.com/changjurhee/AONE/wiki/Experiment-%233)| (Technical Risk ) How to check and recover network jitter <br>(Availability QA) System maintain call quality under amount of increated network jitter
 4 | InProgress | [**Verify that receiver can improve paket loss problems using duplication / reordering.**](https://github.com/changjurhee/AONE/wiki/Experiment-%234) | (Technical Risk ) How to check and recover Data drop <br>(Availability QA) System maintain call quality under amount of increated data drop
 
-## Architecture 
-### Module View
+# Architecture 
+## Module View
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/9ed22f8d-6241-4bd6-a0cf-219d5f8e77d1)
@@ -35,12 +34,12 @@ Database | Storage for Account and Conference call data
 MediaClient | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
 MediaServer | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
   
-#### Related views
-##### Client UI / Server UI / SessionClient / SessionServer 
+### Related views
+#### Client UI / Server UI / SessionClient / SessionServer 
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
-###### Element catalog
+##### Element catalog
 Element | Description
 -- | -- | 
 AccountManager | Account
@@ -48,25 +47,25 @@ CallsManager |  Manager client call status and communicate with MediaClient for 
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
 
-##### MediaServer / MediaClient
+#### MediaServer / MediaClient
 (TBD)
-##### Element catalog
+#### Element catalog
 Element | Description
 -- | -- | 
 TBD| TBD 
 
-### C&C/runtime view
+## C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
-##### Client UI / Server UI / SessionClient / SessionServer 
+#### Client UI / Server UI / SessionClient / SessionServer 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
 
-##### Element catalog
+#### Element catalog
 Element | Description
 -- | -- | 
 TBD | TBD
 
-##### Behavior
+#### Behavior
 
 Direct Call | Direct Call #2 | Conference Call 
 -- | -- | --
@@ -80,7 +79,7 @@ Login (TBD) | Media session (TBD)
 
 
 
-### Deployment view
+## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
