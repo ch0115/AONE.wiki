@@ -2,7 +2,7 @@
 ### Objective
 - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 
-## Status
+### Status
 - **In progress**
 
 ### Expected outcomes
