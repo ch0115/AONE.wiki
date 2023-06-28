@@ -23,7 +23,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 ### New experiment & Status
 N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
-1 | Concluded | Secure session communications using TLS | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
+5 | Concluded | Secure session communications using TLS | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
 
 # Architecture 
 ## Module View
