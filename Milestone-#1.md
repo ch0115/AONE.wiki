@@ -123,7 +123,7 @@ N | Experiments | Traceability
  - To measure the network environment in which the service will be launched.
  - To determine which topology strategy to adopt based on the measured network environment.
 ## Status
-[ Planned | In progress | Suspended | Canceled | **Concluded** ]
+- **Concluded**
 
 ### Expected outcomes
 - Maximum available bandwidth in a network environment using a Raspberry Pi as an AP.
@@ -166,29 +166,32 @@ Participation | connection per person | Total bandwidth (Mbps) | connection per 
 - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 
 ## Status
-- [ Planned | **In progress** | Suspended | Canceled | Concluded]
+- **In progress**
 
 ### Expected outcomes
 - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
 - default : bitrate ?, image resolution 640x480 pixel (노트북 카메라 사양), 30 fps  
 
 Suggested bitrate settings | Use  | Resolution
--- | -- | -- | --
+-- | -- | --
 level 1 (ultra low) 50 kbps | O | 320 x 240 
 level 2 (low) 120 kbps | O  | 320 x 240 
-level 3 (medium) 250 kbps|  O |  480x360 
-level 4 (high) 500 kbps| O  | **640x480** 
-level 5 (ultra high) 1 Mbps |  O | **640x480**  
+level 3 (medium) 250 kbps|  O |  480 x 360 
+level 4 (high) 500 kbps| O  | 640 x 480 
+level 5 (ultra high) 1 Mbps |  O | 640 x 480  
 
 - 상기 테이블의 결과를 가지고 개별 해상도의 bit rate로 설정해서 대여폭을 변경하여 테스트를 진행 한다. 
 
-suggested bitrate above table | selected image resolution | required target bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
--- | -- | -- | -- | -- 
+suggested bitrate | selected image resolution | required target bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
+-- | -- | -- | -- | -- | -- | -- 
 60 kbps | 320 x 240 | 1440 kbps | TBD | TBD | TBD | TBD
 120 kbps | 320 x 240 | 1680 kbps | TBD | TBD | TBD | TBD
 250 kbps | 480 x 360 | 2200 kbps | TBD | TBD | TBD | TBD
-500 kbps | **640 x 480** | 3200 kbps | TBD | TBD | TBD | TBD
-1024 kbps | **640 x 480** | 5296 kbps | TBD | TBD | TBD | TBD
+500 kbps | 640 x 480 | 3200 kbps | TBD | TBD | TBD | TBD
+1024 kbps | 640 x 480 | 5296 kbps | TBD | TBD | TBD | TBD
+
+- required target bandwidth = (suggested bitrate + audio and header data size) x 4
+  - where, 4 means star topology
 
 ### Resource required
  - 2 laptops installed GStreamer CLI tool
