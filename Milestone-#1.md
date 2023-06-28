@@ -176,7 +176,7 @@ Suggested bitrate settings | Use  | Resolution
 -- | -- | --
 level 1 (ultra low) 50 kbps | O | 320 x 240 
 level 2 (low) 120 kbps | O | 320 x 240 
-level 3 (medium) 250 kbps| O |  480 x 360 
+level 3 (medium) 250 kbps| O | 480 x 360 
 level 4 (high) 500 kbps| O | 640 x 480 
 level 5 (ultra high) 1 Mbps | O | 640 x 480  
 
