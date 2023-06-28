@@ -12,8 +12,8 @@ Does the team have a **reasonable construction plan**?<br>
 - Additional experiments and technical analysis were conducted to satisfy the requirements.
 - The roles of modules and team members have been rebalanced in the design process.
 - Changed the process to register individual tasks as issues, share statuses, and update progress. (Kanban)
--- Project : https://github.com/users/changjurhee/projects/3/views/1
--- Issues : https://github.com/changjurhee/AONE/issues
+  - Project : https://github.com/users/changjurhee/projects/3/views/1
+  - Issues : https://github.com/changjurhee/AONE/issues
 
 # Experiments/Results
 > **What experiments** have been conducted?<br>
