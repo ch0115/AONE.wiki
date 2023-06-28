@@ -68,7 +68,7 @@ DataManager | Create and Manage database for Account and Conference
 
 #### Element | Description
 -- | -- | 
-MediaManager | Create MediaPipelines (Video/Audio)
+MediaManager | Create/Delete MediaPipelines (Video/Audio)
 VideoMediaPipeline | Transfer & Receive UDP Video data. 
 AudioMediaPipeline | Transfer & Receive UDP Audio data. 
 EvenetMediaManager | Detect network status. (employ observer pattern)
