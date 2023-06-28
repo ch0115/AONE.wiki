@@ -58,3 +58,7 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
 - Better to ask mentors about the evaluation environment and get their feedback.
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/6599a92f-697d-4706-abff-1febb9bc65ac)
+
+### Calculation and Margin including Video Header and Audio
+
+![image](https://github.com/changjurhee/AONE/assets/101427090/c00de5c6-6ee8-4069-87a4-bcf98cc8ad21)
