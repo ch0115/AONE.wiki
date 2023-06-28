@@ -34,16 +34,19 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
  - 2 laptops installed GStreamer CLI tool
  - Raspberry Pi 4
  - Scripts that can change Pi's the max bandwidth
+
 ### Experiment description
  1. Transmit high quality video data using GStreamer CLI tool
  2. Reduce the available bandwidth on raspberry pi.
  3. Check video quality(choppy, distortion).
  4. Transmit video data with reduced quality using GStreamer.
  5. Check video quality(choppy, distortion).
+
 ### Duration
  - 1W
+
 ### Links and references
 - gstreamer.freedesktop.org
-- [동영상 해상도별 적정 비트레이트 계산법](https://rasdin.tistory.com/180) 
+- How to calculate optimal Bitrate from video resolution (https://rasdin.tistory.com/180) 
 - [What Is the Best Bitrate Setting for H.264 Encoding](https://www.videoproc.com/media-converter/bitrate-setting-for-h264.htm)
   - ![image](https://github.com/changjurhee/AONE/assets/3052540/4f4950ba-0197-4c5d-82c9-fa0021511d15)
