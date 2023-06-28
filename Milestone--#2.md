@@ -82,6 +82,9 @@ AudioQualityAdjuster | change data throughput bandwidth.
 #### Client UI / Server UI / SessionClient / SessionServer 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
 
+#### Media Client / Server
+![image](https://github.com/changjurhee/AONE/assets/3052540/447f92eb-b44b-4fa1-adfc-50cc664079a6)
+
 #### Element catalog
 Element | Description
 -- | -- | 
