@@ -58,6 +58,24 @@ TBD| TBD
 ### C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
+##### Client UI / Server UI / SessionClient / SessionServer 
+![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
+
+##### Element catalog
+Element | Description
+-- | -- | 
+TBD | TBD
+
+##### Behavior
+- Call behavior interaction between SeesionClient and SessionServer
+
+Direct Call | Direct Call #2 | Conference Call 
+-- | -- | --
+![image](https://github.com/changjurhee/AONE/assets/101427090/155e1f7a-0750-4900-83cf-fc0ad4ad8110) | ![image](https://github.com/changjurhee/AONE/assets/101427090/5b86ee3b-eafa-438c-93d2-5e1354565351) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d4aa4b69-832b-45fb-a238-45c83d292958)
+
+
+
+
 ### deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
