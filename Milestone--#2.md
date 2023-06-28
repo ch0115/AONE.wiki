@@ -55,9 +55,6 @@ MediaServer | Same as MediaClient, Composte Audio/Video data and reply to all cl
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
-#### MediaClient / MediaServer
-![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
-
 ##### Element catalog
 Element | Description
 -- | -- | 
@@ -66,8 +63,19 @@ CallsManager |  Manager client call status and communicate with MediaClient for 
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
 
+#### MediaClient / MediaServer
+![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
+
 #### MediaServer / MediaClient
-(TBD)
+Element | Description
+-- | -- | 
+MediaManager | Create MediaPipelines (Video/Audio)
+VideoMediaPipeline | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+AudioMediaPipeline | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+EvenetMediaManager | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+VideoQualityAdjuster | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+AudioQualityAdjuster | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+
 #### Element catalog
 Element | Description
 -- | -- | 
