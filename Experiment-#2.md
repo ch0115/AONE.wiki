@@ -1,11 +1,11 @@
-## Experiment #2 : Find the correlation between network bandwidth and video quality.
-### Objective
+# Experiment #2 : Find the correlation between network bandwidth and video quality.
+## Objective
 - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 
-### Status
+## Status
 - **In progress**
 
-### Expected outcomes
+## Expected outcomes
 - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
 - default : bitrate ?, image resolution 640x480 pixel (노트북 카메라 사양), 30 fps  
 
@@ -30,22 +30,22 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
 - required target bandwidth = (suggested bitrate + audio and header data size) x 4
   - where, 4 means star topology
 
-### Resource required
+## Resource required
  - 2 laptops installed GStreamer CLI tool
  - Raspberry Pi 4
  - Scripts that can change Pi's the max bandwidth
 
-### Experiment description
+## Experiment description
  1. Transmit high quality video data using GStreamer CLI tool
  2. Reduce the available bandwidth on raspberry pi.
  3. Check video quality(choppy, distortion).
  4. Transmit video data with reduced quality using GStreamer.
  5. Check video quality(choppy, distortion).
 
-### Duration
+## Duration
  - 1W
 
-### Links and references
+## Links and references
 - gstreamer.freedesktop.org
 - How to calculate optimal Bitrate from video resolution (https://rasdin.tistory.com/180) 
 - [What Is the Best Bitrate Setting for H.264 Encoding](https://www.videoproc.com/media-converter/bitrate-setting-for-h264.htm)
