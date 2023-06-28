@@ -12,8 +12,7 @@
 > **What experiments** remain?
 > Are **the experiments focused on issues relevant** to the overall goals of the system?
 
-# Experiments
-## Status
+### Status
 N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
 1 | **Concluded** | [**Network bandwidth measurement in operating environment**](https://github.com/changjurhee/AONE/wiki/Experiment-%231) | (Technical Risk) Find Video transfer throughput to meet Performance ASR within STAR topology. 
@@ -73,10 +72,15 @@ Direct Call | Direct Call #2 | Conference Call
 -- | -- | --
 ![image](https://github.com/changjurhee/AONE/assets/101427090/155e1f7a-0750-4900-83cf-fc0ad4ad8110) | ![image](https://github.com/changjurhee/AONE/assets/101427090/5b86ee3b-eafa-438c-93d2-5e1354565351) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d4aa4b69-832b-45fb-a238-45c83d292958)
 
+Login (TBD) | Media session (TBD) 
+-- | -- 
+![image](https://github.com/changjurhee/AONE/assets/101427090/c13eee22-a77a-45f7-b368-4e8f6abb9600) | ![image](https://github.com/changjurhee/AONE/assets/101427090/fb0032bf-d9f5-492a-b3c2-37dae0cc2132)
 
 
 
-### deployment view
+
+
+### Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
