@@ -67,7 +67,7 @@ DataManager | Create and Manage database for Account and Conference
 ![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
 
 #### Element | Description
--- | -- | 
+-- | -- 
 MediaManager | Create/Delete MediaPipelines (Video/Audio)
 VideoMediaPipeline | Transfer & Receive UDP Video data. 
 AudioMediaPipeline | Transfer & Receive UDP Audio data. 
