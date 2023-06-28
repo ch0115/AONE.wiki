@@ -2,26 +2,46 @@
 
 ## Experiment #5 : Secure session communication using TLS . 
 ### Objective
- - Use TLS transfer security method for session communication in Widows environment
+ - Use TLS transfer security method for session communication between Server and Client
  
 ## Status
 **Concluded**
 
 ### Expected outcomes
- - Session communication (Network connection and transfer) code running in Windows 
+ - Data between sessions is encrypted using th TLS protocol.
+
+[Normal TCP]
+<br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/13620412-69c1-426b-81de-db78a6b42f1c" width="1000px" height="600px"></img><br/>
+
+[TLS - Client Hello]
+<br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/466ff8cb-b6de-406d-b60a-53bd1ff30b73" width="1000px" height="600px"></img><br/>
+
+[TLS - Server Hello]
+<br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/fe974808-f454-4e3b-b6b4-1ea3af48db3e" width="1000px" height="600px"></img><br/>
+
+[TLS - Application Data]
+<br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/e3836e72-665d-43d4-90aa-1b6cc5ad5d58" width="1000px" height="600px"></img><br/>
 
 ### Resource required
- - openSSL openSource library for windows environment.  
+ - openSSL openSource library for windows environment.
+ - laptop 1 (server, client)
+ - WireShark for packet analysis.
 
 ### Experiment description
  1. Implement basic session communication logic
- 2. Send RAW text data from client to server without any security method. 
- 3. Apply openSSL library and update session communiation logic
- 3. Send RAW text data from client to server with TLS integrations. 
- 3. Check network data if RAW text data been encrypted using WireShark application
+ 2. Send RAW text data from client to server without any security method.
+ 3. Apply openSSL library and update session communiation logic.
+ 4. Send RAW text data from client to server with TLS integrations. 
+ 5. Check network data if RAW text data been encrypted using WireShark application
+ 6. Check TLS handshake message.
 
 ### Duration
  - 3D
 
 ### Links and references
  - https://en.wikipedia.org/wiki/Transport_Layer_Security
+ - 
