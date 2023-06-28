@@ -44,4 +44,4 @@
 
 ### Links and references
  - https://en.wikipedia.org/wiki/Transport_Layer_Security
- - 
+ - https://eunhyee.tistory.com/205
