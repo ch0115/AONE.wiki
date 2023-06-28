@@ -36,7 +36,7 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
  - Scripts that can change Pi's the max bandwidth
 
 ## Experiment description
- 1. Transmit high quality video data using GStreamer CLI tool <br> Team #1 created custom GStreamer experiment tool 
+ 1. [Transmit high quality video data using GStreamer CLI tool](https://github.com/changjurhee/AONE/wiki/Test-Details-for-Media)  
  2. Reduce the available bandwidth on raspberry pi.
  3. Check video quality(choppy, distortion).
  4. Transmit video data with reduced quality using GStreamer.
