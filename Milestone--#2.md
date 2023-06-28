@@ -14,7 +14,7 @@
 
 # Experiments
 ## Status
-N | Status | Experiments | Question / Risks / QA tracability
+N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
 1 | **Concluded** | [**Network bandwidth measurement in operating environment**](https://github.com/changjurhee/AONE/wiki/Experiment-%231) | (Technical Risk) Find Video transfer throughput to meet Performance ASR within STAR topology. 
 2 | InProgress | [**Find the correlation between network bandwidth and video quality.**](https://github.com/changjurhee/AONE/wiki/Experiment-%232) | (Technical Risk) Find optmal video qualitity to gurantee communiation availability <br>(Performance QA) To make proper video bandwidth resize logics within network & participant condition
