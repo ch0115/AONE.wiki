@@ -1,25 +1,62 @@
 # Milestone 2
-- Again, the submission can be informal documents describing the team’s current understanding of the items listed below.  The mentors will be meeting with the teams to ask follow up questions.
+> Again, the submission can be informal documents describing the team’s current understanding of the items listed below.  The mentors will be meeting with the teams to ask follow up questions.
 ## Project Plan
-- How has the plan changed?
-- Has the team been **actively assessing risk and updating** the plan accordingly?
-- Does the team have a plan for any **remaining significant issues/risks**
-- Does the team have a **reasonable construction plan**?
+> How has the plan changed?
+> Has the team been **actively assessing risk and updating** the plan accordingly?
+> Does the team have a plan for any **remaining significant issues/risks**
+> Does the team have a **reasonable construction plan**?
+
 ## Experiments/Results
-- **What experiments** have been conducted?
-- Have **the results of the experiments** addressed the open questions/issues?
-- **What experiments** remain?
-- Are **the experiments focused on issues relevant** to the overall goals of the system?
+> **What experiments** have been conducted?
+> Have **the results of the experiments** addressed the open questions/issues?
+> **What experiments** remain?
+> Are **the experiments focused on issues relevant** to the overall goals of the system?
+
 ## Architecture 
 ### Module View
-- What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
+> What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
+
+![image](https://github.com/changjurhee/AONE/assets/101427090/9ed22f8d-6241-4bd6-a0cf-219d5f8e77d1)
+#### Element catalog
+Element | Description
+-- | -- | 
+SessionClient | Manage Account, Call/Conference sessions via Network with Server module, Controller behavior for UI
+SessionServer | Manage Account, Call/Conference sessions, Database via Network with Client Module
+Database | Storage for Account and Conference call data 
+MediaClient | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
+MediaServer | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+  
+#### Related views
+##### Client UI / Server UI / SessionClient / SessionServer 
+
+![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
+
+###### Element catalog
+Element | Description
+-- | -- | 
+AccountManager | Account
+CallsManager |  Manager client call status and communicate with MediaClient for UDP Trigger / participant management / state notification
+TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
+DataManager | Create and Manage database for Account and Conference
+
+##### MediaServer / MediaClient
+(TBD)
+##### Element catalog
+Element | Description
+-- | -- | 
+TBD| TBD 
+
 ### C&C/runtime view
-- What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
+> What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
+
 ### deployment view
-- What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
-- ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
-- Have **the experiments** led to **a refinement of the architecture**?
-- Does **the team understand the architectural approaches** they have/will realize?
-- Do **the architectural approaches** align with the goals of the system?
-- Are **there significant concerns** that have not been addressed?
-- Has **the architecture been evaluated**?
+> What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
+
+![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
+
+---
+> Have **the experiments** led to **a refinement of the architecture**?
+> Does **the team understand the architectural approaches** they have/will realize?
+> Do **the architectural approaches** align with the goals of the system?
+> Are **there significant concerns** that have not been addressed?
+> Has **the architecture been evaluated**?
