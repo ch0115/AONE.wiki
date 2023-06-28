@@ -1,16 +1,7 @@
 
 
-## Experiment #5 : Secure session communication using TLS . 
-## Objective
- - Use TLS transfer security method for session communication between Server and Client
- 
-## Status
-**Concluded**
-
-https://github.com/changjurhee/AONE/commit/329b96509381731cdac8c4a1728dc4899f3ef7d3
-
-## Expected outcomes
- - Data between sessions is encrypted using th TLS protocol.
+# Experiment #5 : Secure session communication using TLS . 
+## Results and recommendations
 
 ### NON TLS Communication
 #### [Normal TCP]<br/>
@@ -25,6 +16,17 @@ https://github.com/changjurhee/AONE/commit/329b96509381731cdac8c4a1728dc4899f3ef
 
 #### [TLS - Application Data]<br/>
 <img src="https://github.com/changjurhee/AONE/assets/101652051/e3836e72-665d-43d4-90aa-1b6cc5ad5d58" width="1000px" height="600px"></img><br/><br/>
+https://github.com/changjurhee/AONE/commit/329b96509381731cdac8c4a1728dc4899f3ef7d3
+
+## Objective
+ - Use TLS transfer security method for session communication between Server and Client
+ 
+## Status
+**Concluded**
+
+
+## Expected outcomes
+ - Data between sessions is encrypted using th TLS protocol.
 
 ## Resource required
  - openSSL openSource library.
