@@ -49,4 +49,4 @@ suggested bitrate | selected image resolution | required target bandwidth ((s. b
 - gstreamer.freedesktop.org
 - How to calculate optimal Bitrate from video resolution (https://rasdin.tistory.com/180) 
 - [What Is the Best Bitrate Setting for H.264 Encoding](https://www.videoproc.com/media-converter/bitrate-setting-for-h264.htm)
-  - ![image](https://github.com/changjurhee/AONE/assets/3052540/4f4950ba-0197-4c5d-82c9-fa0021511d15)
+- Reference Table : <br> ![image](https://github.com/changjurhee/AONE/assets/3052540/4f4950ba-0197-4c5d-82c9-fa0021511d15)
