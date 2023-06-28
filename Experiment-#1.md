@@ -1,6 +1,4 @@
-
-## Experiment #1 : Network bandwidth measurement in operating environment
-
+# Experiment #1 : Network bandwidth measurement in operating environment
 ## Results and recommendations 
 - Max Bandwidth measured at **30Mbps** in Idle state. 
 - Result of Measurement by iPerf : [**30 Mbps**](https://github.com/changjurhee/AONE/issues/28#issuecomment-1608803131)
