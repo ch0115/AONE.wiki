@@ -69,11 +69,11 @@ DataManager | Create and Manage database for Account and Conference
 #### Element | Description
 -- | -- | 
 MediaManager | Create MediaPipelines (Video/Audio)
-VideoMediaPipeline | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
-AudioMediaPipeline | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
-EvenetMediaManager | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
-VideoQualityAdjuster | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
-AudioQualityAdjuster | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
+VideoMediaPipeline | Transfer & Receive UDP Video data. 
+AudioMediaPipeline | Transfer & Receive UDP Audio data. 
+EvenetMediaManager | Detect network status. (employ observer pattern)
+VideoQualityAdjuster | change data throughput bandwidth. 
+AudioQualityAdjuster | change data throughput bandwidth. 
 
 ## C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
