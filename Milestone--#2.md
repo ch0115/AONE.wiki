@@ -20,6 +20,11 @@ N | Status | Experiments | Risks / QA tracability / Issues
 3 | InProgress | [**Verify that receiver can improve network jitter problems using the jitter buffer.**](https://github.com/changjurhee/AONE/wiki/Experiment-%233)| (Technical Risk ) How to check and recover network jitter <br>(Availability QA) System maintain call quality under amount of increated network jitter
 4 | InProgress | [**Verify that receiver can improve paket loss problems using duplication / reordering.**](https://github.com/changjurhee/AONE/wiki/Experiment-%234) | (Technical Risk ) How to check and recover Data drop <br>(Availability QA) System maintain call quality under amount of increated data drop
 
+### New experiment & Status
+N | Status | Experiments | Risks / QA tracability / Issues
+-- | -- | -- | --
+1 | Concluded | Secured session communication using TLS | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
+
 # Architecture 
 ## Module View
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
