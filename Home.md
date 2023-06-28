@@ -11,5 +11,5 @@ Welcome to the AONE wiki!
   - [Experiment-3](Milestone-%231#experiment-3) : In Progress
   - [Experiment-4](Milestone-%231#experiment-4) : In Progress
 - [**Project plan**](Milestone-%231#project-plan) 
-## [Milestone-2](Milestone-%232)
+## [Milestone-2](Milestone--%232)
 - [Deployment-view](Milestone--%232#deployment-view)
