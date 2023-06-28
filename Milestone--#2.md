@@ -6,6 +6,12 @@ Has the team been **actively assessing risk and updating** the plan accordingly?
 Does the team have a plan for any **remaining significant issues/risks**<br>
 Does the team have a **reasonable construction plan**?<br>
 
+## Project Roadmap 
+![image](https://github.com/changjurhee/AONE/assets/101427090/530ad422-3950-487d-b842-601d3e23dc88)
+- Experiment takes time due to environmental factors and more complicated experiment process than initially planned
+- Additional experiments and technical analysis were conducted to satisfy the requirements.
+- The roles of modules and team members have been rebalanced in the design process.
+
 # Experiments/Results
 > **What experiments** have been conducted?<br>
 Have **the results of the experiments** addressed the open questions/issues?<br>
