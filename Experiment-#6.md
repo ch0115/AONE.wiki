@@ -17,7 +17,7 @@ Time | 299 ms | 376 ms | 295 ms
 **Concluded**
 
 ## Expected outcomes
- - Data between sessions is encrypted using th TLS protocol.
+ - Latency and comparision result both for Video and Audio under STAR and MESH topology
 
 ## Resource required
 - laptop 2 (server, client)
