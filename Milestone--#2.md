@@ -17,6 +17,10 @@ Does the team have a **reasonable construction plan**?<br>
 - Team 1 changed the process to register individual tasks as issues, share statuses, and update progress using GITHUB Kanban
 - Project : https://github.com/users/changjurhee/projects/3/views/1
 - Issues : https://github.com/changjurhee/AONE/issues
+![image](https://github.com/changjurhee/AONE/assets/101427090/4fbd84e4-c381-4001-a708-9c6130351e67)
+
+
+
 
 ## Architecture approach 
 
