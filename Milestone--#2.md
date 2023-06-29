@@ -102,6 +102,9 @@ TBD | TBD
 ##### Session - Accounts
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
 
+##### Media - Change video quality dynamically considering network bandwidth and number of participants.
+- Communication Diagram 
+![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
