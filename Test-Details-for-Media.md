@@ -80,6 +80,8 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 * `rtpjitterbuffer latency=80 do-load=true` : 버퍼사이즈를 80ms로 셋팅하여 80ms내의 네트워크 지터 및 out-of-order는 지터버퍼로 해결 가능. do-lost를 통해 lost packet 발생 시 down stream element로 이벤트 전달
 * `opusdec plc=true min-latency=2000000` : plc(Perform packet loss concealment)를 셋팅. output data 사이즈는 2ms단위로 줄여서 latency 개선.
 
+(!) rtpjitterbuffer latency는 sink의 버퍼사이즈까지 고려해서 설정해야함. 안그러면 sink의 버퍼에 버퍼링되어 jitterbuffer는 empty로 유지될 수 있음.
+
 ## h264enc
 - [X] 사용법 확인
 
