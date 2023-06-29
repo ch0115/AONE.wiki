@@ -93,16 +93,14 @@ TBD | TBD
 
 #### Behavior
 
-Direct Call | Direct Call #2 | Conference Call 
--- | -- | --
-![image](https://github.com/changjurhee/AONE/assets/101427090/155e1f7a-0750-4900-83cf-fc0ad4ad8110) | ![image](https://github.com/changjurhee/AONE/assets/101427090/5b86ee3b-eafa-438c-93d2-5e1354565351) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d4aa4b69-832b-45fb-a238-45c83d292958)
+##### Session - Direct Call
+![image](https://github.com/changjurhee/AONE/assets/101427090/d2f2d55e-4366-46a4-ae2f-f53025e67fe8)
 
-Login (TBD) | Media session (TBD) 
--- | -- 
-![image](https://github.com/changjurhee/AONE/assets/101427090/c13eee22-a77a-45f7-b368-4e8f6abb9600) | ![image](https://github.com/changjurhee/AONE/assets/101427090/fb0032bf-d9f5-492a-b3c2-37dae0cc2132)
+##### Session - Conference All
+![image](https://github.com/changjurhee/AONE/assets/101427090/82796797-748d-49a9-8840-89a0eb4fab6e)
 
-
-
+##### Session - Accounts
+![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
 
 
 ## Deployment view
