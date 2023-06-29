@@ -5,17 +5,17 @@
 
 ### NON TLS Communication
 #### [Normal TCP]<br/>
-<img src="https://github.com/changjurhee/AONE/assets/101652051/13620412-69c1-426b-81de-db78a6b42f1c" width="1000px" height="600px"></img><br/><br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/13620412-69c1-426b-81de-db78a6b42f1c" width="1000px" height="565px"></img><br/><br/>
 
 ### NON TLS Communication
 #### [TLS - Client Hello]<br/>
-<img src="https://github.com/changjurhee/AONE/assets/101652051/466ff8cb-b6de-406d-b60a-53bd1ff30b73" width="1000px" height="600px"></img><br/><br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/466ff8cb-b6de-406d-b60a-53bd1ff30b73" width="1000px" height="513px"></img><br/><br/>
 
 #### [TLS - Server Hello]<br/>
-<img src="https://github.com/changjurhee/AONE/assets/101652051/fe974808-f454-4e3b-b6b4-1ea3af48db3e" width="1000px" height="600px"></img<br/><br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/fe974808-f454-4e3b-b6b4-1ea3af48db3e" width="1000px" height="515px"></img<br/><br/>
 
 #### [TLS - Application Data]<br/>
-<img src="https://github.com/changjurhee/AONE/assets/101652051/e3836e72-665d-43d4-90aa-1b6cc5ad5d58" width="1000px" height="600px"></img><br/><br/>
+<img src="https://github.com/changjurhee/AONE/assets/101652051/e3836e72-665d-43d4-90aa-1b6cc5ad5d58" width="1000px" height="513px"></img><br/><br/>
 https://github.com/changjurhee/AONE/commit/329b96509381731cdac8c4a1728dc4899f3ef7d3
 
 ## Objective
