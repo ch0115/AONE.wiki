@@ -67,6 +67,17 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 - [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
 
 # Key gstreamer elements
+## Audio Pipeline Parameters
+
+## Sending Audio
+`wasapi2 low-latency=true ! audioconvert ! audioresample ! "audio/x-rae,channels=1,rate=16000" ! opusenc ! rtpopuspay ! udpsink host=x port=y sync=false processing-deadline=0`
+
+* `"audio/x-rae,channels=1,rate=16000"` : 오디오 트래픽을 줄이기 위함. 기본 channels=2,rate=48000
+
+## Receiving Audio
+`udpsrc port=x ! "application/x-rtp,payload=96,media=audio,encoding-name=OPUS" ! rtpjitterbuffer latency=80 do-lost=true ! rtpopusdepay ! opusdec plc=true min-latency=2000000 ! audioresample ! audioconvert ! wasapi2sink low-latency=true sync=true`
+* `rtpjitterbuffer latency=80 do-load=true` : 버퍼사이즈를 80ms로 셋팅하여 80ms내의 네트워크 지터 및 out-of-order는 지터버퍼로 해결 가능. do-lost를 통해 lost packet 발생 시 down stream element로 이벤트 전달
+* `opusdec plc=true min-latency=2000000` : plc(Perform packet loss concealment)를 셋팅. output data 사이즈는 2ms단위로 줄여서 latency 개선.
 
 ## h264enc
 - [X] 사용법 확인
