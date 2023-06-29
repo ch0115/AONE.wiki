@@ -18,6 +18,12 @@ Does the team have a **reasonable construction plan**?<br>
 - Project : https://github.com/users/changjurhee/projects/3/views/1
 - Issues : https://github.com/changjurhee/AONE/issues
 
+## Architecture approach 
+
+- Use STAR TOPOLOGY that minimizes connection links to ensure performance and availability QA in low bandwidth
+- Use the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured. <br>(Apply appropriate compression codec/video settings, secure transmission method)
+- Apply jitter buffer for network jitter
+- Change video quality dynamically for network bandwidth changes by detecting jitter and packet drop
 
 # Experiments/Results
 > **What experiments** have been conducted?<br>
