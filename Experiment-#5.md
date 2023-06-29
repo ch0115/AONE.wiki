@@ -26,7 +26,7 @@ https://github.com/changjurhee/AONE/commit/329b96509381731cdac8c4a1728dc4899f3ef
 
 
 ## Expected outcomes
- - Data between sessions is encrypted using th TLS protocol.
+ - Data between sessions is encrypted using the TLS protocol.
 
 ## Resource required
  - openSSL openSource library.
