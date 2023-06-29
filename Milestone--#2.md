@@ -35,6 +35,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
 5 | **Concluded** | [**Secure session communications using TLS**](https://github.com/changjurhee/AONE/wiki/Experiment-%235) | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
+6 | **Concluded** | [**Measure Video/Audio latency on Network topology we decide**](https://github.com/changjurhee/AONE/wiki/Experiment-%236) | (Performance QA) Check additional risk for STAR Topology
 
 # Architecture 
 ## Module View
