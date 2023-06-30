@@ -110,8 +110,17 @@ MessageReceiver | Receive TCP data from peer
 
 #### Element catalog
 Element | Description
--- | -- | 
-TBD | TBD
+-- | -- 
+Client/ServerMediaManager | Responsible for the client's media functions. Provides a media function interface to the session manager.
+VideoStatsMonitor | Monitors and collects statistics related to video playback and provides an interface for notifications.
+ClientVideoQualityAdjuster(VQA) | VideoStatsMonitor provides an interface to subscribe to VideoQuality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
+Compositor | Video frames received from each client are merged into one frame. Depending on the setting, the client focusing function is performed.
+ServerVideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
+PipeioneManager | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video quality.
+rtpjitterbuffer | This is a filter that performs a response mechanism for jitter and lost errors for RTP packets received through buffer operation. When an audio packet is lost, an event is sent to the concealment filter and RTP packet reception information is collected.
+videoscaler | This is a filter that adjusts the video resolution.
+H.264Encoder | Performs video encoding and adjusts the content bitrate according to settings.
+
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
