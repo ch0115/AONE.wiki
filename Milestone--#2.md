@@ -41,17 +41,20 @@ N | Status | Experiments | Risks / QA tracability / Issues
 3 | InProgress | [**Verify that receiver can improve network jitter problems using the jitter buffer.**](https://github.com/changjurhee/AONE/wiki/Experiment-%233)| (Technical Risk ) How to check and recover network jitter <br>(Availability QA) System maintain call quality under amount of increated network jitter
 4 | InProgress | [**Verify that receiver can improve paket loss problems using duplication / reordering.**](https://github.com/changjurhee/AONE/wiki/Experiment-%234) | (Technical Risk ) How to check and recover Data drop <br>(Availability QA) System maintain call quality under amount of increated data drop
 
-### New experiment & Status
+## New experiment 
 N | Status | Experiments | Risks / QA tracability / Issues
 -- | -- | -- | --
 5 | **Concluded** | [**Secure session communications using TLS**](https://github.com/changjurhee/AONE/wiki/Experiment-%235) | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
 6 | **Concluded** | [**Measure Video/Audio latency on Network topology we decide**](https://github.com/changjurhee/AONE/wiki/Experiment-%236) | (Performance QA) Check additional risk for STAR Topology
 
 # Architecture 
-## Module View
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 
+## Module View
+### Overall
+
 ![image](https://github.com/changjurhee/AONE/assets/101427090/9ed22f8d-6241-4bd6-a0cf-219d5f8e77d1)
+
 #### Element catalog
 Element | Description
 -- | -- | 
@@ -61,12 +64,11 @@ Database | Storage for Account and Conference call data
 MediaClient | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
 MediaServer | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
   
-### Related views
-#### Client UI / Server UI / SessionClient / SessionServer 
+### Client UI / Server UI / SessionClient / SessionServer 
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
-##### Element catalog
+#### Element catalog
 Element | Description
 -- | -- | 
 AccountManager | Account
@@ -74,7 +76,7 @@ CallsManager |  Manager client call status and communicate with MediaClient for 
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
 
-#### MediaClient / MediaServer
+### MediaClient / MediaServer
 ![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
 
 #### Element catalog
@@ -90,10 +92,15 @@ AudioQualityAdjuster | change data throughput bandwidth.
 ## C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
-#### Client UI / Server UI / SessionClient / SessionServer 
+### Client UI / Server UI / SessionClient / SessionServer 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
 
-#### Media Client / Server
+#### Element catalog
+Element | Description
+-- | -- | 
+TBD | TBD
+
+### Media Client / Server
 ![image](https://github.com/changjurhee/AONE/assets/3052540/99b60c8a-ef14-462f-a6c0-18124ad4f37e)
 
 #### Element catalog
@@ -101,25 +108,28 @@ Element | Description
 -- | -- | 
 TBD | TBD
 
-#### Behavior
-
-##### Session - Direct Call
-![image](https://github.com/changjurhee/AONE/assets/101427090/d2f2d55e-4366-46a4-ae2f-f53025e67fe8)
-
-##### Session - Conference All
-![image](https://github.com/changjurhee/AONE/assets/101427090/82796797-748d-49a9-8840-89a0eb4fab6e)
-
-##### Session - Accounts
-![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
-
-##### Media - Change video quality dynamically considering network bandwidth and number of participants.
-- Communication Diagram 
-![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
-
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
+
+## Behaviors
+
+### Session - Direct Call
+![image](https://github.com/changjurhee/AONE/assets/101427090/d2f2d55e-4366-46a4-ae2f-f53025e67fe8)
+
+### Session - Conference All
+![image](https://github.com/changjurhee/AONE/assets/101427090/82796797-748d-49a9-8840-89a0eb4fab6e)
+
+### Session - Accounts
+![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
+
+### Media - Change video quality dynamically considering network bandwidth and number of participants.
+- Communication Diagram 
+![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
+
+## ASR
+TBD
 
 ---
 > Have **the experiments** led to **a refinement of the architecture**?<br>
