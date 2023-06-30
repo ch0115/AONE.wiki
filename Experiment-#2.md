@@ -7,7 +7,7 @@
 
 ## Expected outcomes
 - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
-- default : bitrate ?, image resolution 640x480 pixel (노트북 카메라 사양), 30 fps  
+- default : bitrate ?, image resolution 640x480 pixel (laptop camera resolution), 30 fps  
 
 Suggested bitrate settings | Use  | Resolution
 -- | -- | --
@@ -17,7 +17,7 @@ level 3 (medium) 250 kbps| O | 480 x 360
 level 4 (high) 500 kbps| O | 640 x 480 
 level 5 (ultra high) 1 Mbps | O | 640 x 480  
 
-- 상기 테이블의 결과를 가지고 개별 해상도의 bit rate로 설정해서 대여폭을 변경하여 테스트를 진행 한다. 
+- The table below shows the test results by changing the bandwidth by setting the bit rate for each resolution using the results of the above table.
 
 suggested bitrate | selected image resolution | required target bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
 -- | -- | -- | -- | -- | -- | -- 
