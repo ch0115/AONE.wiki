@@ -21,9 +21,9 @@ Does the team have a **reasonable construction plan**?<br>
 
 ## Architecture approach 
 
-- (ASR) Apply video / audio jitter buffer for network jitter
-- (ASR) Apply audio packet duplication for netwrok packet drop
-- (ASR) Apply dynamic video quality change rule for network bandwidth changes by detecting jitter and packet drop
+- (ASR) Apply jitter buffer for network jitter (for audio/video)
+- (ASR) Apply packet duplication for netwrok packet drop (for audio)
+- (ASR) Apply dynamic video quality change rule for network condition changes 
 - (RISK) Use STAR TOPOLOGY that minimizes connection links to ensure performance and availability QA in low bandwidth
 - (RISK) Use the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured.(Apply appropriate compression codec/video settings, secure transmission method)
 
