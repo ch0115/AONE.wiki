@@ -1,4 +1,8 @@
 # Experiment #2 : Find the correlation between network bandwidth and video quality.
+## Results and recommendations
+- We measured a correlation between network bandwidth and video quality.
+- Determines to dynamically change video quality, taking into account network bandwidth and number of participants.
+
 ## Objective
 - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 
