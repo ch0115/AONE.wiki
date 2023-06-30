@@ -25,7 +25,7 @@ Does the team have a **reasonable construction plan**?<br>
 - (ASR) Apply audio packet duplication for netwrok packet drop
 - (ASR) Apply dynamic video quality change rule for network bandwidth changes by detecting jitter and packet drop
 - (RISK) Use STAR TOPOLOGY that minimizes connection links to ensure performance and availability QA in low bandwidth
-- (RISK) Use the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured. <br>(Apply appropriate compression codec/video settings, secure transmission method)
+- (RISK) Use the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured.(Apply appropriate compression codec/video settings, secure transmission method)
 
 # Experiments/Results
 > **What experiments** have been conducted?<br>
