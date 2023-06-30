@@ -7,7 +7,7 @@ Welcome to the AONE wiki!
 - [**Risks**](Milestone-%231#risks)
 - [**Experiments**](Milestone-%231#experiments) 
   - [Experiment-1](https://github.com/changjurhee/AONE/wiki/Experiment-%231) : Concluded
-  - [Experiment-2](https://github.com/changjurhee/AONE/wiki/Experiment-%232) : In Progress
+  - [Experiment-2](https://github.com/changjurhee/AONE/wiki/Experiment-%232) : Concluded
   - [Experiment-3](https://github.com/changjurhee/AONE/wiki/Experiment-%233) : In Progress
   - [Experiment-4](https://github.com/changjurhee/AONE/wiki/Experiment-%234) : In Progress
   - [Experiment-5](https://github.com/changjurhee/AONE/wiki/Experiment-%235) : Concluded
