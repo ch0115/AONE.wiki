@@ -86,8 +86,8 @@ MediaManager | Create/Delete MediaPipelines (Video/Audio)
 VideoMediaPipeline | Transfer & Receive UDP Video data. Using GSreamerWrapper.
 AudioMediaPipeline | Transfer & Receive UDP Audio data. Using GSreamerWrapper.
 MediaStatsMonitor | Detect network status. (employ observer pattern)
-VideoQualityAdjuster | change data throughput bandwidth. 
-AudioQualityAdjuster | change data throughput bandwidth. 
+VideoQualityAdjuster | change data throughput bandwidth. Notify Video Quality, Set Video Quality 
+AudioQualityAdjuster | change data throughput bandwidth. Notify Audio Quality, Set Audio Quality
 
 ## C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
