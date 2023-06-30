@@ -96,9 +96,14 @@ AudioQualityAdjuster | change data throughput bandwidth.
 ![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
 
 #### Element catalog
+
 Element | Description
 -- | -- | 
-TBD | TBD
+SessionClient | Manage Account, Call/Conference sessions via Network with Server module, Controller behavior for UI
+SessionServer | Manage Account, Call/Conference sessions, Database via Network with Client Module
+Database | Storage for Account and Conference call data 
+MessageSender | Send TCP data to peer
+MessageReceiver | Receive TCP data from peer 
 
 ### Media Client / Server
 ![image](https://github.com/changjurhee/AONE/assets/3052540/99b60c8a-ef14-462f-a6c0-18124ad4f37e)
