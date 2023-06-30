@@ -3,7 +3,7 @@
 - To ensure that video quality(choppy, distorted) is maintained when reducing video resolution as network bandwidth decreases.
 
 ## Status
-- **In progress**
+- **Concluded**
 
 ## Expected outcomes
 - Result, As network bandwidth decreases, lowering the video resolution preserves video quality (choppy, distortion).
@@ -21,11 +21,11 @@ level 5 (ultra high) 1 Mbps | O | 640 x 480  
 
 suggested bitrate | selected image resolution | required target bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
 -- | -- | -- | -- | -- | -- | -- 
-60 kbps | 320 x 240 | 1440 kbps | TBD | TBD | TBD | TBD
-120 kbps | 320 x 240 | 1680 kbps | TBD | TBD | TBD | TBD
-250 kbps | 480 x 360 | 2200 kbps | TBD | TBD | TBD | TBD
-500 kbps | 640 x 480 | 3200 kbps | TBD | TBD | TBD | TBD
-1024 kbps | 640 x 480 | 5296 kbps | TBD | TBD | TBD | TBD
+60 kbps | 320 x 240 | 1440 kbps | OK | OK | OK | OK
+120 kbps | 320 x 240 | 1680 kbps | OK | OK | OK | OK
+250 kbps | 480 x 360 | 2200 kbps | OK | OK | OK | NG
+500 kbps | 640 x 480 | 3200 kbps | OK | OK | NG | NG
+1024 kbps | 640 x 480 | 5296 kbps | NG | NG | NG | NG
 
 - required target bandwidth = (suggested bitrate + audio and header data size) x 4
   - where, 4 means star topology
