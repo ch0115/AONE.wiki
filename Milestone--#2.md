@@ -128,8 +128,12 @@ TBD | TBD
 - Communication Diagram 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
 
-## ASR
-TBD
+## ADR
+### ADR #1 : Use Star Topology 
+#### Desicion
+#### Rationale
+#### Status : Accepted
+#### Consequences
 
 ---
 > Have **the experiments** led to **a refinement of the architecture**?<br>
