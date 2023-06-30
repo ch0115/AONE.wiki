@@ -83,7 +83,7 @@ DataManager | Create and Manage database for Account and Conference
 Element | Description
 -- | -- 
 MediaManager (Client/Server) | Responsible for the client/server media functions. Provides a media function interface to the session manager.
-VideoStatsMonitor | Monitors and collects statistics related to video playback and provides an interface for notifications.
+MediaStatsMonitor | Monitors and collects statistics related to video/audio playback and provides an interface for notifications.
 MediaPipeline (Video/Audio) | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video/audio quality.
 MediaClient::VideoQualityAdjuster(VQA) | _VideoStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
 MediaServer::VideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
