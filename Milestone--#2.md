@@ -21,11 +21,11 @@ Does the team have a **reasonable construction plan**?<br>
 
 ## Architecture approach 
 
-- (Availablity ASR) Apply jitter buffer for network jitter (for audio/video)
-- (Availablity ASR) Apply packet duplication for netwrok packet drop (for audio)
-- (Performance ASR) Apply dynamic video quality change rule for network condition changes 
-- (Technical RISK) Use STAR TOPOLOGY that minimizes connection links to ensure performance and availability QA in low bandwidth
-- (Technical RISK) Use the proven GStreamer open source for development efficiency, stability, secured data transfer w/ plugin module.
+- ([Availablity ASR](Milestone-%231#asr--design-decisions)) Apply jitter buffer for network jitter (for audio/video)
+- ([Availablity ASR](Milestone-%231#asr--design-decisions)) Apply packet duplication for netwrok packet drop (for audio)
+- ([Performance ASR](Milestone-%231#asr--design-decisions)) Apply dynamic video quality change rule for network condition changes 
+- ([Technical RISK](https://github.com/changjurhee/AONE/wiki/Milestone-%231#risks)) Use STAR TOPOLOGY that minimizes connection links to ensure performance and availability QA in low bandwidth
+- ([Technical RISK](https://github.com/changjurhee/AONE/wiki/Milestone-%231#risks)) Use the proven GStreamer open source for development efficiency, stability, secured data transfer w/ plugin module.
 
 # Experiments/Results
 > **What experiments** have been conducted?<br>
