@@ -129,8 +129,9 @@ TBD | TBD
 ![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
 
 ### Reordering & Duplicating Packets
-![image](https://github.com/changjurhee/AONE/assets/101427090/3137e63a-147a-48c4-9239-e8eca3455f30)
+Loss Concealment only applies to Audio
 
+![image](https://github.com/changjurhee/AONE/assets/101427090/1197a270-e492-4b24-9ccf-c2ebda4b3f05)
 
 ## ADR
 ### ADR #1 : Use Star Topology 
