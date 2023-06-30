@@ -93,7 +93,7 @@ AudioQualityAdjuster | change data throughput bandwidth. Notify Audio Quality, S
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
 ### ClientUI / ServerUI / SessionClient / SessionServer / Database
-![image](https://github.com/changjurhee/AONE/assets/101427090/59a77109-f117-4f2b-8af8-d1d7d3a77438)
+![image](https://github.com/changjurhee/AONE/assets/101427090/e3210159-39c5-47d6-85d5-785572976a72)
 
 #### Element catalog
 
@@ -136,7 +136,7 @@ TBD | TBD
 ### Reordering & Duplicating Packets
 Loss Concealment only applies to Audio
 
-![image](https://github.com/changjurhee/AONE/assets/101427090/1197a270-e492-4b24-9ccf-c2ebda4b3f05)
+![image](https://github.com/changjurhee/AONE/assets/101427090/b135e07f-5c03-4012-9069-64039cae0736)
 
 ## ADR
 ### Use Star Topology 
