@@ -82,12 +82,11 @@ DataManager | Create and Manage database for Account and Conference
 #### Element catalog
 Element | Description
 -- | -- 
-MediaManager | Create/Delete MediaPipelines (Video/Audio)
-VideoMediaPipeline | Transfer & Receive UDP Video data. Using GSreamerWrapper.
-AudioMediaPipeline | Transfer & Receive UDP Audio data. Using GSreamerWrapper.
-MediaStatsMonitor | Detect network status. (employ observer pattern)
-VideoQualityAdjuster | change data throughput bandwidth. Notify Video Quality, Set Video Quality 
-AudioQualityAdjuster | change data throughput bandwidth. Notify Audio Quality, Set Audio Quality
+MediaManager (Client/Server) | Responsible for the client/server media functions. Provides a media function interface to the session manager.
+VideoStatsMonitor | Monitors and collects statistics related to video playback and provides an interface for notifications.
+MediaPipeline (Video/Audio) | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video/audio quality.
+MediaClient::VideoQualityAdjuster(VQA) | _VideoStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
+MediaServer::VideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
 
 ## C&C/runtime view
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
@@ -113,10 +112,10 @@ Element | Description
 -- | -- 
 Client/ServerMediaManager | Responsible for the client's media functions. Provides a media function interface to the session manager.
 VideoStatsMonitor | Monitors and collects statistics related to video playback and provides an interface for notifications.
-ClientVideoQualityAdjuster(VQA) | VideoStatsMonitor provides an interface to subscribe to VideoQuality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
+ClientVideoQualityAdjuster(VQA) | _VideoStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
 Compositor | Video frames received from each client are merged into one frame. Depending on the setting, the client focusing function is performed.
 ServerVideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
-PipeioneManager | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video quality.
+PipelineManager | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video quality.
 rtpjitterbuffer | This is a filter that performs a response mechanism for jitter and lost errors for RTP packets received through buffer operation. When an audio packet is lost, an event is sent to the concealment filter and RTP packet reception information is collected.
 videoscaler | This is a filter that adjusts the video resolution.
 H.264Encoder | Performs video encoding and adjusts the content bitrate according to settings.
