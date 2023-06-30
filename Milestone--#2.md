@@ -77,7 +77,7 @@ TelephonyManager | Manager server call status and communicate with MediaServer f
 DataManager | Create and Manage database for Account and Conference
 
 ### MediaClient / MediaServer
-![image](https://github.com/changjurhee/AONE/assets/3052540/c6061543-eace-4866-802f-24ea40ba7d10)
+![image](https://github.com/changjurhee/AONE/assets/3052540/f4d75eb4-f421-41ab-8bcb-b81e8b722918)
 
 #### Element catalog
 Element | Description
@@ -85,7 +85,7 @@ Element | Description
 MediaManager | Create/Delete MediaPipelines (Video/Audio)
 VideoMediaPipeline | Transfer & Receive UDP Video data. Using GSreamerWrapper.
 AudioMediaPipeline | Transfer & Receive UDP Audio data. Using GSreamerWrapper.
-EvenetMediaManager | Detect network status. (employ observer pattern)
+MediaStatsMonitor | Detect network status. (employ observer pattern)
 VideoQualityAdjuster | change data throughput bandwidth. 
 AudioQualityAdjuster | change data throughput bandwidth. 
 
