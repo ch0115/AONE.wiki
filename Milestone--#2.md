@@ -64,7 +64,7 @@ Element | Description
 [MediaClient](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
 [MediaServer](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
   
-### Client UI / Server UI / SessionClient / SessionServer 
+### ClientUI, Server UI, SessionClient, SessionServer, Database 
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
@@ -115,16 +115,16 @@ TBD | TBD
 
 ## Behaviors
 
-### Session - Direct Call
+### Direct Call Sequences
 ![image](https://github.com/changjurhee/AONE/assets/101427090/d2f2d55e-4366-46a4-ae2f-f53025e67fe8)
 
-### Session - Conference All
+### Conference Call Sequences
 ![image](https://github.com/changjurhee/AONE/assets/101427090/82796797-748d-49a9-8840-89a0eb4fab6e)
 
-### Session - Accounts
+### User & Account Sequences
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
 
-### Media - Change video quality dynamically considering network bandwidth and number of participants.
+### Change video quality dynamically considering network bandwidth and number of participants.
 - Communication Diagram 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
 
