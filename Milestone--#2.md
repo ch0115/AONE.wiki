@@ -139,11 +139,17 @@ Loss Concealment only applies to Audio
 ![image](https://github.com/changjurhee/AONE/assets/101427090/1197a270-e492-4b24-9ccf-c2ebda4b3f05)
 
 ## ADR
-### ADR #1 : Use Star Topology 
+### Use Star Topology 
 #### Desicion
+- Use STAR topology instead of MESH topology. 
 #### Rationale
-#### Status : Accepted
+- We derived Performance QA as an important ASR, and based on this, we want to reduce the network occupancy rate of the entire system by reducing the number of connections based on multiple participants in order to transmit the maximum quality video in a limited bandwidth. 
+- We verified this from our planned experiments. (Experiment #1, #2)
+- We worried about roundtrip latency but it was ok in evaluation environment (Experiment #5)
+#### Status : **Accepted**
 #### Consequences
+- System can provide much higher video quality  
+ 
 
 ---
 > Have **the experiments** led to **a refinement of the architecture**?<br>
