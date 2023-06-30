@@ -77,7 +77,7 @@ TelephonyManager | Manager server call status and communicate with MediaServer f
 DataManager | Create and Manage database for Account and Conference
 
 ### MediaClient / MediaServer
-![image](https://github.com/changjurhee/AONE/assets/3052540/f4d75eb4-f421-41ab-8bcb-b81e8b722918)
+![image](https://github.com/changjurhee/AONE/assets/3052540/170b6a98-ce9a-4827-baa8-d9c982830d45)
 
 #### Element catalog
 Element | Description
