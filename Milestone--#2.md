@@ -129,13 +129,13 @@ H.264Encoder | Performs video encoding and adjusts the content bitrate according
 ## Behaviors
 
 ### Direct Call Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/d2f2d55e-4366-46a4-ae2f-f53025e67fe8)
+![image](https://github.com/changjurhee/AONE/assets/101427090/cb252adb-131f-490d-8e2b-635cff049724)
 
 ### Conference Call Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/82796797-748d-49a9-8840-89a0eb4fab6e)
+![image](https://github.com/changjurhee/AONE/assets/101427090/841e3902-2f2d-4a86-b0a5-349f7f5aa539)
 
 ### User & Account Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/3c5686ac-2a85-49df-b556-8a94ac6a50f9)
+![image](https://github.com/changjurhee/AONE/assets/101427090/c025e1b9-eb94-485f-a9a0-99179073911a)
 
 ### Change video quality dynamically considering network bandwidth and number of participants.
 - Communication Diagram 
