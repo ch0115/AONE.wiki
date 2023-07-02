@@ -67,9 +67,9 @@ This page describes any kinds of test details for the project and the experiment
 * `udpsink host=x port=y sync=false processing-deadline=0` : sync=false 함으로써 udpsink에 패킷이 도착하자마자 바로 전송. 스피커 출력이 아니기 때문에 sync를 맞출 필요가 없음. processing-deadline=0을 통해 파이프라인 내부의 latency제거.
 
 ## Receiving Audio on Client
-`udpsrc port=x ! "application/x-rtp,payload=96,media=audio,encoding-name=OPUS" ! rtpjitterbuffer latency=80 do-lost=true ! rtpopusdepay ! opusdec plc=true min-latency=2000000 ! audioresample ! audioconvert ! wasapi2sink low-latency=true sync=true`
+`udpsrc port=x ! "application/x-rtp,payload=96,media=audio,encoding-name=OPUS" ! rtpjitterbuffer latency=80 do-lost=true ! rtpopusdepay ! opusdec plc=true min-latency=5000000 ! audioresample ! audioconvert ! wasapi2sink low-latency=true sync=true`
 * `rtpjitterbuffer latency=80 do-load=true` : 버퍼사이즈를 80ms로 셋팅하여 80ms내의 네트워크 지터 및 out-of-order는 지터버퍼로 해결 가능. do-lost를 통해 lost packet 발생 시 down stream element로 이벤트 전달
-* `opusdec plc=true min-latency=2000000` : plc(Perform packet loss concealment)를 셋팅. output data 사이즈는 2ms단위로 줄여서 latency 개선.
+* `opusdec plc=true min-latency=5000000` : plc(Perform packet loss concealment)를 셋팅. output data 사이즈는 5ms단위로 줄여서 latency 개선.
 
 (!) rtpjitterbuffer latency는 sink의 버퍼사이즈까지 고려해서 설정해야함. 안그러면 sink의 버퍼에 버퍼링되어 jitterbuffer는 empty로 유지될 수 있음.
 
