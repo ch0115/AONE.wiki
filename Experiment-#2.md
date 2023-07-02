@@ -23,16 +23,31 @@ level 5 (ultra high) 1 Mbps | O | 640 x 480  
 
 - The table below shows the test results by changing the bandwidth by setting the bit rate for each resolution using the results of the above table.
 
-suggested bitrate | selected image resolution | required target bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
--- | -- | -- | -- | -- | -- | -- 
-60 kbps | 320 x 240 | 1440 kbps | OK | OK | OK | OK
-120 kbps | 320 x 240 | 1680 kbps | OK | OK | OK | OK
-250 kbps | 480 x 360 | 2200 kbps | OK | OK | OK | NG
-500 kbps | 640 x 480 | 3200 kbps | OK | OK | NG | NG
-1024 kbps | 640 x 480 | 5296 kbps | NG | NG | NG | NG
+suggested   bitrate | selected image   resolution | required target   bandwidth ((s. bitrate + 300) * 4) | 3 | 2 | 1 | 0.5
+-- | -- | -- | -- | -- | -- | --
+60   kbps | 320   x 240 | 1440   kbps | OK | OK | OK | OK
+120   kbps | 320   x 240 | 1680   kbps | OK | OK | OK | NG
+250   kbps | 480   x 360 | 2200   kbps | OK | OK | OK | NG
+500   kbps | 640   x 480 | 3200   kbps | OK | NG(△) | NG | NG
+1024   kbps | 640   x 480 | 5296   kbps | NG(△) | NG | NG | NG
 
 - required target bandwidth = (suggested bitrate + audio and header data size) x 4
   - where, 4 means star topology
+- In some items, some latency is added, so it is marked with (△).
+  - 500 kbps and bandwidth 2 Mbps
+    - ![image](https://github.com/changjurhee/AONE/assets/85091738/1a98cdb6-2a45-4882-b9fb-ea427b7a71c8)
+  - 1024 kbps and bandwidth 3 Mbps
+    - ![image](https://github.com/changjurhee/AONE/assets/85091738/974ec6ad-fb41-413e-9d84-69bbc2b7858d)
+- Also, the result of measuring the packet speed with wireshark is as follows.
+  - Although it is not accurately mapped to the limited bandwidth in the AP, it was confirmed that an issue occurred when the packet speed was slow.
+
+bitrate | resolution | 3 | 2 | 1 | 0.5
+-- | -- | -- | -- | -- | --
+60 Kbps | 320x240 | 770 Kbps | 774 Kbps | 768 Kbps | 776 Kbps
+120 Kbps | 320x240 | 1010 Kbps | 1002 Kbps | 1011 Kbps | 1002 Kbps
+250 Kbps | 480x360 | 1603 Kbps | 1601 Kbps | 1601 Kbps | 1283 Kbps
+500 Kbps | 640x480 | 2647 Kbps | 2626 Kbps | 2263 Kbps | 1750 Kbps
+1024 Kbps | 640x480 | 4693 Kbps | 4364 Kbps | 3252 Kbps | 2788 Kbps
 
 ## Resource required
  - 2 laptops installed GStreamer CLI tool
