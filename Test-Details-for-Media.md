@@ -1,16 +1,5 @@
 This page describes any kinds of test details for the project and the experiments.
-- [#25](https://github.com/changjurhee/AONE/issues/25#issue-1766960248) Update environment for GStreamer and OpenCV
-- Implementatin GStreamer CLI Experiment Tool 
-  - ![image](https://github.com/changjurhee/AONE/assets/3052540/7fbc1a5c-b601-4669-96ab-eaf7a2340fb6)
-  - Server Script : 
-```
-gst-launch-1.0 compositor name=mix sink_0::xpos=0 sink_0::ypos=0 sink_0::width=640 sink_1::xpos=0 sink_1::ypos=480 sink_1::width=640 sink_2::xpos=640 sink_2::ypos=0 sink_2::width=640 sink_3::xpos=640 sink_3::ypos=480 sink_3::width=640 ! videoconvert!x264enc tune=zerolatency ! rtph264pay !  tee name=t udpsrc port=5323 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5321 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5320 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. t. ! queue !   udpsink host=192.168.2.1 port=5291 t. ! queue !   udpsink host=192.168.2.2 port=5292 t. ! queue !   udpsink host=192.168.2.3 port=5293 t. ! queue !   udpsink host=192.168.2.4 port=5294
-```
-  - ![image](https://github.com/changjurhee/AONE/assets/3052540/321d1274-2890-4411-a107-64a747c472b0)
-  - Client Script : 
-```
-gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"! videoconvert!x264enc tune=zerolatency ! rtph264pay !  queue ! udpsink host=192.168.2.2 port=5292 udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! fpsdisplaysink
-``` 
+
 - 서버가 스타토폴로지 상능을 감당 가능한지 확인
   - (receiving udp + depayloading rtp + decoding h264 + scaling) ×10.
   - compositing (a.conf call에서는 어차피 작은 사이즈로 스케일링 할거면 클라이언트가 첨부터 이미지 사이즈를 줄여서 보낼까? b.클라이언트에서 비디오 출력영역 최대사이즈는 고정되어 있고, 인원수에 따른 개별 비디오 사이즈도 고정되어 있음)
@@ -39,6 +28,8 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
   * bandwidth + jitter or drop 설정 후 iperf를 이용해서 네트워크 가용 대역폭 측정
   * mjpeg은 초당 5.5mbps(https://webcamtests.com/), h.264로 할경우 mjpeg과 비슷한 화질을 얻으려면 x264enc의 bitrate속성을 몇으로 설정해야 하는지 눈으로 확인
   * 10명 참여시 필요 대역폭 산술적으로 계산(mesh/star, mjpeg/h.264)
+  * Implementatin GStreamer CLI Experiment Tool
+  * [#25](https://github.com/changjurhee/AONE/issues/25#issue-1766960248) Update environment for GStreamer and OpenCV
 * (env) How to measure QA requirements
 * (env) Test data
 * (env) Scripting of IP Router for controlling bandwidth, jitter and loss.
@@ -67,20 +58,33 @@ gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"
 - [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
 
 # Key gstreamer elements
-## Audio Pipeline Parameters
 
-## Sending Audio
+## Sending Audio on Client
 `wasapi2 low-latency=true ! audioconvert ! opusenc ! rtpopuspay ! udpsink host=x port=y sync=false processing-deadline=0`
 
 * ~~`audioresample ! "audio/x-rae,channels=1,rate=16000"`~~ : ~~오디오 트래픽을 줄이기 위함.~~ 기본 channels=2,rate=48000. 2ch,48000 or 1ch,16000 모두 opus encoding이후의 사이즈는 동일한 것으로 확인됨. 따라서 1ch,16000으로 해도 오디오 트래픽이 줄지 않으므로 그냥 2ch,48000 사용.
 * `udpsink host=x port=y sync=false processing-deadline=0` : sync=false 함으로써 udpsink에 패킷이 도착하자마자 바로 전송. 스피커 출력이 아니기 때문에 sync를 맞출 필요가 없음. processing-deadline=0을 통해 파이프라인 내부의 latency제거.
 
-## Receiving Audio
+## Receiving Audio on Client
 `udpsrc port=x ! "application/x-rtp,payload=96,media=audio,encoding-name=OPUS" ! rtpjitterbuffer latency=80 do-lost=true ! rtpopusdepay ! opusdec plc=true min-latency=2000000 ! audioresample ! audioconvert ! wasapi2sink low-latency=true sync=true`
 * `rtpjitterbuffer latency=80 do-load=true` : 버퍼사이즈를 80ms로 셋팅하여 80ms내의 네트워크 지터 및 out-of-order는 지터버퍼로 해결 가능. do-lost를 통해 lost packet 발생 시 down stream element로 이벤트 전달
 * `opusdec plc=true min-latency=2000000` : plc(Perform packet loss concealment)를 셋팅. output data 사이즈는 2ms단위로 줄여서 latency 개선.
 
 (!) rtpjitterbuffer latency는 sink의 버퍼사이즈까지 고려해서 설정해야함. 안그러면 sink의 버퍼에 버퍼링되어 jitterbuffer는 empty로 유지될 수 있음.
+
+## Sending Video on Client
+```
+gst-launch-1.0 ksvideosrc device-index=0 !"video/x-raw,width=640,framerate=30/1"! videoconvert!x264enc tune=zerolatency ! rtph264pay !  queue ! udpsink host=192.168.2.2 port=5292 udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! fpsdisplaysink
+``` 
+
+## Receiving Video on Client
+
+## Receiving and Compositing and Sending Video on Server
+```
+gst-launch-1.0 compositor name=mix sink_0::xpos=0 sink_0::ypos=0 sink_0::width=640 sink_1::xpos=0 sink_1::ypos=480 sink_1::width=640 sink_2::xpos=640 sink_2::ypos=0 sink_2::width=640 sink_3::xpos=640 sink_3::ypos=480 sink_3::width=640 ! videoconvert!x264enc tune=zerolatency ! rtph264pay !  tee name=t udpsrc port=5323 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5322 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5321 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. udpsrc port=5320 ! "application/x-rtp, payload=96" ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! queue ! mix. t. ! queue !   udpsink host=192.168.2.1 port=5291 t. ! queue !   udpsink host=192.168.2.2 port=5292 t. ! queue !   udpsink host=192.168.2.3 port=5293 t. ! queue !   udpsink host=192.168.2.4 port=5294
+```
+
+## Receiving and Mixing and Sending Audio on Server
 
 ## h264enc
 - [X] 사용법 확인
