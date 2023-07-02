@@ -62,7 +62,7 @@ This page describes any kinds of test details for the project and the experiment
 ## Sending Audio on Client
 `wasapi2 low-latency=true ! audioconvert ! opusenc ! rtpopuspay ! udpsink host=x port=y sync=false processing-deadline=0`
 
-* ~~`audioresample ! "audio/x-rae,channels=1,rate=16000"`~~ : ~~오디오 트래픽을 줄이기 위함.~~ 기본 channels=2,rate=48000. 2ch,48000 or 1ch,16000 모두 opus encoding이후의 사이즈는 동일한 것으로 확인됨. 따라서 1ch,16000으로 해도 오디오 트래픽이 줄지 않으므로 그냥 2ch,48000 사용.
+* ~~`audioresample ! "audio/x-rae,channels=1,rate=16000" ! opusenc`~~ : ~~오디오 트래픽을 줄이기 위함.~~ 기본 channels=2,rate=48000. 2ch,48000 or 1ch,16000 모두 opus encoding이후의 사이즈는 동일한 것으로 확인됨. 따라서 1ch,16000으로 해도 오디오 트래픽이 줄지 않으므로 그냥 2ch,48000 사용.
 * `udpsink host=x port=y sync=false processing-deadline=0` : sync=false 함으로써 udpsink에 패킷이 도착하자마자 바로 전송. 스피커 출력이 아니기 때문에 sync를 맞출 필요가 없음. processing-deadline=0을 통해 파이프라인 내부의 latency제거.
 
 ## Receiving Audio on Client
