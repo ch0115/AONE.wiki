@@ -21,6 +21,7 @@ This page describes any kinds of test details for the project and the experiment
 
 * Target Specification of the Voip System
 * (gst) Basic usage of gstreamer
+* (gst) How to use gst-launch-1.0 for the Voip system
 * (gst) Key gstreamer elements
 * (gst) Demo for M2 with all key features(h.264, opus, RTP over UDP, aes128, scaling, compositor, router, 10 participants)
   * 4 client 연경 후 jitter or drop을 줘서 품질이 떨어지기 시작하는 설정값을 찾고 그 언저리의 값으로 셋팅해 놓은 상태에서 우리의 택틱 테스트.
@@ -57,8 +58,7 @@ This page describes any kinds of test details for the project and the experiment
 # (gst) Basic usage of gstreamer
 - [x] 테스트 환경 구축을 위한 점검 https://github.com/changjurhee/AONE/discussions/26
 
-# Key gstreamer elements
-
+# (gst) How to use gst-launch-1.0 for the Voip system
 ## Sending Audio on Client
 `wasapi2 low-latency=true ! audioconvert ! opusenc frame-size=10 ! rtpopuspay ! udpsink host=x port=y sync=false processing-deadline=0`
 
@@ -87,6 +87,7 @@ gst-launch-1.0 compositor name=mix sink_0::xpos=0 sink_0::ypos=0 sink_0::width=6
 
 ## Receiving and Mixing and Sending Audio on Server
 
+# Key gstreamer elements
 ## h264enc
 - [X] 사용법 확인
 
@@ -112,6 +113,9 @@ https://www.manpagez.com/html/gst-plugins-ugly-plugins-1.0/gst-plugins-ugly-plug
 ## compositor
 
 ## gstrtpjitterbuffer
+
+## netsim
+https://gstreamer.freedesktop.org/documentation/netsim/index.html?gi-language=c
 
 # (lat) Optimizing and measuring latency
 
