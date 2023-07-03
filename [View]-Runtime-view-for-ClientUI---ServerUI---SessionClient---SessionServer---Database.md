@@ -21,5 +21,5 @@ MessageReceiver | Receive TCP data from peer
 ### User & Account Sequences
 ![image](https://github.com/changjurhee/AONE/assets/101427090/c025e1b9-eb94-485f-a9a0-99179073911a)
 
-## Related rationale
+## Related ADR
 N/A
