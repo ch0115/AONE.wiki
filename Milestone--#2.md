@@ -47,7 +47,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 5 | **Concluded** | [**Secure session communications using TLS**](https://github.com/changjurhee/AONE/wiki/Experiment-%235) | Milestone #1 feedback (from Paulo)<br>(Functional requirement)System shall transfer data for sessions between server & client in secure way.
 6 | **Concluded** | [**Measure Video/Audio latency on Network topology we decide**](https://github.com/changjurhee/AONE/wiki/Experiment-%236) | (Performance QA) Check additional risk for STAR Topology
 
-# Architecture 
+# Architecture Views
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 
 ## Module View
@@ -76,6 +76,12 @@ CallsManager |  Manager client call status and communicate with MediaClient for 
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
 
+#### Behaviors
+TBD
+
+#### Related rationale
+N/A
+
 ### Second decompositions for MediaClient / MediaServer
 ### ![image](https://github.com/changjurhee/AONE/assets/3052540/557df8f1-77b5-401c-ac17-1efe80184079)
 
@@ -88,10 +94,16 @@ MediaPipelineManager (Video/Audio) | Provides media sending and receiving functi
 MediaClient::VideoQualityAdjuster(VQA) | _MediaStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
 MediaServer::VideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
 
-## C&C/runtime view
+#### Behaviors
+TBD
+
+#### Related rationale
+TBD
+
+## C&C View
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
-### ClientUI / ServerUI / SessionClient / SessionServer / Database
+### Runtie view for ClientUI / ServerUI / SessionClient / SessionServer / Database
 ![image](https://github.com/changjurhee/AONE/assets/101427090/e3210159-39c5-47d6-85d5-785572976a72)
 
 #### Element catalog
@@ -103,6 +115,12 @@ SessionServer | Manage Account, Call/Conference sessions, Database via Network w
 Database | Storage for Account and Conference call data 
 MessageSender | Send TCP data to peer
 MessageReceiver | Receive TCP data from peer 
+
+#### Behaviors
+TBD
+
+#### Related rationale
+TBD
 
 ### Media Client / Server
 ![image](https://github.com/changjurhee/AONE/assets/3052540/99b60c8a-ef14-462f-a6c0-18124ad4f37e)
@@ -120,11 +138,26 @@ rtpjitterbuffer | This is a filter that performs a response mechanism for jitter
 videoscaler | This is a filter that adjusts the video resolution.
 H.264Encoder | Performs video encoding and adjusts the content bitrate according to settings.
 
+#### Behaviors
+TBD
+
+#### Related rationale
+TBD
+
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
+
+#### Element catalog
+TBD 
+
+#### Behaviors
+TBD
+
+#### Related rationale
+TBD
 
 ## Behaviors
 
