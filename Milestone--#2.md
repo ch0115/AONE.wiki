@@ -51,7 +51,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 
 ## Module View
-### Overall
+### First Decomposition of **overall** architecutre
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/9ed22f8d-6241-4bd6-a0cf-219d5f8e77d1)
 
@@ -64,7 +64,7 @@ Element | Description
 [MediaClient](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
 [MediaServer](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
   
-### ClientUI, Server UI, SessionClient, SessionServer, Database 
+### Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
@@ -76,8 +76,8 @@ CallsManager |  Manager client call status and communicate with MediaClient for 
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
 
-### MediaClient / MediaServer
-![image](https://github.com/changjurhee/AONE/assets/3052540/557df8f1-77b5-401c-ac17-1efe80184079)
+### Second decompositions for MediaClient / MediaServer
+### ![image](https://github.com/changjurhee/AONE/assets/3052540/557df8f1-77b5-401c-ac17-1efe80184079)
 
 #### Element catalog
 Element | Description
