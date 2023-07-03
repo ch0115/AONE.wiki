@@ -75,30 +75,8 @@ TBD
 ## C&C View
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
-- [Runtime view for Media Client / Media Server](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database)
-
-### Runtime view for Media Client / Media Server
-![image](https://github.com/changjurhee/AONE/assets/3052540/99b60c8a-ef14-462f-a6c0-18124ad4f37e)
-
-#### Element catalog
-Element | Description
--- | -- 
-Client/ServerMediaManager | Responsible for the client's media functions. Provides a media function interface to the session manager.
-VideoStatsMonitor | Monitors and collects statistics related to video playback and provides an interface for notifications.
-ClientVideoQualityAdjuster(VQA) | _VideoStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
-Compositor | Video frames received from each client are merged into one frame. Depending on the setting, the client focusing function is performed.
-ServerVideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
-PipelineManager | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video quality.
-rtpjitterbuffer | This is a filter that performs a response mechanism for jitter and lost errors for RTP packets received through buffer operation. When an audio packet is lost, an event is sent to the concealment filter and RTP packet reception information is collected.
-videoscaler | This is a filter that adjusts the video resolution.
-H.264Encoder | Performs video encoding and adjusts the content bitrate according to settings.
-
-#### Behaviors
-TBD
-
-#### Related rationale
-TBD
-
+- [C&Cview for Media Client / Media Server](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database)
+- [C&C view for video quality adjistment based on network conditions](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-based-on-network-conditions)
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
