@@ -12,4 +12,4 @@ Client server session communication should be done in secure way.
 Accepted
 
 ## Consequences
-- We should integrate TLS library for session communication
+- Sessions between servers and clients should communicate securely using the TLS library.
