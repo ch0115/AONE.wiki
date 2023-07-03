@@ -17,8 +17,4 @@ Welcome to the AONE wiki!
 - [**Project Plan**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#project-plan)
 - [**Experiments/Results**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#experimentsresults)
 - [**Architecture Views**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#architecture)
-  - [Module View](https://github.com/changjurhee/AONE/wiki/Milestone--%232#module-view)
-  - [C&C/Runtime View](https://github.com/changjurhee/AONE/wiki/Milestone--%232#ccruntime-view)
-  - [Deployment-view](https://github.com/changjurhee/AONE/wiki/Milestone--%232#deployment-view)
-  - [Behaviors](https://github.com/changjurhee/AONE/wiki/Milestone--%232#behaviors)
-- [**ADR**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#adr)
+
