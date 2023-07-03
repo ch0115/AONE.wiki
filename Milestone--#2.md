@@ -51,6 +51,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 
 ## Module View
 > What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
+
 - [First decomposition of overall architecture](https://github.com/changjurhee/AONE/wiki/%5BView%5D-First-decomposition-of-overall-architecture)
 - [Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database)
 - [Second decompoeitions for MediaClient, MediaServer](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer)
