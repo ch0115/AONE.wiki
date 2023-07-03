@@ -27,6 +27,7 @@ Concluded
 
 ## Links and references
 - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
+- https://gstreamer.freedesktop.org/documentation/spandsp/spanplc.html?gi-language=c
 
 ## Related task
-https://github.com/changjurhee/AONE/issues/35
+- https://github.com/changjurhee/AONE/issues/35
