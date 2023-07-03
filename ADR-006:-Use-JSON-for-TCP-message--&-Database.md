@@ -1,4 +1,4 @@
-#ADR 006: Use JSON for TCP data transacion & Database usage
+# ADR 006: Use JSON for TCP data transacion & Database usage
 
 ## Decision 
 TCP data transfer module (SessionManager) and Database (DatabaseManager) module will use JSON format.
