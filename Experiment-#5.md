@@ -7,7 +7,7 @@
 #### [Normal TCP]<br/>
 <img src="https://github.com/changjurhee/AONE/assets/101652051/13620412-69c1-426b-81de-db78a6b42f1c" width="1000px" height="565px"></img><br/><br/>
 
-### NON TLS Communication
+### TLS Communication
 #### [TLS - Client Hello]<br/>
 <img src="https://github.com/changjurhee/AONE/assets/101652051/466ff8cb-b6de-406d-b60a-53bd1ff30b73" width="1000px" height="513px"></img><br/><br/>
 
