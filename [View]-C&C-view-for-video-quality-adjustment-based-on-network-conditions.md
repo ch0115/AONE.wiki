@@ -29,10 +29,10 @@ H.264Encoder | Performs video encoding and adjusts the content bitrate according
 </html>
 
 ## Behavior 
-**the video quality adjustment function according to the network condition**
+**Behavior-1 : the video quality adjustment function according to the network condition**
 ![image](https://github.com/changjurhee/AONE/assets/48505133/c5e3cf65-349e-4a48-a8e9-23996d0bd0d6)
 
-**improve audio quality by applying jitterbuffer**
+**Behavior-2 : improve audio quality by applying jitterbuffer**
 ![image](https://github.com/changjurhee/AONE/assets/48505133/0d21d77a-8ea6-4817-84d6-e39eae40a141)
 
 ## Related ADRs
