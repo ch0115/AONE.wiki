@@ -3,7 +3,7 @@
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets) according to the degree of packet loss to maintain call quality.
 
 ## Status
-[ Planned | **In progress** | Suspended | Canceled | Concluded]
+[Concluded]
 
 ## Expected outcomes
  - Method to detect network packet loss from the data receiving module's point of view.
