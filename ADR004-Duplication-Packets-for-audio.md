@@ -14,5 +14,5 @@ There are good reasons to employ;
 ## Consequences
 - Need to optimize the element of OPUS stream.
 - Originally we're going to duplicate, on application side, lost packets that are caused by being dropped from network. But we've found that opusdec element has a functionality for handling packet loss concealment(plc) so we decided to use the functionality.
-- 
-We've verified that opusdec creates new packets for the lost packets and it improves audio quality(less noise) compared to when plc property is disabled.. Also there an element, [spanplc](https://gstreamer.freedesktop.org/documentation/spandsp/spanplc.html?gi-language=c). This element is also considerable for handling packet loss error.
+- We've verified that opusdec creates new packets for the lost packets and it improves audio quality(less noise) compared to when plc property is disabled.. Also there an element, [spanplc](https://gstreamer.freedesktop.org/documentation/spandsp/spanplc.html?gi-language=c). 
+- This element is also considerable for handling packet loss error.
