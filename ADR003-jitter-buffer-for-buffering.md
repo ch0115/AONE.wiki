@@ -9,7 +9,7 @@ There are good reasons to employ;
 - Verified this from our planned experiments. ([Experiment #3](https://github.com/changjurhee/AONE/wiki/Experiment-%233))
 
 ## Status
-- Concluded
+- Accepted
 
 ## Consequences
 - Use rtp jitter buffer and optimize appropriate jitter buffer size of the receiver to resist network jitter by testing under real network environment where the system is will be used.
