@@ -69,15 +69,6 @@ N | Status | Experiments | Risks / QA tracability / Issues
 
 ## Behaviors
 
-### Direct Call Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/27a1e9c0-6722-49ee-a9ce-e9bffd288a61)
-
-### Conference Call Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/841e3902-2f2d-4a86-b0a5-349f7f5aa539)
-
-### User & Account Sequences
-![image](https://github.com/changjurhee/AONE/assets/101427090/c025e1b9-eb94-485f-a9a0-99179073911a)
-
 ### Change video quality dynamically considering network bandwidth and number of participants.
 - Communication Diagram 
 ![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
