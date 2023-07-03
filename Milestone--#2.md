@@ -68,17 +68,6 @@ N | Status | Experiments | Risks / QA tracability / Issues
 
 - [Overall Deployment View](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View)
 
-## Behaviors
-
-### Change video quality dynamically considering network bandwidth and number of participants.
-- Communication Diagram 
-![image](https://github.com/changjurhee/AONE/assets/3052540/a8ccffe2-3a6d-4f99-b3ff-25015e8c120f)
-
-### Reordering & Duplicating Packets
-Loss Concealment only applies to Audio
-
-![image](https://github.com/changjurhee/AONE/assets/101427090/b135e07f-5c03-4012-9069-64039cae0736)
-
 ## ADR
 ### Use Star Topology 
 #### Desicion
