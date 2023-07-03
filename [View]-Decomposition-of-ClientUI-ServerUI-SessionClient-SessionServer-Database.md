@@ -9,6 +9,8 @@ AccountManager | Account
 CallsManager |  Manager client call status and communicate with MediaClient for UDP Trigger / participant management / state notification
 TelephonyManager | Manager server call status and communicate with MediaServer for UDP Trigger / participant management / state notification
 DataManager | Create and Manage database for Account and Conference
+openSSL | External library for message transfer security
+JSON | External library for TCP data transfer
 
 ## Behaviors
 N/A
