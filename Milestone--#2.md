@@ -63,7 +63,13 @@ Element | Description
 [Database](https://github.com/changjurhee/AONE/wiki/Milestone--%232#client-ui--server-ui--sessionclient--sessionserver) | Storage for Account and Conference call data 
 [MediaClient](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Transfer & Receive UDP Audio/Video data. Detect network status & change data throughput bandwidth
 [MediaServer](https://github.com/changjurhee/AONE/wiki/Milestone--%232#mediaclient--mediaserver) | Same as MediaClient, Composte Audio/Video data and reply to all clients for STAR TOPOLOGY behavior. 
-  
+
+#### Behaviors
+TBD
+
+#### Related rationale
+N/A  
+
 ### Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
