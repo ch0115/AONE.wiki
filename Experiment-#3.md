@@ -1,6 +1,8 @@
 # Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer. 
 ## Objective
- - Using the jitter detection method, the system dynamically adjusts or reorder the size of the receiving buffer according to the degree of jitter so that call quality can be maintained.
+- Using the jitter detection method, the system reorder out of buffers received within the jitter buffer and play the buffers at constant rate so that call quality can be maintained.
+- 허용 가능한 최대한 충분한 버퍼 사이즈를 확인 하여 시스템에 적용하겠다.
+
 ## Status
 [ Planned | **In progress** | Suspended | Canceled | Concluded]
 - checking jitter detection method 
