@@ -9,7 +9,7 @@ Welcome to the AONE wiki!
   - [Experiment-1](https://github.com/changjurhee/AONE/wiki/Experiment-%231) : Concluded
   - [Experiment-2](https://github.com/changjurhee/AONE/wiki/Experiment-%232) : Concluded
   - [Experiment-3](https://github.com/changjurhee/AONE/wiki/Experiment-%233) : Concluded
-  - [Experiment-4](https://github.com/changjurhee/AONE/wiki/Experiment-%234) : In Progress
+  - [Experiment-4](https://github.com/changjurhee/AONE/wiki/Experiment-%234) : Concluded
   - [Experiment-5](https://github.com/changjurhee/AONE/wiki/Experiment-%235) : Concluded
   - [Experiment-6](https://github.com/changjurhee/AONE/wiki/Experiment-%236) : Concluded
 - [**Project plan**](Milestone-%231#project-plan) 
