@@ -20,3 +20,5 @@
  - 1W
 ## Links and references
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
+ - https://gstreamer.freedesktop.org/documentation/netsim/index.html?gi-language=c
+ - https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c
