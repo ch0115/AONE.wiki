@@ -12,4 +12,4 @@ There are good reasons to employ;
 - Proposed
 
 ## Consequences
-- Use rtp jitter buffer and optimize appropriate jitter buffer size of the receiver to resist network jitter by testing under real network environment where the system is will be used.
+- To Do
