@@ -12,7 +12,14 @@ MessageSender | Send TCP data to peer
 MessageReceiver | Receive TCP data from peer 
 
 #### Behaviors
-TBD
+### Direct Call Sequences
+![image](https://github.com/changjurhee/AONE/assets/101427090/27a1e9c0-6722-49ee-a9ce-e9bffd288a61)
+
+### Conference Call Sequences
+![image](https://github.com/changjurhee/AONE/assets/101427090/841e3902-2f2d-4a86-b0a5-349f7f5aa539)
+
+### User & Account Sequences
+![image](https://github.com/changjurhee/AONE/assets/101427090/c025e1b9-eb94-485f-a9a0-99179073911a)
 
 #### Related rationale
-TBD
+N/A
