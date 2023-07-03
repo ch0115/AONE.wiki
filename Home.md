@@ -16,5 +16,5 @@ Welcome to the AONE wiki!
 ## [Milestone-2](Milestone--%232)
 - [**Project Plan**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#project-plan)
 - [**Experiments/Results**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#experimentsresults)
-- [**Architecture Views**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#architecture)
+- [**Architecture Views**](https://github.com/changjurhee/AONE/wiki/Milestone--%232#architecture-views)
 
