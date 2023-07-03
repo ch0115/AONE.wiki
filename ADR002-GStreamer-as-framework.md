@@ -2,7 +2,7 @@
 By using the proven GStreamer open source, development efficiency, product performance and stability, and ease of change are secured. (Apply appropriate compression codec/video settings, secure transmission method)
 
 ## Decision 
-We will use GStreamer as Media Framework, and deploy the system with only required libraries such as udp, rtp, h.264 so on.
+We will use GStreamer as Media Framework, and deploy the system with only required libraries such as udp, [rtp](https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c), h.264 so on.
 
 ## Rationale 
 There are good reasons to employ;
