@@ -14,4 +14,4 @@ DataManager | Create and Manage database for Account and Conference
 N/A
 
 ## Related ADR
-N/A
+[ADR 004: TLS library for session security](https://github.com/changjurhee/AONE/wiki/ADR004-TLS-library-for-session-security)
