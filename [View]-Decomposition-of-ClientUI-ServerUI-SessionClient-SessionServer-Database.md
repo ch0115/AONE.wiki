@@ -14,4 +14,5 @@ DataManager | Create and Manage database for Account and Conference
 N/A
 
 ## Related ADR
-[ADR 005: TLS library for session security](https://github.com/changjurhee/AONE/wiki/ADR005-TLS-library-for-session-security)
+- [ADR 005: TLS library for session security](https://github.com/changjurhee/AONE/wiki/ADR005-TLS-library-for-session-security)
+- [ADR 006: Use JSON for TCP message and database](https://github.com/changjurhee/AONE/wiki/ADR-006:-Use-JSON-for-TCP-message--&-Database)
