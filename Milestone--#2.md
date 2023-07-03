@@ -54,9 +54,9 @@ N | Status | Experiments | Risks / QA tracability / Issues
 
 Link | Snapshot
 -- | --
-[First decomposition of overall architecture](https://github.com/changjurhee/AONE/wiki/%5BView%5D-First-decomposition-of-overall-architecture) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4d6ad1ce-6ff4-4fb3-9fdc-838b8e08291d)
-[Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4ef93f24-8e75-4710-ae14-1981d7cb91af)
-[Second decompoeitions for MediaClient, MediaServer](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/c86c469b-01f1-42a7-926d-c1fd31a988c1)
+[**First decomposition of overall architecture**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-First-decomposition-of-overall-architecture) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4d6ad1ce-6ff4-4fb3-9fdc-838b8e08291d)
+[**Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4ef93f24-8e75-4710-ae14-1981d7cb91af)
+[**Second decompoeitions for MediaClient, MediaServer**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/c86c469b-01f1-42a7-926d-c1fd31a988c1)
 
 
 ## C&C View
@@ -64,15 +64,15 @@ Link | Snapshot
 
 Link | Snapshot
 -- | --
-[C&C view for Media Client / Media Server](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d746e6a8-5670-4e87-93fd-c808442a61bf)
-[C&C view for video quality adjistment based on network conditions](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-AND-improve-audio-&-audio-quality-by-applying-jitterbuffer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/a70e39ee-c97b-4ca6-bb42-6e41add7ae34)
+[**C&C view for Media Client / Media Server**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d746e6a8-5670-4e87-93fd-c808442a61bf)
+[**C&C view for video quality adjistment based on network conditions**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-AND-improve-audio-&-audio-quality-by-applying-jitterbuffer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/a70e39ee-c97b-4ca6-bb42-6e41add7ae34)
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 Link | Snapshot
 -- | --
-[Overall Deployment View](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/7a3abedf-2054-4713-a75d-11d54f48fdd7)
+[**Overall Deployment View**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/7a3abedf-2054-4713-a75d-11d54f48fdd7)
 
 ## ADR
 ### Use Star Topology 
