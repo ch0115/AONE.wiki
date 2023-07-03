@@ -61,7 +61,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
 - [C&C view for Media Client / Media Server](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database)
-- [C&C view for video quality adjistment based on network conditions](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-based-on-network-conditions)
+- [C&C view for video quality adjistment based on network conditions](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-AND-improve-audio-&-audio-quality-by-applying-jitterbuffer)
 
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
