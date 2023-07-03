@@ -60,11 +60,11 @@ Link | Snapshot
 [**Overall Deployment View**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/7a3abedf-2054-4713-a75d-11d54f48fdd7)
 
 # ADRs
-- [ADR01](https://github.com/changjurhee/AONE/wiki/ADR001-Star-Topology) Use Star (Hub and Spoke) Topology 
-- [ADR02](https://github.com/changjurhee/AONE/wiki/ADR002-GStreamer-as-framework) Use GStreamer as Media Framework
-- [ADR03](https://github.com/changjurhee/AONE/wiki/ADR003-jitter-buffer-for-buffering) Use jitter buffer for network jitter (for audio/video)
-- [ADR04](https://github.com/changjurhee/AONE/wiki/ADR004-Duplication-Packets-for-audio) Use duplication packets for audio
-- [ADR05](https://github.com/changjurhee/AONE/wiki/ADR005-TLS-library-for-session-security) TLS library for session security
-- [ADR06](https://github.com/changjurhee/AONE/wiki/ADR-006:-Use-JSON-for-TCP-message--&-Database) Use JSON for TCP message & Database
+- [**ADR01**](https://github.com/changjurhee/AONE/wiki/ADR001-Star-Topology) Use Star (Hub and Spoke) Topology 
+- [**ADR02**](https://github.com/changjurhee/AONE/wiki/ADR002-GStreamer-as-framework) Use GStreamer as Media Framework
+- [**ADR03**](https://github.com/changjurhee/AONE/wiki/ADR003-jitter-buffer-for-buffering) Use jitter buffer for network jitter (for audio/video)
+- [**ADR04**](https://github.com/changjurhee/AONE/wiki/ADR004-Duplication-Packets-for-audio) Use duplication packets for audio
+- [**ADR05**](https://github.com/changjurhee/AONE/wiki/ADR005-TLS-library-for-session-security) TLS library for session security
+- [**ADR06**](https://github.com/changjurhee/AONE/wiki/ADR-006:-Use-JSON-for-TCP-message--&-Database) Use JSON for TCP message & Database
 
 
