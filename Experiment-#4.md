@@ -18,3 +18,6 @@
  - 1W
 ## Links and references
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
+
+## Related task
+https://github.com/changjurhee/AONE/issues/35
