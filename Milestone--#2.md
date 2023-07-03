@@ -109,7 +109,7 @@ TBD
 ## C&C View
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
-### Runtie view for ClientUI / ServerUI / SessionClient / SessionServer / Database
+### Runtime view for ClientUI / ServerUI / SessionClient / SessionServer / Database
 ![image](https://github.com/changjurhee/AONE/assets/101427090/e3210159-39c5-47d6-85d5-785572976a72)
 
 #### Element catalog
@@ -128,7 +128,7 @@ TBD
 #### Related rationale
 TBD
 
-### Media Client / Server
+### Runtime view for Media Client / Media Server
 ![image](https://github.com/changjurhee/AONE/assets/3052540/99b60c8a-ef14-462f-a6c0-18124ad4f37e)
 
 #### Element catalog
