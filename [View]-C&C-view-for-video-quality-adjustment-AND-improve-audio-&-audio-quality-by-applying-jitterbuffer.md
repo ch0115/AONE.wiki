@@ -35,8 +35,5 @@ H.264Encoder | Performs video encoding and adjusts the content bitrate according
 **Behavior-2 : improve video & audio quality by applying jitterbuffer**
 ![image](https://github.com/changjurhee/AONE/assets/48505133/0d21d77a-8ea6-4817-84d6-e39eae40a141)
 
-## Related ADRs
-TBD
-
-## Related views 
+## Related ADR
 N/A
