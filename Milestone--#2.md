@@ -103,16 +103,7 @@ TBD
 ## Deployment view
 > What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
-![image](https://github.com/changjurhee/AONE/assets/3052540/eba97c08-689b-45f9-bd1d-b59aa2a9f482)
-
-#### Element catalog
-TBD 
-
-#### Behaviors
-TBD
-
-#### Related rationale
-TBD
+- [Overall Deployment View](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View)
 
 ## Behaviors
 
