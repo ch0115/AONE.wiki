@@ -14,4 +14,4 @@ MediaServer::VideoQualityAdjuster(VQA) | Based on the video quality information 
 TBD
 
 #### Related rationale
-TBD
+[TBD](https://github.com/changjurhee/AONE/wiki/ADR002-GStreamer-as-framework)
