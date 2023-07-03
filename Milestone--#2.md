@@ -1,12 +1,6 @@
-> Again, the submission can be informal documents describing the team’s current understanding of the items listed below.  The mentors will be meeting with the teams to ask follow up questions.
 # Project Plan
 
-> How has the plan changed?<br>
-Has the team been **actively assessing risk and updating** the plan accordingly?<br>
-Does the team have a plan for any **remaining significant issues/risks**<br>
-Does the team have a **reasonable construction plan**?<br>
-
-## Overview
+## Plan overview
 ![image](https://github.com/changjurhee/AONE/assets/101427090/efe17c3a-6f3b-4424-a114-dceb0a3063b9)
 
 - Experiment takes time due to environmental factors and more complicated experiment process than initially planned
@@ -28,10 +22,6 @@ Does the team have a **reasonable construction plan**?<br>
 - ([Technical RISK](https://github.com/changjurhee/AONE/wiki/Milestone-%231#risks)) Use the proven GStreamer open source for development efficiency, stability, secured data transfer w/ plugin module.
 
 # Experiments/Results
-> **What experiments** have been conducted?<br>
-Have **the results of the experiments** addressed the open questions/issues?<br>
-**What experiments** remain?<br>
-Are **the experiments focused on issues relevant** to the overall goals of the system?<br>
 
 ## Status
 N | Status | Experiments | Risks / QA tracability / Issues
@@ -48,9 +38,7 @@ N | Status | Experiments | Risks / QA tracability / Issues
 6 | **Concluded** | [**Measure Video/Audio latency on Network topology we decide**](https://github.com/changjurhee/AONE/wiki/Experiment-%236) | (Performance QA) Check additional risk for STAR Topology
 
 # Architecture Views
-
 ## Module View
-> What is the architecture in terms of **the organization of code units and their dependencies**? (The team shall create a **module view** of the architecture.)
 
 Link | Snapshot
 -- | --
@@ -58,9 +46,7 @@ Link | Snapshot
 [**Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4ef93f24-8e75-4710-ae14-1981d7cb91af)
 [**Second decompoeitions for MediaClient, MediaServer**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/c86c469b-01f1-42a7-926d-c1fd31a988c1)
 
-
 ## C&C View
-> What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
 
 Link | Snapshot
 -- | --
@@ -68,15 +54,7 @@ Link | Snapshot
 [**C&C view for video quality adjistment based on network conditions**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-AND-improve-audio-&-audio-quality-by-applying-jitterbuffer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/a70e39ee-c97b-4ca6-bb42-6e41add7ae34)
 
 ## Deployment view
-> What is the architecture in terms of the supporting infrastructure (**deployment perspective**)? (The team shall create a **deployment view** highlighting component allocation to hardware elements and communication channels.)
 
 Link | Snapshot
 -- | --
 [**Overall Deployment View**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/7a3abedf-2054-4713-a75d-11d54f48fdd7)
-
----
-> Have **the experiments** led to **a refinement of the architecture**?<br>
-Does **the team understand the architectural approaches** they have/will realize? <br>
-Do **the architectural approaches** align with the goals of the system? <br>
-Are **there significant concerns** that have not been addressed? <br>
-Has **the architecture been evaluated**?
