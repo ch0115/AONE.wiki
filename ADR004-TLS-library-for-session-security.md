@@ -1,0 +1,15 @@
+# ADR 004: TLS library for session security
+
+## Decision 
+Client server session communication should be done in secure way. 
+https://github.com/changjurhee/AONE/wiki/Experiment-%235
+
+## Rationale 
+- We need proper security integration method for windows development environment. 
+- Limited usage of TLS without certificates and CA aess. 
+
+## Status
+Accepted
+
+## Consequences
+- We should integrate TLS library for session communication
