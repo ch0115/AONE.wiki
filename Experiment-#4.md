@@ -1,8 +1,8 @@
 # Experiment #4 :Verify that receiver can improve paket loss problems using duplication. 
 ## Results and Recommendations
 - Verified when signaling _GstRTPPacketLost_ event to _opusdec_ through pipe _opusdec_ created PLC frame to compensate the packet loss.
-- [test environment](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617853872)
-- [test result](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617882267)
+  - [test environment](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617853872)
+  - [test result](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617882267)
 
 ## Objective
  - Using the packet loss detection method, the system can dynamically compensate (e.g. duplicate packets) according to the degree of packet loss to maintain call quality.
