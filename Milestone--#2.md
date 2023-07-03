@@ -72,7 +72,7 @@ Link | Snapshot
 
 Link | Snapshot
 -- | --
-[Overall Deployment View](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/46292364-479c-431c-b2cb-4a0e5658ecd5)
+[Overall Deployment View](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Overall-Deployment-View) | ![image](https://github.com/changjurhee/AONE/assets/101427090/7a3abedf-2054-4713-a75d-11d54f48fdd7)
 
 ## ADR
 ### Use Star Topology 
