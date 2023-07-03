@@ -6,10 +6,10 @@ Using the packet loss detection method, the system can dynamically compensate (e
 ## Rationale 
 There are good reasons to employ;
 - This element decodes a OPUS stream to raw integer audio. 
-- Verifying this from our planned experiments. ([Experiment #4](https://github.com/changjurhee/AONE/wiki/Experiment-%234))
+- Verifying this from our planned experiments. ([Experiment #3](https://github.com/changjurhee/AONE/wiki/Experiment-%233), [Experiment #4](https://github.com/changjurhee/AONE/wiki/Experiment-%234))
 
 ## Status
 - Proposed
 
 ## Consequences
-- To Do
+- Need to optimize the element of OPUS stream.
