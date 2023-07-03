@@ -6,7 +6,7 @@ TCP data transfer module (SessionManager) and Database (DatabaseManager) module 
 ## Rationale 
 - We need easy-to-use and effective way to manage TCP data transaction. <br> It's hard to send various types of TCP data for session management
 - We need easy-to-use and effective way to manage database data 
--- No much structured data base required like MySQL
+-- No much structured database required like MySQL
 -- Data management logic can be same as TCP message if we use JSON for database
 
 ## Status
