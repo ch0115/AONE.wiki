@@ -22,3 +22,6 @@
  - https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/
  - https://gstreamer.freedesktop.org/documentation/netsim/index.html?gi-language=c
  - https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html?gi-language=c
+
+## Related task
+https://github.com/changjurhee/AONE/issues/34
