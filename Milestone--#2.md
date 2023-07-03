@@ -53,24 +53,8 @@ N | Status | Experiments | Risks / QA tracability / Issues
 ## Module View
 - [First decomposition of overall architecture](https://github.com/changjurhee/AONE/wiki/%5BView%5D-First-decomposition-of-overall-architecture)
 - [Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database)
+- [Second decompoeitions for MediaClient, MediaServer](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer)
 
-### Second decompositions for MediaClient / MediaServer
-### ![image](https://github.com/changjurhee/AONE/assets/3052540/557df8f1-77b5-401c-ac17-1efe80184079)
-
-#### Element catalog
-Element | Description
--- | -- 
-MediaManager (Client/Server) | Responsible for the client/server media functions. Provides a media function interface to the session manager.
-MediaStatsMonitor | Monitors and collects statistics related to video/audio playback and provides an interface for notifications.
-MediaPipelineManager (Video/Audio) | Provides media sending and receiving functions using gstreamer (external library). It is the only module that depends on gstreamer and provides interfaces for sending/receiving media, checking RTP packet transmission status, and setting video/audio quality.
-MediaClient::VideoQualityAdjuster(VQA) | _MediaStatsMonitor_ provides an interface to subscribe to Video Quality information and provide notifications when problems occur. Provides an interface for setting the video quality so that the bandwidth used for video transmission can be adjusted.
-MediaServer::VideoQualityAdjuster(VQA) | Based on the video quality information received from the client, the size of the merged image is determined and the video quality change request is made to each client.
-
-#### Behaviors
-TBD
-
-#### Related rationale
-TBD
 
 ## C&C View
 > What is the architecture in terms of components and connectors (**runtime perspective**)? (The team shall create a **C&C/runtime view** of the architecture.)
