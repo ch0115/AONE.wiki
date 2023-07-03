@@ -1,5 +1,5 @@
 # Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer. 
-## Result
+## Results and recommendations
 - Using jitter buffer is a right approach. The buffer size is the configurable value so that we need to optimize appropriate jitter buffer size of the receiver to resist network jitter by testing under real network environment where the system is will be used.
 
 ## Objective
