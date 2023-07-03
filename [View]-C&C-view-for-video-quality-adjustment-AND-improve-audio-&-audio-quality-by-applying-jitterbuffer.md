@@ -36,5 +36,6 @@ H.264Encoder | Performs video encoding and adjusts the content bitrate according
 ![image](https://github.com/changjurhee/AONE/assets/48505133/0d21d77a-8ea6-4817-84d6-e39eae40a141)
 
 ## Related ADR
+- [Star-topology](https://github.com/changjurhee/AONE/wiki/ADR001-Star-Topology)
 - [GStreamer-as-framework](https://github.com/changjurhee/AONE/wiki/ADR002-GStreamer-as-framework)
 - [jitter-buffer-for-buffering](https://github.com/changjurhee/AONE/wiki/ADR003-jitter-buffer-for-buffering)
