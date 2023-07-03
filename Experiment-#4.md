@@ -6,8 +6,11 @@
 [Concluded]
 
 ## Expected outcomes
- - Method to detect network packet loss from the data receiving module's point of view.
- - Voice quality when applying compensating mechanism.
+- Method to detect network packet loss from the data receiving module's point of view.
+- Voice quality when applying compensating mechanism.
+- [test environment](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617853872)
+- [test result](https://github.com/changjurhee/AONE/issues/35#issuecomment-1617882267)
+
 ## Resource required
  - GStreamer sample code & CLI tool.  
 ## Experiment description
