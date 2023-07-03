@@ -1,4 +1,4 @@
-# *C&C view for video quality adjustment AND improve audio quality *
+# C&C view for video quality adjustment AND improve audio quality
 
 This is a C&C view for
  : the video quality adjustment function according to the network condition
