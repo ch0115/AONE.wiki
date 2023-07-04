@@ -44,7 +44,7 @@ Link | Snapshot
 -- | --
 [**First decomposition of overall architecture**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-First-decomposition-of-overall-architecture) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4d6ad1ce-6ff4-4fb3-9fdc-838b8e08291d)
 [**Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Decomposition-of-ClientUI-ServerUI-SessionClient-SessionServer-Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/4ef93f24-8e75-4710-ae14-1981d7cb91af)
-[**Second decompoeitions for MediaClient, MediaServer**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/c86c469b-01f1-42a7-926d-c1fd31a988c1)
+[**Second decompoeitions for MediaClient, MediaServer**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Second-decompositions-for-MediaClient---MediaServer) | ![image](https://github.com/changjurhee/AONE/assets/3052540/fa219e3f-5dc8-4f50-b486-7e5312d0d168)
 
 ## C&C View
 
