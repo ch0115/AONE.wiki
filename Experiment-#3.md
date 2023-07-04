@@ -1,6 +1,8 @@
 # Experiment #3 : Verify that receiver can improve network jitter problems using the jitter buffer. 
 ## Results and recommendations
 - Using jitter buffer is a right approach. The buffer size is the configurable value so that we need to optimize appropriate jitter buffer size of the receiver to resist network jitter by testing under real network environment where the system is will be used.
+  - [test environment](https://github.com/changjurhee/AONE/issues/34#issuecomment-1617692426)
+  - [test result](https://github.com/changjurhee/AONE/issues/34#issuecomment-1617770007)
 
 ## Objective
 - Using the jitter detection method, the system reorder out of buffers received within the jitter buffer and play the buffers at constant rate so that call quality can be maintained.
@@ -10,8 +12,6 @@ Concluded
 
 ## Expected outcomes
 - Appropriate jitter buffer size of the receiver to resist network jitter
-- [test environment](https://github.com/changjurhee/AONE/issues/34#issuecomment-1617692426)
-- [test result](https://github.com/changjurhee/AONE/issues/34#issuecomment-1617770007)
 
 ## Resource required
  - Make some changes for creating jitter buffer and test it.
