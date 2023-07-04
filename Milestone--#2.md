@@ -50,7 +50,7 @@ Link | Snapshot
 
 Link | Snapshot
 -- | --
-[**C&C view for Media Client / Media Server**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d746e6a8-5670-4e87-93fd-c808442a61bf)
+[**C&C view for ClientUI / ServerUI / SessionClient / SessionServer / Database**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-Runtime-view-for-ClientUI---ServerUI---SessionClient---SessionServer---Database) | ![image](https://github.com/changjurhee/AONE/assets/101427090/d746e6a8-5670-4e87-93fd-c808442a61bf)
 [**C&C view for video quality adjistment based on network conditions**](https://github.com/changjurhee/AONE/wiki/%5BView%5D-C&C-view-for-video-quality-adjustment-AND-improve-audio-&-audio-quality-by-applying-jitterbuffer) | ![image](https://github.com/changjurhee/AONE/assets/101427090/a70e39ee-c97b-4ca6-bb42-6e41add7ae34)
 
 ## Deployment view
