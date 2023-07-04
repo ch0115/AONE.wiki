@@ -1,5 +1,5 @@
 # Second decompositions for MediaClient / MediaServer
-## ![image](https://github.com/changjurhee/AONE/assets/3052540/557df8f1-77b5-401c-ac17-1efe80184079)
+## ![image](https://github.com/changjurhee/AONE/assets/3052540/fa219e3f-5dc8-4f50-b486-7e5312d0d168)
 
 ## Element catalog
 Element | Description
