@@ -1,4 +1,4 @@
-# Second decompositions for MediaClient / MediaServer
+# Module uses view of MediaClient and MediaServer
 ## ![image](https://github.com/changjurhee/AONE/assets/3052540/fa219e3f-5dc8-4f50-b486-7e5312d0d168)
 
 ## Element catalog
