@@ -1,4 +1,4 @@
-# Second decompositions for ClientUI, Server UI, SessionClient, SessionServer, Database
+# Module uses view of Client Windows APP and Server Windows APP
 
 ![image](https://github.com/changjurhee/AONE/assets/101427090/3b0d26cb-cf54-4e5b-9fad-a30aba7220bf)
 
