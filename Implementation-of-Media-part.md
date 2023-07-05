@@ -1,3 +1,7 @@
+# Gitgub flow to push changes
+* github 기본flow: https://docs.github.com/en/get-started/quickstart/github-flow
+* 과제에서는 media 브랜치를 미디어파트 개발 브랜치로 사용하고, main 브랜치에 반영해달라고 팀장님께 주기적으로 요청한다.
+
 
 # Diagrams
 
