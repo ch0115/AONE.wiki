@@ -18,6 +18,7 @@
 
 
 # Patterns
+* https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
 * https://refactoring.guru/design-patterns/catalog
 * https://www.geeksforgeeks.org/catalog-of-design-patterns/
 * https://velog.io/@namezin/GoF-design-pattern
