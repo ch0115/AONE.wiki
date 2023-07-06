@@ -1,6 +1,7 @@
 # Gitgub flow to push changes
-* github 기본flow: https://docs.github.com/en/get-started/quickstart/github-flow
-* 과제에서는 media 브랜치를 미디어파트 개발 브랜치로 사용하고, main 브랜치에 반영해달라고 팀장님께 주기적으로 요청한다.
+* https://docs.github.com/en/get-started/quickstart/github-flow
+
+# Features to be implemented
 
 
 # Diagrams
@@ -14,10 +15,9 @@
 * http://www.soen.kr/
 * https://www.geeksforgeeks.org/c-plus-plus/
 * https://github.com/GunterMueller/Books-3/blob/master/Effective%20C%2B%2B%203rd%20ed.pdf
-* https://www.csd.uoc.gr/~hy252/references/UML_for_Java_Programmers-Book.pdf
-
 
 # Patterns
+* UML : https://www.csd.uoc.gr/~hy252/references/UML_for_Java_Programmers-Book.pdf
 * https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
 * https://refactoring.guru/design-patterns/catalog
 * https://www.geeksforgeeks.org/catalog-of-design-patterns/
