@@ -2,6 +2,8 @@
 
 # Experiment #5 : Secure session communication using TLS . 
 ## Results and recommendations
+> It is recommended to use the TLS protocol as it can enhance the security of communication between the client and server through confidentiality, integrity, and mutual authentication between the client and server.
+We compared and tested the version with general TCP communication and TLS protocol applied. Wireshark tool was used for analysis. 
 
 ### NON TLS Communication
 #### [Normal TCP]<br/>
